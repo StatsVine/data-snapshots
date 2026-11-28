@@ -2203,7 +2203,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 12729,true,John Williams,GB,OL,Active,,26238,,dd83eaa2-97c7-4cbc-92b2-3716e1737fc1,DE06D194CFA1AC34,18763,,550faa56-ac7d-45ca-b4f4-23f98cfce035,,,
 1273,true,Francis Owusu,,WR,Active,3043278,14715,,,,12376,,8a8aaa20-f29d-4dd9-bfbe-f8d842d05ce7,739427,,30648
 12730,true,Micah Robinson,TEN,CB,Active,,26332,,89385f53-9a25-49a7-80dc-2bd1d1572d4c,9DD14DC6C98772F1,18821,,9362edb6-b774-4f56-be92-234da2567364,,,
-12731,true,Dan Jackson,,DB,Active,,26256,,5fea12b8-e23d-4b71-a2c7-f8ab677bea4d,AC64B6D1B8332F3E,18804,,3efcc497-81cd-44be-8bc3-8930d13868b0,,,
+12731,true,Dan Jackson,CAR,DB,Active,,26256,,5fea12b8-e23d-4b71-a2c7-f8ab677bea4d,AC64B6D1B8332F3E,18804,,3efcc497-81cd-44be-8bc3-8930d13868b0,,,
 12732,true,Dominic Lovett,DET,WR,Active,,25306,,1b01832c-bf64-4555-8bd9-417bd5c4f68e,F4FCE9C298DD9D2B,17858,,fb855b6b-16ca-4224-8e05-bcd9e51e7230,,,
 12733,true,Carson Bruener,PIT,LB,Active,,26137,,bec9bf1a-ccef-4cc9-bd1c-43eae166ea38,EDEB6AF4DB6CE9CB,18735,,5d19be5f-da33-4d86-b910-06e4ccd7f0c7,,,
 12734,true,Donte Kent,PIT,CB,Active,,26299,,30a64d29-a5b1-4f8c-b951-18424f91c04b,065C9D7D8B85A319,18819,,87d18965-9526-474f-8657-4fe8c3f5c8a2,,,
@@ -10934,7 +10934,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 7943,true,Zach Davidson,,TE,Active,,22667,,ffc1dbb1-2bf7-4702-ac06-3d983ff62643,559E1CB1A949,15567,,cb5e14e8-87a7-4bad-9fd4-abdd50628abb,,1283807,
 7944,true,Michael Strachan,,WR,Active,,,,3989d652-1470-4194-a7e2-0bc37f9059a2,63728F4A59DC,15570,,f847b563-8a08-46ca-bb57-aee8431a87fd,,1191979,
 7945,true,Chris Garrett,,LB,Active,,,,,FF6B9BD2253EE08B,15628,,2ceadd29-bdc5-4143-b4a7-0533050e0f53,,1283820,
-7946,true,Jack Stoll,SF,TE,Active,,22661,,59a12741-cff6-4b07-a4ee-966d3c955c78,E9B1A643B40D,15510,,0560d134-d316-4cda-9d48-34d32267af68,,911985,
+7946,true,Jack Stoll,LAR,TE,Active,,22661,,59a12741-cff6-4b07-a4ee-966d3c955c78,E9B1A643B40D,15510,,0560d134-d316-4cda-9d48-34d32267af68,,911985,
 7947,true,Kayode Awosika,LAC,OL,Active,,22706,,9e7d58a7-a70c-406a-9ed0-3aff76ea5b08,0E4ED94B1345,15529,,4034f43e-26fb-443a-9ea7-35cee7a1d250,,945089,
 7948,true,JaQuan Bailey,,DE,Active,,,,,,15345,,59184715-115d-445a-a361-c73a0e848837,,946622,
 7949,true,Trevon Grimes,,WR,Inactive,,,,,,15337,,5fe0785f-e6a0-4735-83e3-79bb7276ef5e,,,

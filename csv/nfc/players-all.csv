@@ -875,7 +875,7 @@ id,sport,value,team
 9559,baseball,Rowan Wick,SF
 9560,baseball,Dawel Lugo,DET
 9561,baseball,Jack Reinheimer,MIN
-9562,baseball,Ildemaro Vargas,ARZ
+9562,baseball,Ildemaro Vargas,MIA
 9563,baseball,Anthony Banda,MIN
 9566,baseball,Andrew Knapp,SF
 9567,baseball,Jesmuel Valentin,PHI
@@ -1259,7 +1259,7 @@ id,sport,value,team
 10034,baseball,Dereck Rodriguez,ATL
 10035,baseball,Dustin Peterson,MLW
 10037,baseball,Tim Peterson,NYM
-10038,baseball,Shane Bieber,TOR
+10038,baseball,Shane Bieber,SD
 10039,baseball,Nick Martini,COL
 10040,baseball,Ben Meyer,COL
 10041,baseball,Caleb Ferguson,STL
@@ -1273,7 +1273,7 @@ id,sport,value,team
 10052,baseball,Ryan Meisinger,LAD
 10054,baseball,Joey Krehbiel,BAL
 10055,baseball,Alex McRae,CWS
-10058,baseball,Enyel De Los Santos,HOU
+10058,baseball,Enyel De Los Santos,CIN
 10059,baseball,Jeremy Bleich,ATH
 10060,baseball,Matt Festa,CLE
 10061,baseball,Jeff McNeil,ATH
@@ -1285,7 +1285,7 @@ id,sport,value,team
 10069,baseball,Trey Wingenter,CHC
 10070,baseball,Brett Kennedy,CIN
 10071,baseball,Chad Sobotka,MLW
-10072,baseball,Cedric Mullins,TB
+10072,baseball,Cedric Mullins,TEX
 10073,baseball,Jacob Nix,SD
 10074,baseball,Sean Reid-Foley,NYM
 10075,baseball,Osmer Morales,LAA
@@ -1557,7 +1557,7 @@ id,sport,value,team
 10372,baseball,Aaron Ashby,MLW
 10379,baseball,Brayan Rocchio,CLE
 10380,baseball,Brennen Davis,SEA
-10381,baseball,Bryan Abreu,HOU
+10381,baseball,Bryan Abreu,SD
 10382,baseball,Buddy Kennedy,SF
 10383,baseball,Cal Stevenson,PHI
 10384,baseball,Carlos Rincon,LAD
@@ -1625,7 +1625,7 @@ id,sport,value,team
 10478,baseball,Melvin Adon,SF
 10479,baseball,Sam Coonrod,NYM
 10480,baseball,Logan Webb,SF
-10481,baseball,Luis Arraez,PHI
+10481,baseball,Luis Arraez,NYY
 10482,baseball,Kyle Bird,TEX
 10483,baseball,Brock Burke,CIN
 10484,baseball,Ian Gibaut,CIN
@@ -1642,7 +1642,7 @@ id,sport,value,team
 10497,baseball,Bo Takahashi,CIN
 10499,baseball,Justin Lawrence,WAS
 10500,baseball,Denyi Reyes,NYM
-10501,baseball,Jimmy Herget,COL
+10501,baseball,Jimmy Herget,CIN
 10502,baseball,Colin Poche,NYM
 10504,baseball,Zack Burdi,LAD
 10505,baseball,Carter Kieboom,LAA
@@ -1873,7 +1873,7 @@ id,sport,value,team
 10761,baseball,Nick Nelson,PHI
 10762,baseball,Travis Blankenhorn,WAS
 10763,baseball,Gilberto Celestino,MIN
-10764,baseball,Luke Raley,SEA
+10764,baseball,Luke Raley,TEX
 10765,baseball,Dakota Chalmers,CHC
 10766,baseball,Jake Cronenworth,SD
 10767,baseball,Kevin Padlo,LAA
@@ -2343,7 +2343,7 @@ id,sport,value,team
 11302,baseball,Juan Yepez,WAS
 11303,baseball,Anderson Severino,NYM
 11304,baseball,Brendon Davis,DET
-11305,baseball,Seiya Suzuki,CHC
+11305,baseball,Seiya Suzuki,SD
 11306,baseball,Adam Oller,MIA
 11307,baseball,Bryce Elder,ATL
 11308,baseball,Cody Morris,NYY
@@ -2815,7 +2815,7 @@ id,sport,value,team
 11881,baseball,Wyatt Langford,TEX
 11882,baseball,Chandler Seagle,SD
 11883,baseball,Yoshinobu Yamamoto,LAD
-11884,baseball,Shota Imanaga,CHC
+11884,baseball,Shota Imanaga,TEX
 11885,baseball,Paul Skenes,PIT
 11886,baseball,Cade Horton,CHC
 11887,baseball,Hurston Waldrep,ATL
@@ -4917,7 +4917,7 @@ id,sport,value,team
 3483,basketball,Day'Ron Sharpe,BKN
 3484,basketball,RaiQuan Gray,SA
 3485,basketball,Kessler Edwards,DEN
-3486,basketball,Cam Thomas,MIL
+3486,basketball,Cam Thomas,UTH
 3487,basketball,Marcus Zegarowski,BKN
 3488,basketball,Ziaire Williams,LAL
 3489,basketball,Santi Aldama,DAL

@@ -33096,7 +33096,7 @@
       "QB"
     ],
     "sportsdata_player_id": "0042266b-cb28-4012-bfd2-06650badad97",
-    "team_id": "FA",
+    "team_id": "ATL",
     "yahoo_id": "31838"
   },
   {
@@ -45885,7 +45885,7 @@
       "TE"
     ],
     "sportsdata_player_id": "7874d188-0fcd-4af9-9289-27c27e2bbd16",
-    "team_id": "FA",
+    "team_id": "SF",
     "yahoo_id": "32764"
   },
   {
@@ -87515,7 +87515,7 @@
       "RB"
     ],
     "sportsdata_player_id": "5d4ef6da-a6b5-4d9c-adc0-28dfdbe9315e",
-    "team_id": "FA",
+    "team_id": "CHI",
     "yahoo_id": "34063"
   },
   {
@@ -113472,7 +113472,7 @@
     "birthdate": "2001-03-04",
     "cbs_id": "3124706",
     "draft_class": 2023,
-    "espn_id": "4587322",
+    "espn_id": "4427635",
     "filename": "https://www.fantasypros.com/nfl/players/adetomiwa-adebawore.php",
     "first_name": "Adetomiwa",
     "last_name": "Adebawore",
@@ -160213,7 +160213,7 @@
   {
     "birthdate": "",
     "cbs_id": null,
-    "draft_class": 2027,
+    "draft_class": 2028,
     "espn_id": null,
     "filename": "https://www.fantasypros.com/nfl/players/caleb-hawkins.php",
     "first_name": "Caleb",
@@ -169547,7 +169547,7 @@
   {
     "birthdate": "",
     "cbs_id": null,
-    "draft_class": 2027,
+    "draft_class": 2028,
     "espn_id": null,
     "filename": "https://www.fantasypros.com/nfl/players/austin-simmons.php",
     "first_name": "Austin",
@@ -170219,6 +170219,206 @@
     "position_id": "WR",
     "positions": [
       "WR"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2027,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/dylan-riley.php",
+    "first_name": "Dylan",
+    "last_name": "Riley",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29477,
+    "player_name": "Dylan Riley",
+    "position_id": "RB",
+    "positions": [
+      "RB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2027,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/gio-lopez.php",
+    "first_name": "Gio",
+    "last_name": "Lopez",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29478,
+    "player_name": "Gio Lopez",
+    "position_id": "QB",
+    "positions": [
+      "QB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2028,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/brad-jackson-qb.php",
+    "first_name": "Brad",
+    "last_name": "Jackson",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29479,
+    "player_name": "Brad Jackson",
+    "position_id": "QB",
+    "positions": [
+      "QB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2029,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/luke-fahey.php",
+    "first_name": "Luke",
+    "last_name": "Fahey",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29480,
+    "player_name": "Luke Fahey",
+    "position_id": "QB",
+    "positions": [
+      "QB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2028,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/maddux-madsen.php",
+    "first_name": "Maddux",
+    "last_name": "Madsen",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29481,
+    "player_name": "Maddux Madsen",
+    "position_id": "QB",
+    "positions": [
+      "QB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2027,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/hank-brown.php",
+    "first_name": "Hank",
+    "last_name": "Brown",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29482,
+    "player_name": "Hank Brown",
+    "position_id": "QB",
+    "positions": [
+      "QB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2027,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/ty-dieffenbach.php",
+    "first_name": "Ty",
+    "last_name": "Dieffenbach",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29483,
+    "player_name": "Ty Dieffenbach",
+    "position_id": "QB",
+    "positions": [
+      "QB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2029,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/traeshawn-brown.php",
+    "first_name": "Trae'shawn",
+    "last_name": "Brown",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29484,
+    "player_name": "Trae'shawn Brown",
+    "position_id": "RB",
+    "positions": [
+      "RB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2027,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/lee-beebe-jr.php",
+    "first_name": "Lee",
+    "last_name": "Beebe",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29485,
+    "player_name": "Lee Beebe Jr.",
+    "position_id": "RB",
+    "positions": [
+      "RB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2028,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/isaiah-marshall.php",
+    "first_name": "Isaiah",
+    "last_name": "Marshall",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29486,
+    "player_name": "Isaiah Marshall",
+    "position_id": "QB",
+    "positions": [
+      "QB"
     ],
     "sportsdata_player_id": "",
     "team_id": "FA",

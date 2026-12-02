@@ -96,7 +96,7 @@ id,sport,value,team
 7916,baseball,Justin O'Conner,TB
 7918,baseball,Daniel Nava,PIT
 7924,baseball,Brian Schlitter,ATH
-7931,baseball,Kenley Jansen,DET
+7931,baseball,Kenley Jansen,SF
 7932,baseball,Fernando Abad,COL
 7938,baseball,Anthony Gose,KC
 7954,baseball,Michael Kirkman,ATL
@@ -376,7 +376,7 @@ id,sport,value,team
 8769,baseball,Scott Carroll,CHC
 8771,baseball,Mike Morin,MIA
 8772,baseball,Greg Garcia,DET
-8773,baseball,Randal Grichuk,CWS
+8773,baseball,Randal Grichuk,MIA
 8775,baseball,Robbie Ray,SD
 8781,baseball,Chase Anderson,TEX
 8782,baseball,Caleb Joseph,NYM
@@ -558,7 +558,7 @@ id,sport,value,team
 9082,baseball,Nick Rumbelow,SEA
 9083,baseball,Diego Moreno,CLE
 9085,baseball,Jonathan Aro,SD
-9087,baseball,Matthew Boyd,CHC
+9087,baseball,Matthew Boyd,TB
 9093,baseball,Jeff Ferrell,BAL
 9095,baseball,Dusty Coleman,SD
 9099,baseball,Cheslor Cuthbert,CIN
@@ -677,7 +677,7 @@ id,sport,value,team
 9285,baseball,Ty Blach,CHC
 9286,baseball,Ray Black,MLW
 9289,baseball,Derek Law,ARZ
-9290,baseball,Steven Okert,HOU
+9290,baseball,Steven Okert,MIN
 9292,baseball,Chris Stratton,LAD
 9294,baseball,Carlos Estevez,KC
 9295,baseball,German Marquez,SD
@@ -868,7 +868,7 @@ id,sport,value,team
 9549,baseball,Mitch Garver,SEA
 9550,baseball,Daniel Palka,CWS
 9553,baseball,Felix Jorge,MIN
-9555,baseball,Clay Holmes,CHC
+9555,baseball,Clay Holmes,LAD
 9556,baseball,Eliezer Alvarez,TEX
 9557,baseball,Edmundo Sosa,MIN
 9558,baseball,Magneuris Sierra,LAA
@@ -1047,7 +1047,7 @@ id,sport,value,team
 9775,baseball,Ronald Acuna Jr.,ATL
 9776,baseball,Nick Senzel,CWS
 9777,baseball,Scott Kingery,CHC
-9778,baseball,Gleyber Torres,DET
+9778,baseball,Gleyber Torres,PHI
 9779,baseball,Michael Kopech,LAD
 9780,baseball,Chance Adams,KC
 9781,baseball,Brendan Rodgers,HOU
@@ -1060,7 +1060,7 @@ id,sport,value,team
 9788,baseball,Jake Bauers,BOS
 9789,baseball,Tyler O'Neill,BAL
 9790,baseball,Kolby Allard,CLE
-9791,baseball,Michael Soroka,ARZ
+9791,baseball,Michael Soroka,MLW
 9792,baseball,A.J. Puk,WAS
 9793,baseball,Stephen Gonsalves,BOS
 9794,baseball,Justus Sheffield,SEA
@@ -1121,7 +1121,7 @@ id,sport,value,team
 9859,baseball,Julian Merryweather,CHC
 9860,baseball,Zack Littell,ARZ
 9862,baseball,Jose Trevino,CIN
-9863,baseball,Isiah Kiner-Falefa,BOS
+9863,baseball,Isiah Kiner-Falefa,ATH
 9864,baseball,Jonathan Hernandez,LAD
 9869,baseball,Cionel Perez,NYM
 9870,baseball,Luis Guillorme,HOU
@@ -1162,7 +1162,7 @@ id,sport,value,team
 9916,baseball,Trevor Oaks,SF
 9917,baseball,Dennis Santana,ARZ
 9918,baseball,Colten Brewer,CHC
-9919,baseball,Ramon Laureano,SD
+9919,baseball,Ramon Laureano,PHI
 9921,baseball,Lucas Erceg,KC
 9922,baseball,Luis Urias,TOR
 9923,baseball,Scott Barlow,ATH
@@ -1267,7 +1267,7 @@ id,sport,value,team
 10044,baseball,Austin Davis,SD
 10045,baseball,Stevie Wilkerson,BAL
 10047,baseball,Drew Smith,NYM
-10048,baseball,Robert Stock,NYM
+10048,baseball,Robert Stock,ATH
 10049,baseball,Wes Parsons,CLE
 10051,baseball,Willians Astudillo,MIA
 10052,baseball,Ryan Meisinger,LAD
@@ -1280,7 +1280,7 @@ id,sport,value,team
 10062,baseball,Michael Perez,NYM
 10064,baseball,Dakota Hudson,COL
 10066,baseball,Cody Carroll,BAL
-10067,baseball,Jeffrey Springs,ATH
+10067,baseball,Jeffrey Springs,TB
 10068,baseball,Brandon Lowe,PIT
 10069,baseball,Trey Wingenter,CHC
 10070,baseball,Brett Kennedy,CIN
@@ -1312,7 +1312,7 @@ id,sport,value,team
 10105,baseball,Joe Hudson,NYM
 10106,baseball,C.D. Pelham,CHC
 10108,baseball,Matt Hall,BOS
-10109,baseball,Myles Straw,TOR
+10109,baseball,Myles Straw,KC
 10110,baseball,Sherman Johnson,CIN
 10111,baseball,Harold Castro,COL
 10112,baseball,John Means,CLE
@@ -1375,7 +1375,7 @@ id,sport,value,team
 10177,baseball,Danny Diaz,BOS
 10178,baseball,Darwinzon Hernandez,NYM
 10179,baseball,Daulton Jefferies,PIT
-10180,baseball,Daulton Varsho,HOU
+10180,baseball,Daulton Varsho,PHI
 10181,baseball,David Peterson,COL
 10182,baseball,Daz Cameron,TOR
 10183,baseball,Dean Kremer,MIN
@@ -1525,7 +1525,7 @@ id,sport,value,team
 10335,baseball,Simeon Woods Richardson,TOR
 10336,baseball,Sixto Sanchez,MIA
 10337,baseball,Spencer Howard,CLE
-10338,baseball,Taylor Hearn,KC
+10338,baseball,Taylor Hearn,WAS
 10339,baseball,Taylor Trammell,HOU
 10340,baseball,Taylor Widener,ARZ
 10341,baseball,Telmito Agustin,WAS
@@ -1760,12 +1760,12 @@ id,sport,value,team
 10630,baseball,Mike Shawaryn,BOS
 10631,baseball,Tayler Scott,HOU
 10632,baseball,Phillips Valdez,SEA
-10634,baseball,Pete Fairbanks,MIA
+10634,baseball,Pete Fairbanks,STL
 10635,baseball,Phillip Diehl,CIN
 10636,baseball,Stephen Nogosek,NYM
 10637,baseball,Sean Poppen,SD
 10638,baseball,Locke St. John,NYM
-10640,baseball,Aaron Civale,CHC
+10640,baseball,Aaron Civale,BOS
 10641,baseball,Mike Brosseau,MLW
 10642,baseball,Chris Mazza,TB
 10644,baseball,Alex Young,NYM
@@ -1804,7 +1804,7 @@ id,sport,value,team
 10681,baseball,David Bednar,NYY
 10682,baseball,Deivy Grullon,TB
 10683,baseball,Sam Haggerty,TEX
-10684,baseball,Cole Sulser,TB
+10684,baseball,Cole Sulser,CIN
 10685,baseball,Ronald Bolanos,KC
 10686,baseball,Danny Mendick,CWS
 10688,baseball,Gabe Speier,SEA
@@ -1903,7 +1903,7 @@ id,sport,value,team
 10800,baseball,Dany Jimenez,ATH
 10801,baseball,Mark Payton,CWS
 10802,baseball,Vimael Machin,COL
-10803,baseball,Michael Rucker,SEA
+10803,baseball,Michael Rucker,NYY
 10804,baseball,Trevor Megill,MLW
 10805,baseball,Steele Walker,SF
 10806,baseball,Zac Lowther,BAL
@@ -1913,7 +1913,7 @@ id,sport,value,team
 10821,baseball,Eli White,BOS
 10822,baseball,Riley Greene,DET
 10823,baseball,Matt Milburn,ATH
-10824,baseball,Jarren Duran,BOS
+10824,baseball,Jarren Duran,SD
 10825,baseball,Jose Barrero,BAL
 10826,baseball,Sam Huff,BAL
 10827,baseball,Joey Gerber,NYM
@@ -2021,7 +2021,7 @@ id,sport,value,team
 10934,baseball,Austin Cox,ATL
 10935,baseball,Daniel Tillo,KC
 10936,baseball,Tyler Zuber,MIA
-10937,baseball,Connor Wong,BOS
+10937,baseball,Connor Wong,PIT
 10938,baseball,Robinson Leyer,BOS
 10939,baseball,Domingo Tapia,SD
 10940,baseball,Max McDowell,NYY
@@ -2405,7 +2405,7 @@ id,sport,value,team
 11379,baseball,Felix Bautista,BAL
 11380,baseball,Logan Gillaspie,SD
 11382,baseball,Jhonkensy Noel,BAL
-11383,baseball,Jose Tena,CLE
+11383,baseball,Jose Tena,ATL
 11386,baseball,Konnor Pilkington,WAS
 11387,baseball,Maikel Garcia,SEA
 11388,baseball,Jonathan Bowlan,PHI
@@ -2419,7 +2419,7 @@ id,sport,value,team
 11398,baseball,Jorbit Vivas,WAS
 11399,baseball,James Outman,DET
 11400,baseball,Jose Butto,TEX
-11401,baseball,JP Sears,SD
+11401,baseball,JP Sears,PIT
 11403,baseball,Drey Jameson,ARZ
 11405,baseball,Nick Plummer,NYM
 11406,baseball,Joey Wiemer,WAS
@@ -2708,7 +2708,7 @@ id,sport,value,team
 11772,baseball,Angel Felipe,ATH
 11773,baseball,Juan Brito,CIN
 11774,baseball,AJ Smith-Shawver,ATL
-11775,baseball,Nolan Hoffman,KC
+11775,baseball,Nolan Hoffman,PIT
 11776,baseball,Jose Fermin,STL
 11777,baseball,Hobie Harris,WAS
 11778,baseball,Dominic Canzone,SEA
@@ -2719,7 +2719,7 @@ id,sport,value,team
 11783,baseball,McKinley Moore,NYY
 11784,baseball,Jesse Scholtens,TB
 11785,baseball,Braden Bristo,DET
-11786,baseball,Jose Caballero,NYY
+11786,baseball,Jose Caballero,SEA
 11787,baseball,Mason Miller,SD
 11788,baseball,Zach Muckenhirn,SEA
 11789,baseball,David Fry,CLE
@@ -3165,7 +3165,7 @@ id,sport,value,team
 12279,baseball,Jhostynxon Garcia,PIT
 12280,baseball,Hunter Dobbins,STL
 12282,baseball,Carson Ragsdale,ATL
-12283,baseball,Carson Seymour,SF
+12283,baseball,Carson Seymour,TOR
 12284,baseball,Travis Adams,MIN
 12285,baseball,Marco Raya,MIN
 12286,baseball,Luis Mey,CIN
@@ -3319,14 +3319,14 @@ id,sport,value,team
 12454,baseball,Andrew Alvarez,WAS
 12455,baseball,Mitch Farris,LAA
 12456,baseball,Carter Jensen,KC
-12457,baseball,Hayden Harris,COL
+12457,baseball,Hayden Harris,TEX
 12458,baseball,Nick Raquet,BAL
 12459,baseball,Connelly Early,WAS
 12460,baseball,Cody Laweryson,MIN
 12461,baseball,Zach Cole,HOU
 12462,baseball,Denzer Guzman,LAA
 12463,baseball,Trey Yesavage,TOR
-12465,baseball,Philip Abner,WAS
+12465,baseball,Philip Abner,NYY
 12466,baseball,Jhancarlos Lara,WAS
 12467,baseball,Austin Pope,ARZ
 12468,baseball,Dylan Ross,NYM
@@ -3407,7 +3407,7 @@ id,sport,value,team
 12544,baseball,Nick Morabito,NYM
 12545,baseball,Phillip Glasser,WAS
 12546,baseball,Josh White,TEX
-12547,baseball,Jack Brannigan,PIT
+12547,baseball,Jack Brannigan,KC
 12548,baseball,Brandan Bidois,MIA
 12549,baseball,Wilber Dotel,PIT
 12550,baseball,Tyler Samaniego,BOS
@@ -3498,7 +3498,7 @@ id,sport,value,team
 12647,baseball,Seth Hernandez,PIT
 12649,baseball,Blaze Jordan,STL
 12651,baseball,Tyler Schweitzer,CWS
-12652,baseball,Jack Anderson,NYM
+12652,baseball,Jack Anderson,SEA
 12653,baseball,Gavin Collyer,TEX
 12654,baseball,Felix Reyes,PHI
 12655,baseball,Trevor Martin,LAA
@@ -3586,7 +3586,7 @@ id,sport,value,team
 12738,baseball,Brock Rodden,SEA
 12739,baseball,Brett Callahan,DET
 12740,baseball,Wyatt Olds,BOS
-12741,baseball,Brendan Cellucci,TOR
+12741,baseball,Brendan Cellucci,SF
 12742,baseball,Matt Wilkinson,SF
 12743,baseball,Mark Manfredi,COL
 12744,baseball,Erik Tolman,WAS
@@ -3717,6 +3717,7 @@ id,sport,value,team
 12874,baseball,Cameron Wagoner,MLW
 12875,baseball,Jackson Nezuh,HOU
 12876,baseball,Adam Serwinowski,LAD
+12881,baseball,Riley Thompson,NYM
 1015,basketball,Tyson Chandler,HOU
 1023,basketball,Joe Johnson,BOS
 1091,basketball,Mike James,BKN
@@ -6985,7 +6986,7 @@ id,sport,value,team
 17004,football,A.J. Brown,NE
 17005,football,Darrell Henderson,LA
 17007,football,Hollywood Brown,PHI
-17008,football,Daniel Jones,IND
+17008,football,Daniel Jones,ATL
 17009,football,Kyler Murray,MIN
 17010,football,Rodney Anderson,CIN
 17011,football,Parris Campbell,DAL
@@ -7333,7 +7334,7 @@ id,sport,value,team
 18019,football,Joshua Kelley,TEN
 18020,football,Harrison Bryant,IND
 18021,football,Jacob Breeland,BAL
-18022,football,James Proche II,ARZ
+18022,football,James Proche II,TEN
 18023,football,Raymond Calais,LA
 18024,football,Tavien Feaster,ARZ
 18025,football,Devin Asiasi,TEN
@@ -7354,7 +7355,7 @@ id,sport,value,team
 18040,football,Jacques Patrick,NYJ
 18041,football,James Robinson,NO
 18042,football,Ramiz Ahmed,WAS
-18104,football,Josiah Deguara,LAC
+18104,football,Josiah Deguara,SF
 18128,football,Dalton Keene,HOU
 18158,football,Tyler Bass,BUF
 18169,football,Darnell Mooney,NYG
@@ -7499,7 +7500,7 @@ id,sport,value,team
 18651,football,Dominik Eberle,DET
 18653,football,Nick Bowers,MIA
 18657,football,Siaosi Mariner,BAL
-18664,football,Cody White,LV
+18664,football,Cody White,MIN
 18666,football,Maurice Ffrench,LAC
 18668,football,Andre Baccellia,ARZ
 18673,football,Justice Shelton-Mosley,KC
@@ -7763,7 +7764,7 @@ id,sport,value,team
 19444,football,Matt Corral,MIN
 19445,football,Christian Watson,GB
 19446,football,Keaontay Ingram,KC
-19447,football,Dameon Pierce,PHI
+19447,football,Dameon Pierce,CHI
 19448,football,Eric Gray,IND
 19449,football,Sam Howell,DAL
 19450,football,Kyren Williams,LA
@@ -8105,7 +8106,7 @@ id,sport,value,team
 20480,football,Derius Davis,LAC
 20481,football,Aidan O'Connell,LV
 20486,football,Chad Ryland,ARZ
-20496,football,Clayton Tune,HOU
+20496,football,Clayton Tune,BUF
 20504,football,Justin Shorter,LV
 20518,football,Dorian Thompson-Robinson,PHI
 20519,football,Jalen Brooks,ARZ
@@ -8246,7 +8247,7 @@ id,sport,value,team
 20997,football,Isaiah Bowser,BUF
 21001,football,Emanuel Wilson,SEA
 21004,football,Dallas Daniels,DEN
-21005,football,Jaleel McLaughlin,CLE
+21005,football,Jaleel McLaughlin,LAC
 21011,football,Nate Adkins,DEN
 21012,football,Taylor Grimes,DEN
 21014,football,Kris Leach,DEN
@@ -8660,7 +8661,7 @@ id,sport,value,team
 22269,football,Chimere Dike,TEN
 22272,football,Jaylin Lane,WAS
 22279,football,Tyler Loop,BAL
-22283,football,LaJohntay Wester,BAL
+22283,football,LaJohntay Wester,NYG
 22287,football,Jackson Hawes,BUF
 22291,football,Jimmy Horn Jr.,CLE
 22292,football,JP Richardson,CHI
@@ -8767,7 +8768,7 @@ id,sport,value,team
 22616,football,Kayron Lynch-Adams,CAR
 22620,football,DeMeer Blankumsee,NE
 22623,football,Lan Larison,NE
-22625,football,Ke'Shawn Williams,CIN
+22625,football,Ke'Shawn Williams,ARZ
 22626,football,Roc Taylor,CAR
 22627,football,DJ Thomas-Jones,PIT
 22629,football,JJ Galbreath,IND
@@ -8989,7 +8990,7 @@ id,sport,value,team
 23290,football,Luke Wysong,MIN
 23292,football,Kejon Owens,MIN
 23293,football,Marcus Sanders Jr.,MIN
-23295,football,Dillon Bell,MIN
+23295,football,Dillon Bell,CLE
 23298,football,Shaleak Knotts,MIN
 23302,football,CJ Donaldson,NO
 23309,football,Mason Shipley,NO

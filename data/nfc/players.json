@@ -584,7 +584,7 @@
   {
     "id": 7931,
     "sport": "baseball",
-    "team": "DET",
+    "team": "SF",
     "value": "Kenley Jansen"
   },
   {
@@ -2264,7 +2264,7 @@
   {
     "id": 8773,
     "sport": "baseball",
-    "team": "CWS",
+    "team": "MIA",
     "value": "Randal Grichuk"
   },
   {
@@ -3356,7 +3356,7 @@
   {
     "id": 9087,
     "sport": "baseball",
-    "team": "CHC",
+    "team": "TB",
     "value": "Matthew Boyd"
   },
   {
@@ -4070,7 +4070,7 @@
   {
     "id": 9290,
     "sport": "baseball",
-    "team": "HOU",
+    "team": "MIN",
     "value": "Steven Okert"
   },
   {
@@ -5216,7 +5216,7 @@
   {
     "id": 9555,
     "sport": "baseball",
-    "team": "CHC",
+    "team": "LAD",
     "value": "Clay Holmes"
   },
   {
@@ -6290,7 +6290,7 @@
   {
     "id": 9778,
     "sport": "baseball",
-    "team": "DET",
+    "team": "PHI",
     "value": "Gleyber Torres"
   },
   {
@@ -6368,7 +6368,7 @@
   {
     "id": 9791,
     "sport": "baseball",
-    "team": "ARZ",
+    "team": "MLW",
     "value": "Michael Soroka"
   },
   {
@@ -6734,7 +6734,7 @@
   {
     "id": 9863,
     "sport": "baseball",
-    "team": "BOS",
+    "team": "ATH",
     "value": "Isiah Kiner-Falefa"
   },
   {
@@ -6980,7 +6980,7 @@
   {
     "id": 9919,
     "sport": "baseball",
-    "team": "SD",
+    "team": "PHI",
     "value": "Ramon Laureano"
   },
   {
@@ -7610,7 +7610,7 @@
   {
     "id": 10048,
     "sport": "baseball",
-    "team": "NYM",
+    "team": "ATH",
     "value": "Robert Stock"
   },
   {
@@ -7688,7 +7688,7 @@
   {
     "id": 10067,
     "sport": "baseball",
-    "team": "ATH",
+    "team": "TB",
     "value": "Jeffrey Springs"
   },
   {
@@ -7880,7 +7880,7 @@
   {
     "id": 10109,
     "sport": "baseball",
-    "team": "TOR",
+    "team": "KC",
     "value": "Myles Straw"
   },
   {
@@ -8258,7 +8258,7 @@
   {
     "id": 10180,
     "sport": "baseball",
-    "team": "HOU",
+    "team": "PHI",
     "value": "Daulton Varsho"
   },
   {
@@ -9158,7 +9158,7 @@
   {
     "id": 10338,
     "sport": "baseball",
-    "team": "KC",
+    "team": "WAS",
     "value": "Taylor Hearn"
   },
   {
@@ -10568,7 +10568,7 @@
   {
     "id": 10634,
     "sport": "baseball",
-    "team": "MIA",
+    "team": "STL",
     "value": "Pete Fairbanks"
   },
   {
@@ -10598,7 +10598,7 @@
   {
     "id": 10640,
     "sport": "baseball",
-    "team": "CHC",
+    "team": "BOS",
     "value": "Aaron Civale"
   },
   {
@@ -10832,7 +10832,7 @@
   {
     "id": 10684,
     "sport": "baseball",
-    "team": "TB",
+    "team": "CIN",
     "value": "Cole Sulser"
   },
   {
@@ -11426,7 +11426,7 @@
   {
     "id": 10803,
     "sport": "baseball",
-    "team": "SEA",
+    "team": "NYY",
     "value": "Michael Rucker"
   },
   {
@@ -11486,7 +11486,7 @@
   {
     "id": 10824,
     "sport": "baseball",
-    "team": "BOS",
+    "team": "SD",
     "value": "Jarren Duran"
   },
   {
@@ -12134,7 +12134,7 @@
   {
     "id": 10937,
     "sport": "baseball",
-    "team": "BOS",
+    "team": "PIT",
     "value": "Connor Wong"
   },
   {
@@ -14438,7 +14438,7 @@
   {
     "id": 11383,
     "sport": "baseball",
-    "team": "CLE",
+    "team": "ATL",
     "value": "Jose Tena"
   },
   {
@@ -14522,7 +14522,7 @@
   {
     "id": 11401,
     "sport": "baseball",
-    "team": "SD",
+    "team": "PIT",
     "value": "JP Sears"
   },
   {
@@ -16256,7 +16256,7 @@
   {
     "id": 11775,
     "sport": "baseball",
-    "team": "KC",
+    "team": "PIT",
     "value": "Nolan Hoffman"
   },
   {
@@ -16322,7 +16322,7 @@
   {
     "id": 11786,
     "sport": "baseball",
-    "team": "NYY",
+    "team": "SEA",
     "value": "Jose Caballero"
   },
   {
@@ -18998,7 +18998,7 @@
   {
     "id": 12283,
     "sport": "baseball",
-    "team": "SF",
+    "team": "TOR",
     "value": "Carson Seymour"
   },
   {
@@ -19922,7 +19922,7 @@
   {
     "id": 12457,
     "sport": "baseball",
-    "team": "COL",
+    "team": "TEX",
     "value": "Hayden Harris"
   },
   {
@@ -19964,7 +19964,7 @@
   {
     "id": 12465,
     "sport": "baseball",
-    "team": "WAS",
+    "team": "NYY",
     "value": "Philip Abner"
   },
   {
@@ -20450,7 +20450,7 @@
   {
     "id": 12547,
     "sport": "baseball",
-    "team": "PIT",
+    "team": "KC",
     "value": "Jack Brannigan"
   },
   {
@@ -20996,7 +20996,7 @@
   {
     "id": 12652,
     "sport": "baseball",
-    "team": "NYM",
+    "team": "SEA",
     "value": "Jack Anderson"
   },
   {
@@ -21524,7 +21524,7 @@
   {
     "id": 12741,
     "sport": "baseball",
-    "team": "TOR",
+    "team": "SF",
     "value": "Brendan Cellucci"
   },
   {
@@ -22306,6 +22306,12 @@
     "sport": "baseball",
     "team": "LAD",
     "value": "Adam Serwinowski"
+  },
+  {
+    "id": 12881,
+    "sport": "baseball",
+    "team": "NYM",
+    "value": "Riley Thompson"
   },
   {
     "id": 1015,
@@ -41918,7 +41924,7 @@
   {
     "id": 17008,
     "sport": "football",
-    "team": "IND",
+    "team": "ATL",
     "value": "Daniel Jones"
   },
   {
@@ -44006,7 +44012,7 @@
   {
     "id": 18022,
     "sport": "football",
-    "team": "ARZ",
+    "team": "TEN",
     "value": "James Proche II"
   },
   {
@@ -44132,7 +44138,7 @@
   {
     "id": 18104,
     "sport": "football",
-    "team": "LAC",
+    "team": "SF",
     "value": "Josiah Deguara"
   },
   {
@@ -45002,7 +45008,7 @@
   {
     "id": 18664,
     "sport": "football",
-    "team": "LV",
+    "team": "MIN",
     "value": "Cody White"
   },
   {
@@ -46586,7 +46592,7 @@
   {
     "id": 19447,
     "sport": "football",
-    "team": "PHI",
+    "team": "CHI",
     "value": "Dameon Pierce"
   },
   {
@@ -48638,7 +48644,7 @@
   {
     "id": 20496,
     "sport": "football",
-    "team": "HOU",
+    "team": "BUF",
     "value": "Clayton Tune"
   },
   {
@@ -49484,7 +49490,7 @@
   {
     "id": 21005,
     "sport": "football",
-    "team": "CLE",
+    "team": "LAC",
     "value": "Jaleel McLaughlin"
   },
   {
@@ -51968,7 +51974,7 @@
   {
     "id": 22283,
     "sport": "football",
-    "team": "BAL",
+    "team": "NYG",
     "value": "LaJohntay Wester"
   },
   {
@@ -52610,7 +52616,7 @@
   {
     "id": 22625,
     "sport": "football",
-    "team": "CIN",
+    "team": "ARZ",
     "value": "Ke'Shawn Williams"
   },
   {
@@ -53942,7 +53948,7 @@
   {
     "id": 23295,
     "sport": "football",
-    "team": "MIN",
+    "team": "CLE",
     "value": "Dillon Bell"
   },
   {

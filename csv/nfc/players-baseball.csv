@@ -96,7 +96,7 @@ id,value,team
 7916,Justin O'Conner,TB
 7918,Daniel Nava,PIT
 7924,Brian Schlitter,ATH
-7931,Kenley Jansen,DET
+7931,Kenley Jansen,SF
 7932,Fernando Abad,COL
 7938,Anthony Gose,KC
 7954,Michael Kirkman,ATL
@@ -376,7 +376,7 @@ id,value,team
 8769,Scott Carroll,CHC
 8771,Mike Morin,MIA
 8772,Greg Garcia,DET
-8773,Randal Grichuk,CWS
+8773,Randal Grichuk,MIA
 8775,Robbie Ray,SD
 8781,Chase Anderson,TEX
 8782,Caleb Joseph,NYM
@@ -558,7 +558,7 @@ id,value,team
 9082,Nick Rumbelow,SEA
 9083,Diego Moreno,CLE
 9085,Jonathan Aro,SD
-9087,Matthew Boyd,CHC
+9087,Matthew Boyd,TB
 9093,Jeff Ferrell,BAL
 9095,Dusty Coleman,SD
 9099,Cheslor Cuthbert,CIN
@@ -677,7 +677,7 @@ id,value,team
 9285,Ty Blach,CHC
 9286,Ray Black,MLW
 9289,Derek Law,ARZ
-9290,Steven Okert,HOU
+9290,Steven Okert,MIN
 9292,Chris Stratton,LAD
 9294,Carlos Estevez,KC
 9295,German Marquez,SD
@@ -868,7 +868,7 @@ id,value,team
 9549,Mitch Garver,SEA
 9550,Daniel Palka,CWS
 9553,Felix Jorge,MIN
-9555,Clay Holmes,CHC
+9555,Clay Holmes,LAD
 9556,Eliezer Alvarez,TEX
 9557,Edmundo Sosa,MIN
 9558,Magneuris Sierra,LAA
@@ -1047,7 +1047,7 @@ id,value,team
 9775,Ronald Acuna Jr.,ATL
 9776,Nick Senzel,CWS
 9777,Scott Kingery,CHC
-9778,Gleyber Torres,DET
+9778,Gleyber Torres,PHI
 9779,Michael Kopech,LAD
 9780,Chance Adams,KC
 9781,Brendan Rodgers,HOU
@@ -1060,7 +1060,7 @@ id,value,team
 9788,Jake Bauers,BOS
 9789,Tyler O'Neill,BAL
 9790,Kolby Allard,CLE
-9791,Michael Soroka,ARZ
+9791,Michael Soroka,MLW
 9792,A.J. Puk,WAS
 9793,Stephen Gonsalves,BOS
 9794,Justus Sheffield,SEA
@@ -1121,7 +1121,7 @@ id,value,team
 9859,Julian Merryweather,CHC
 9860,Zack Littell,ARZ
 9862,Jose Trevino,CIN
-9863,Isiah Kiner-Falefa,BOS
+9863,Isiah Kiner-Falefa,ATH
 9864,Jonathan Hernandez,LAD
 9869,Cionel Perez,NYM
 9870,Luis Guillorme,HOU
@@ -1162,7 +1162,7 @@ id,value,team
 9916,Trevor Oaks,SF
 9917,Dennis Santana,ARZ
 9918,Colten Brewer,CHC
-9919,Ramon Laureano,SD
+9919,Ramon Laureano,PHI
 9921,Lucas Erceg,KC
 9922,Luis Urias,TOR
 9923,Scott Barlow,ATH
@@ -1267,7 +1267,7 @@ id,value,team
 10044,Austin Davis,SD
 10045,Stevie Wilkerson,BAL
 10047,Drew Smith,NYM
-10048,Robert Stock,NYM
+10048,Robert Stock,ATH
 10049,Wes Parsons,CLE
 10051,Willians Astudillo,MIA
 10052,Ryan Meisinger,LAD
@@ -1280,7 +1280,7 @@ id,value,team
 10062,Michael Perez,NYM
 10064,Dakota Hudson,COL
 10066,Cody Carroll,BAL
-10067,Jeffrey Springs,ATH
+10067,Jeffrey Springs,TB
 10068,Brandon Lowe,PIT
 10069,Trey Wingenter,CHC
 10070,Brett Kennedy,CIN
@@ -1312,7 +1312,7 @@ id,value,team
 10105,Joe Hudson,NYM
 10106,C.D. Pelham,CHC
 10108,Matt Hall,BOS
-10109,Myles Straw,TOR
+10109,Myles Straw,KC
 10110,Sherman Johnson,CIN
 10111,Harold Castro,COL
 10112,John Means,CLE
@@ -1375,7 +1375,7 @@ id,value,team
 10177,Danny Diaz,BOS
 10178,Darwinzon Hernandez,NYM
 10179,Daulton Jefferies,PIT
-10180,Daulton Varsho,HOU
+10180,Daulton Varsho,PHI
 10181,David Peterson,COL
 10182,Daz Cameron,TOR
 10183,Dean Kremer,MIN
@@ -1525,7 +1525,7 @@ id,value,team
 10335,Simeon Woods Richardson,TOR
 10336,Sixto Sanchez,MIA
 10337,Spencer Howard,CLE
-10338,Taylor Hearn,KC
+10338,Taylor Hearn,WAS
 10339,Taylor Trammell,HOU
 10340,Taylor Widener,ARZ
 10341,Telmito Agustin,WAS
@@ -1760,12 +1760,12 @@ id,value,team
 10630,Mike Shawaryn,BOS
 10631,Tayler Scott,HOU
 10632,Phillips Valdez,SEA
-10634,Pete Fairbanks,MIA
+10634,Pete Fairbanks,STL
 10635,Phillip Diehl,CIN
 10636,Stephen Nogosek,NYM
 10637,Sean Poppen,SD
 10638,Locke St. John,NYM
-10640,Aaron Civale,CHC
+10640,Aaron Civale,BOS
 10641,Mike Brosseau,MLW
 10642,Chris Mazza,TB
 10644,Alex Young,NYM
@@ -1804,7 +1804,7 @@ id,value,team
 10681,David Bednar,NYY
 10682,Deivy Grullon,TB
 10683,Sam Haggerty,TEX
-10684,Cole Sulser,TB
+10684,Cole Sulser,CIN
 10685,Ronald Bolanos,KC
 10686,Danny Mendick,CWS
 10688,Gabe Speier,SEA
@@ -1903,7 +1903,7 @@ id,value,team
 10800,Dany Jimenez,ATH
 10801,Mark Payton,CWS
 10802,Vimael Machin,COL
-10803,Michael Rucker,SEA
+10803,Michael Rucker,NYY
 10804,Trevor Megill,MLW
 10805,Steele Walker,SF
 10806,Zac Lowther,BAL
@@ -1913,7 +1913,7 @@ id,value,team
 10821,Eli White,BOS
 10822,Riley Greene,DET
 10823,Matt Milburn,ATH
-10824,Jarren Duran,BOS
+10824,Jarren Duran,SD
 10825,Jose Barrero,BAL
 10826,Sam Huff,BAL
 10827,Joey Gerber,NYM
@@ -2021,7 +2021,7 @@ id,value,team
 10934,Austin Cox,ATL
 10935,Daniel Tillo,KC
 10936,Tyler Zuber,MIA
-10937,Connor Wong,BOS
+10937,Connor Wong,PIT
 10938,Robinson Leyer,BOS
 10939,Domingo Tapia,SD
 10940,Max McDowell,NYY
@@ -2405,7 +2405,7 @@ id,value,team
 11379,Felix Bautista,BAL
 11380,Logan Gillaspie,SD
 11382,Jhonkensy Noel,BAL
-11383,Jose Tena,CLE
+11383,Jose Tena,ATL
 11386,Konnor Pilkington,WAS
 11387,Maikel Garcia,SEA
 11388,Jonathan Bowlan,PHI
@@ -2419,7 +2419,7 @@ id,value,team
 11398,Jorbit Vivas,WAS
 11399,James Outman,DET
 11400,Jose Butto,TEX
-11401,JP Sears,SD
+11401,JP Sears,PIT
 11403,Drey Jameson,ARZ
 11405,Nick Plummer,NYM
 11406,Joey Wiemer,WAS
@@ -2708,7 +2708,7 @@ id,value,team
 11772,Angel Felipe,ATH
 11773,Juan Brito,CIN
 11774,AJ Smith-Shawver,ATL
-11775,Nolan Hoffman,KC
+11775,Nolan Hoffman,PIT
 11776,Jose Fermin,STL
 11777,Hobie Harris,WAS
 11778,Dominic Canzone,SEA
@@ -2719,7 +2719,7 @@ id,value,team
 11783,McKinley Moore,NYY
 11784,Jesse Scholtens,TB
 11785,Braden Bristo,DET
-11786,Jose Caballero,NYY
+11786,Jose Caballero,SEA
 11787,Mason Miller,SD
 11788,Zach Muckenhirn,SEA
 11789,David Fry,CLE
@@ -3165,7 +3165,7 @@ id,value,team
 12279,Jhostynxon Garcia,PIT
 12280,Hunter Dobbins,STL
 12282,Carson Ragsdale,ATL
-12283,Carson Seymour,SF
+12283,Carson Seymour,TOR
 12284,Travis Adams,MIN
 12285,Marco Raya,MIN
 12286,Luis Mey,CIN
@@ -3319,14 +3319,14 @@ id,value,team
 12454,Andrew Alvarez,WAS
 12455,Mitch Farris,LAA
 12456,Carter Jensen,KC
-12457,Hayden Harris,COL
+12457,Hayden Harris,TEX
 12458,Nick Raquet,BAL
 12459,Connelly Early,WAS
 12460,Cody Laweryson,MIN
 12461,Zach Cole,HOU
 12462,Denzer Guzman,LAA
 12463,Trey Yesavage,TOR
-12465,Philip Abner,WAS
+12465,Philip Abner,NYY
 12466,Jhancarlos Lara,WAS
 12467,Austin Pope,ARZ
 12468,Dylan Ross,NYM
@@ -3407,7 +3407,7 @@ id,value,team
 12544,Nick Morabito,NYM
 12545,Phillip Glasser,WAS
 12546,Josh White,TEX
-12547,Jack Brannigan,PIT
+12547,Jack Brannigan,KC
 12548,Brandan Bidois,MIA
 12549,Wilber Dotel,PIT
 12550,Tyler Samaniego,BOS
@@ -3498,7 +3498,7 @@ id,value,team
 12647,Seth Hernandez,PIT
 12649,Blaze Jordan,STL
 12651,Tyler Schweitzer,CWS
-12652,Jack Anderson,NYM
+12652,Jack Anderson,SEA
 12653,Gavin Collyer,TEX
 12654,Felix Reyes,PHI
 12655,Trevor Martin,LAA
@@ -3586,7 +3586,7 @@ id,value,team
 12738,Brock Rodden,SEA
 12739,Brett Callahan,DET
 12740,Wyatt Olds,BOS
-12741,Brendan Cellucci,TOR
+12741,Brendan Cellucci,SF
 12742,Matt Wilkinson,SF
 12743,Mark Manfredi,COL
 12744,Erik Tolman,WAS
@@ -3717,3 +3717,4 @@ id,value,team
 12874,Cameron Wagoner,MLW
 12875,Jackson Nezuh,HOU
 12876,Adam Serwinowski,LAD
+12881,Riley Thompson,NYM

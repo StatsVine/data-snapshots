@@ -881,7 +881,7 @@ id,sport,value,team
 9567,baseball,Jesmuel Valentin,PHI
 9568,baseball,Elniery Garcia,PHI
 9569,baseball,Ricardo Pinto,PHI
-9570,baseball,Nick Pivetta,SD
+9570,baseball,Nick Pivetta,WAS
 9572,baseball,Adam Engel,SD
 9573,baseball,Jacob May,CWS
 9574,baseball,Brad Goldberg,CWS
@@ -3057,7 +3057,7 @@ id,sport,value,team
 12159,baseball,Ben Casparius,LAD
 12160,baseball,Jack Neely,CHC
 12161,baseball,J.T. Ginn,ATH
-12162,baseball,Jeff Criswell,COL
+12162,baseball,Jeff Criswell,HOU
 12163,baseball,Luis Peralta,CHC
 12164,baseball,Ryan Zeferjahn,CHC
 12165,baseball,Brady Feigl,PIT
@@ -3550,7 +3550,7 @@ id,sport,value,team
 12702,baseball,Sean Keys,TOR
 12703,baseball,Joshua Kuroda-Grauer,ATH
 12704,baseball,Ivan Johnson,CIN
-12705,baseball,Garrett Stallings,MLW
+12705,baseball,Garrett Stallings,HOU
 12706,baseball,Ben Hansen,ATH
 12707,baseball,Randal Diaz,BAL
 12708,baseball,Jefry Yan,NYM
@@ -3718,6 +3718,7 @@ id,sport,value,team
 12875,baseball,Jackson Nezuh,HOU
 12876,baseball,Adam Serwinowski,LAD
 12881,baseball,Riley Thompson,NYM
+12882,baseball,Devin Taylor,ATH
 1015,basketball,Tyson Chandler,HOU
 1023,basketball,Joe Johnson,BOS
 1091,basketball,Mike James,BKN
@@ -6566,7 +6567,7 @@ id,sport,value,team
 15533,football,Corey Clement,ARZ
 15539,football,K.D. Cannon,DAL
 15540,football,Cole Hikutini,NYG
-15542,football,Nick Mullens,JAX
+15542,football,Nick Mullens,SEA
 15548,football,Trey Griffey,PIT
 15555,football,Johnny Mundt,PHI
 15563,football,Scott Orndoff,PHI
@@ -6770,7 +6771,7 @@ id,sport,value,team
 16303,football,Damion Ratley,MIN
 16305,football,Troy Fumagalli,MIN
 16309,football,Nick Bawden,HOU
-16312,football,Marquez Valdes-Scantling,PIT
+16312,football,Marquez Valdes-Scantling,DAL
 16315,football,Jordan Thomas,ATL
 16318,football,Jordan Wilkins,CLE
 16332,football,Dylan Cantrell,WAS
@@ -7242,7 +7243,7 @@ id,sport,value,team
 17862,football,Devlin Hodges,LA
 17864,football,Parker Hesse,DET
 17866,football,Joe Parker,TEN
-17870,football,Craig Reynolds,WAS
+17870,football,Craig Reynolds,TB
 17874,football,Jalen Greene,LA
 17876,football,Joe Horn,BAL
 17878,football,Juston Christian,BAL
@@ -7308,7 +7309,7 @@ id,sport,value,team
 17993,football,Brycen Hopkins,LA
 17994,football,Salvon Ahmed,CHI
 17995,football,Michael Pittman Jr.,PIT
-17996,football,AJ Dillon,CAR
+17996,football,AJ Dillon,PHI
 17997,football,Jordan Love,GB
 17998,football,La'Mical Perine,PIT
 17999,football,Jalen Hurts,PHI
@@ -8107,7 +8108,7 @@ id,sport,value,team
 20481,football,Aidan O'Connell,LV
 20486,football,Chad Ryland,ARZ
 20496,football,Clayton Tune,BUF
-20504,football,Justin Shorter,LV
+20504,football,Justin Shorter,PHI
 20518,football,Dorian Thompson-Robinson,PHI
 20519,football,Jalen Brooks,ARZ
 20526,football,Antoine Green,DET
@@ -8410,7 +8411,7 @@ id,sport,value,team
 21548,football,Tayvion Robinson,CAR
 21550,football,DeAngelo Hardy,BAL
 21552,football,Chris Collier,LV
-21553,football,Dayton Wade,BAL
+21553,football,Dayton Wade,MIN
 21556,football,Isaiah Washington,BAL
 21560,football,Xavier Johnson,CIN
 21561,football,Lawrence Keys,DET

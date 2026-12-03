@@ -5294,7 +5294,7 @@
   {
     "id": 9570,
     "sport": "baseball",
-    "team": "SD",
+    "team": "WAS",
     "value": "Nick Pivetta"
   },
   {
@@ -18350,7 +18350,7 @@
   {
     "id": 12162,
     "sport": "baseball",
-    "team": "COL",
+    "team": "HOU",
     "value": "Jeff Criswell"
   },
   {
@@ -21308,7 +21308,7 @@
   {
     "id": 12705,
     "sport": "baseball",
-    "team": "MLW",
+    "team": "HOU",
     "value": "Garrett Stallings"
   },
   {
@@ -22312,6 +22312,12 @@
     "sport": "baseball",
     "team": "NYM",
     "value": "Riley Thompson"
+  },
+  {
+    "id": 12882,
+    "sport": "baseball",
+    "team": "ATH",
+    "value": "Devin Taylor"
   },
   {
     "id": 1015,
@@ -39404,7 +39410,7 @@
   {
     "id": 15542,
     "sport": "football",
-    "team": "JAX",
+    "team": "SEA",
     "value": "Nick Mullens"
   },
   {
@@ -40628,7 +40634,7 @@
   {
     "id": 16312,
     "sport": "football",
-    "team": "PIT",
+    "team": "DAL",
     "value": "Marquez Valdes-Scantling"
   },
   {
@@ -43460,7 +43466,7 @@
   {
     "id": 17870,
     "sport": "football",
-    "team": "WAS",
+    "team": "TB",
     "value": "Craig Reynolds"
   },
   {
@@ -43856,7 +43862,7 @@
   {
     "id": 17996,
     "sport": "football",
-    "team": "CAR",
+    "team": "PHI",
     "value": "AJ Dillon"
   },
   {
@@ -48650,7 +48656,7 @@
   {
     "id": 20504,
     "sport": "football",
-    "team": "LV",
+    "team": "PHI",
     "value": "Justin Shorter"
   },
   {
@@ -50468,7 +50474,7 @@
   {
     "id": 21553,
     "sport": "football",
-    "team": "BAL",
+    "team": "MIN",
     "value": "Dayton Wade"
   },
   {

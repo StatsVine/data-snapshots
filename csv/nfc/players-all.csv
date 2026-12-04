@@ -3719,6 +3719,7 @@ id,sport,value,team
 12876,baseball,Adam Serwinowski,LAD
 12881,baseball,Riley Thompson,NYM
 12882,baseball,Devin Taylor,ATH
+12883,baseball,Zach Ehrhard,LAD
 1015,basketball,Tyson Chandler,HOU
 1023,basketball,Joe Johnson,BOS
 1091,basketball,Mike James,BKN
@@ -4206,7 +4207,7 @@ id,sport,value,team
 2703,basketball,Ben Bentil,DAL
 2704,basketball,Abdel Nader,PHO
 2705,basketball,Jaylen Brown,PHI
-2706,basketball,Dejounte Murray,NO
+2706,basketball,Dejounte Murray,PHO
 2707,basketball,Pascal Siakam,IND
 2708,basketball,Fred VanVleet,HOU
 2709,basketball,Jarrod Uthoff,NO
@@ -4951,7 +4952,7 @@ id,sport,value,team
 3515,basketball,Jonathan Kuminga,MIN
 3516,basketball,Usman Garuba,GS
 3517,basketball,Alperen Sengun,HOU
-3518,basketball,Jalen Green,PHO
+3518,basketball,Jalen Green,NO
 3519,basketball,Juhann Begarin,BOS
 3520,basketball,Georgios Kalaitzakis,OKC
 3521,basketball,Isaiah Todd,MEM
@@ -7309,7 +7310,7 @@ id,sport,value,team
 17993,football,Brycen Hopkins,LA
 17994,football,Salvon Ahmed,CHI
 17995,football,Michael Pittman Jr.,PIT
-17996,football,AJ Dillon,PHI
+17996,football,A.J. Dillon,PHI
 17997,football,Jordan Love,GB
 17998,football,La'Mical Perine,PIT
 17999,football,Jalen Hurts,PHI

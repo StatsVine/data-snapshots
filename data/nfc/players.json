@@ -22320,6 +22320,12 @@
     "value": "Devin Taylor"
   },
   {
+    "id": 12883,
+    "sport": "baseball",
+    "team": "LAD",
+    "value": "Zach Ehrhard"
+  },
+  {
     "id": 1015,
     "sport": "basketball",
     "team": "HOU",
@@ -25244,7 +25250,7 @@
   {
     "id": 2706,
     "sport": "basketball",
-    "team": "NO",
+    "team": "PHO",
     "value": "Dejounte Murray"
   },
   {
@@ -29714,7 +29720,7 @@
   {
     "id": 3518,
     "sport": "basketball",
-    "team": "PHO",
+    "team": "NO",
     "value": "Jalen Green"
   },
   {
@@ -43863,7 +43869,7 @@
     "id": 17996,
     "sport": "football",
     "team": "PHI",
-    "value": "AJ Dillon"
+    "value": "A.J. Dillon"
   },
   {
     "id": 17997,

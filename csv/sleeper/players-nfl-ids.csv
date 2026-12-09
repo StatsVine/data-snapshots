@@ -150,7 +150,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 10877,true,Mazi Smith,GB,DL,Active,,24146,,c5f16907-ee7e-4bbc-8c8b-27f3d307f6b9,B89162313279,16864,,8f71baa6-45f2-4b27-8d26-508290a50604,,1164531,
 10878,true,Deonte Banks,NYG,DB,Active,,24183,,e96a8128-90a0-40e9-8432-378ad61d25eb,4CF3FE7BEFA6,16727,,e905a38b-bf94-4d46-b9e3-a7b534258a20,,1172330,
 10879,true,Calijah Kancey,TB,DL,Active,,24209,,8960cc90-3018-489a-8781-19daa6486957,48A29230323D,16768,,cabe57e5-4675-40cf-9090-58c63f823e70,,1176715,
-1088,true,Kelvin Beachum,,OL,Active,15035,13913,00-0029316,b7960bad-7b27-4377-86a6-72151c29753c,4D34E5EC704E,8243,7687,d96246d7-aa2c-4d05-9c58-8d6bc5e20cdf,,401637,25958
+1088,true,Kelvin Beachum,DET,OL,Active,15035,13913,00-0029316,b7960bad-7b27-4377-86a6-72151c29753c,4D34E5EC704E,8243,7687,d96246d7-aa2c-4d05-9c58-8d6bc5e20cdf,,401637,25958
 10880,true,Jack Campbell,DET,LB,Inactive,,24113,,434b429f-1234-4752-ada1-99ac0e77f8fb,1B3032066476,17152,,1f7ce27f-61ef-47e5-bd48-eac4b1c0228f,,1168907,
 10881,true,Christian Gonzalez,NE,DB,Active,,24097,,8933da71-b086-409e-80dc-eec2c41e2084,5ED6CE4EDFBB,16683,,e847f127-f5f4-41a0-87bb-b89e546e0df4,,1225670,
 10882,true,Emmanuel Forbes Jr.,LAR,CB,Active,,24108,,a4f4ba68-fd90-48d7-9928-8bb40af04fa3,8174293BE80B,17336,,0c767043-de67-4d90-af09-95c45a8ceeaa,,1231586,
@@ -169,7 +169,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 10894,true,DJ Turner II,CIN,DB,Active,,24106,,c68dc788-3472-4ff0-b100-d4f9d3ad0281,75F40D44AF39,16857,,7db46644-05bb-41b5-938a-e93a50e1d6c4,,1181733,
 10895,true,O'Cyrus Torrence,BUF,OL,Active,,24155,,727d5cde-637d-4363-bddf-79f5e57eaf8b,3C488DDCA969,17122,,dac7972d-044d-41c6-9510-14707667e7b0,,1180413,
 10896,true,John Michael Schmitz Jr.,NYG,OL,Active,,24158,,76ca51e2-cf5c-4136-ae95-0688822dece3,368A1D5D83C2,16799,,11f869d4-b98a-41ba-9da9-8df408ebe6b3,,976471,
-10897,true,Tyrique Stevenson Sr.,CHI,CB,Active,,24239,,e59253be-9de9-4dd5-8609-07bb2f2f20de,539471F968CF,17120,,64d9cda4-1ff4-4b21-bdba-586877c70813,,1172056,
+10897,true,Tyrique Stevenson Sr.,,CB,Active,,24239,,e59253be-9de9-4dd5-8609-07bb2f2f20de,539471F968CF,17120,,64d9cda4-1ff4-4b21-bdba-586877c70813,,1172056,
 10898,true,Tuli Tuipulotu,LAC,DL,Active,,24085,,3febd095-0e5c-4b91-81d0-097e61328129,67322196FFB7,16822,,8b3391ab-5126-4ed8-b181-59723f7f5a99,,1248757,
 10899,true,Gervon Dexter Sr.,ATL,DL,Active,,24111,,351c65e3-32c3-43db-a179-f5bdc77e4e6e,518D4B3D0E70,17174,,fd3922bc-d7bf-4f2e-9255-d297a86b43d5,,1243089,
 109,false,Danny Lansanah,,LB,Inactive,11762,2957,,,,9160,,e97d7bc9-0906-404c-8090-98ea7b75bbee,,,9136
@@ -238,7 +238,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 10956,true,Dawand Jones,CLE,OL,Active,,24103,,79cf44cb-e8ce-4615-8d3a-927b4ae00ac5,DE53BBB5BD83,16883,,f03da4ea-20c4-4afd-9477-038983b9b592,,1174708,
 10957,true,Adetomiwa Adebawore,IND,DL,Active,,24258,,17f0a811-27b2-404d-bea5-bdd53a66ab22,AB0E14B63423,16731,,6ca4cb4d-c6ea-4a5e-875e-c32922c2fbe5,,1173220,
 10958,true,Dylan Horton,HOU,DL,Inactive,,24280,,ccec867d-1421-4cb8-914d-868a0847858a,0D1FBDD76985,16955,,98002b7f-d453-4585-893c-ea52296bbc56,,1130664,
-10959,true,Anthony Bradford,SEA,OL,Active,,24185,,0086aa50-ed30-4865-b917-3e5881201d12,0379A84779B2,16846,,a05d2d71-0620-4474-8e76-5fa93e9a090a,,1161727,
+10959,true,Anthony Bradford,SEA,OL,Inactive,,24185,,0086aa50-ed30-4865-b917-3e5881201d12,0379A84779B2,16846,,a05d2d71-0620-4474-8e76-5fa93e9a090a,,1161727,
 1096,false,Scott Solomon,,LB,Inactive,15028,13950,,,,8331,,7ecb3b2d-a7ce-442a-ae6f-b4f21458088b,,,
 10960,true,Jake Andrews,HOU,OL,Active,,24169,,831796c3-b09c-4882-819f-80e732b92ed9,6B75B315088D,16952,,570f7b2d-1cdc-4307-a334-3cac2c288c33,,1121649,
 10961,true,Blake Freeland,NYJ,OL,Active,,24093,,f0d42751-b55a-43f2-92b1-dcdb68b893b0,489D66350EBC,16920,,23b83203-9ee4-4811-93d5-403958288a96,,1178392,
@@ -263,7 +263,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 10979,true,Olu Oluwatimi,SEA,C,Active,,24157,,b5ab989e-e85b-4602-be92-d6b2b0a5da78,21E3B67AB741,16976,,db576f31-0dbd-46c9-b978-d0d96b273048,,1115462,
 1098,true,Brandon Brooks,PHI,G,Inactive,14962,13959,00-0029679,,,8127,7498,9fe21c07-823a-47a1-a4dd-0c611c0280c5,,406914,25786
 10980,true,SirVocea Dennis,TB,LB,Active,,24268,,628f6140-b3aa-485a-bca9-29e168f089f9,6A90C0452F56,16737,,c5a8f0e1-b5ff-4018-b4da-3676ac12207e,,1176687,
-10981,true,Colby Sorsdal,NO,OL,Active,,24477,,16fe4458-39a1-4aeb-b7cc-12f93c21b303,131EC218EEDE,17407,,37c4c213-f714-4624-a9f7-17f7d1b80343,,1113430,
+10981,true,Colby Sorsdal,,OL,Active,,24477,,16fe4458-39a1-4aeb-b7cc-12f93c21b303,131EC218EEDE,17407,,37c4c213-f714-4624-a9f7-17f7d1b80343,,1113430,
 10982,true,Mike Morris,SEA,DE,Active,,24361,,15fa7bd8-3a01-4334-8d05-8e4048030294,60079153F62A,16861,,2697a8a5-c22d-4290-a266-5b153bf384e3,,1181700,
 10983,true,Sean Clifford,CIN,QB,Active,,24476,,d0661774-7226-4ed6-901d-459b67025f07,A009D1DD1FC9,17061,,332b31ed-37a0-4172-acde-f7377c5bdff1,,1067089,
 10984,true,Noah Sewell,CHI,LB,Active,,24131,,05956c88-300a-4203-bf02-cdda53c2ab31,D0E9A49430D5,16756,,3008a8a1-5943-47ff-81ef-1b3367bbbecd,,1213663,
@@ -274,7 +274,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 10989,true,Jaquelin Roy,,DT,Active,,24137,,d0ced99a-b2f1-41bb-acf6-38402076da2b,D60C9BCB0DD1,16749,,bcaf5363-500d-4636-908a-1b0825af689e,,1213370,
 1099,true,Randy Bullock,,K,Active,15091,13961,00-0029421,,D98654D081DF,8222,7610,c7d8781f-b9f6-4e0f-b0b6-29fce3985f3e,469127,469127,25871
 10990,true,Darius Rush,PIT,DB,Active,,24246,,146c238a-7a99-4263-8582-0efd74a7ee71,8082E4FCC7EB,16960,,254842eb-c5ad-4e57-8679-3df5a674a14e,,1106038,
-10991,true,KJ Henry,PIT,DE,Active,,24251,,5bba3dec-c9dc-40d0-8e0f-0133a7bd58f4,4FAC41736FE8,16833,,f1dd548b-fcdf-4819-8c5e-6fff3d29a2f9,,1110710,
+10991,true,KJ Henry,,DE,Active,,24251,,5bba3dec-c9dc-40d0-8e0f-0133a7bd58f4,4FAC41736FE8,16833,,f1dd548b-fcdf-4819-8c5e-6fff3d29a2f9,,1110710,
 10992,true,Yasir Abdullah,ATL,LB,Active,,24386,,9d0c69b8-562f-42c7-a7aa-005fb06e3f61,5F0DB6DCDEF7,16769,,6eef8572-d9b4-4518-a759-19569e381e06,,1121064,
 10993,true,Tre Hawkins,,CB,Active,,24487,,722814ef-8479-49e3-9272-7a765411eb3a,2A2F86E88C51,17364,,a700ea66-61d3-4ca3-bdd5-c537fb2d6ff6,,1218914,
 10994,true,Scott Matlock,LAC,DT,Active,,24457,,988d2e9d-eaf6-4b2f-b36f-91bb46b16968,83D4C02DAF11,16767,,9cedc261-40ff-4fe3-80e1-e128dcceede0,,1130595,
@@ -282,7 +282,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 10996,true,Ochaun Mathis,,DE,Active,,24422,,1f8f6ed1-93f1-4fe7-9b96-98c19b744c77,2BB56326F54F,16699,,f333e5c7-0cab-4876-9f37-0e70a3175d04,,1113484,
 10997,true,Jerrick Reed II,ARI,DB,Active,,24482,,1631ea1e-fdc6-4163-9451-d6b615ace35c,91A29A263827,17347,,d492db9f-35b8-45e9-9e32-acd5dd7d1f42,,1165511,
 10998,true,Jose Ramirez,,DL,Active,,24434,,dc4987b9-7082-49ba-84e8-4fcd23116a6d,1A3E34DAE7C0,17160,,7b582d77-4357-48db-973c-3b92e57272cb,,1166604,
-10999,true,Josh Hayes,TB,CB,Active,,24480,,624ed5b9-32d9-4136-a84c-bbaa7cded3d5,E7A1FD1AB3DA,17409,,95242131-623b-41d0-8898-9d6f71da56f7,,1067878,
+10999,true,Josh Hayes,,CB,Active,,24480,,624ed5b9-32d9-4136-a84c-bbaa7cded3d5,E7A1FD1AB3DA,17409,,95242131-623b-41d0-8898-9d6f71da56f7,,1067878,
 11,false,Garrett Hartley,,K,Inactive,11543,418,,,,,,83f8a30f-829f-4928-9816-7497ce6339c7,,,9222
 110,true,Stephen Gostkowski,,K,Inactive,9704,2982,00-0024333,,,4932,3937,a527b7db-0b52-4379-9e4c-2e08c1fe1bed,177862,,7867
 1100,false,Jared Crick,,DE,Inactive,15019,13962,,,,8138,,9ec9bb80-24ff-42e9-b910-005ade0726b3,406421,,25836
@@ -461,7 +461,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 11158,true,Jalen Sample,,WR,Active,,,,,,17616,,2c5901f0-e8ec-11ed-8531-0b75ebb14b8e,,1446477,
 11159,true,Zion Bowens,,WR,Active,,,,,,17246,,46a2daf0-e8eb-11ed-96b8-55e57d936c8e,,1229022,
 1116,false,Andre Branch,,LB,Inactive,14952,14021,00-0029600,,,8136,7532,ba384269-98b5-47ee-93bb-18a4e71ad0eb,,,25748
-11160,true,Nick Whiteside,DET,CB,Active,,24770,,a6cac500-6585-4c10-9879-696f35c9dd89,CEB08D98C9DB,17617,,746c9640-e8ed-11ed-af6f-21e65a511f8c,,1446478,
+11160,true,Nick Whiteside,,CB,Active,,24770,,a6cac500-6585-4c10-9879-696f35c9dd89,CEB08D98C9DB,17617,,746c9640-e8ed-11ed-af6f-21e65a511f8c,,1446478,
 11161,true,Kendall Smith,,DB,Active,,,,,,17262,,8cb1c5a0-e8ec-11ed-88a4-71db6c560c36,,1057558,
 11162,true,D.J. Stirgus,,CB,Active,,,,,,17445,,d1600450-e8ec-11ed-b22e-01dfbceb55d7,,1251372,
 11163,true,Tim DeMorat,,QB,Active,,,,,,17053,,db7acc50-e8eb-11ed-b137-31f8fbe5b041,,1123628,
@@ -769,7 +769,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 11438,true,Dallas Daniels,,WR,Active,,,,,,17066,,317bd180-f31e-11ed-b2c7-7543a2b9a221,,1224152,
 11439,true,Jaleel McLaughlin,LAC,RB,Active,,24311,,7399a4f4-cbba-4071-b15e-983ba5a1df51,C92FD917D2BE,17319,,60b4ded0-f321-11ed-ab27-e38fa04fd6c0,,1271738,
 1144,true,Cole Beasley,,WR,Inactive,15349,14141,00-0029000,,83B3A7654EE5,8249,7794,7092bb09-a161-4ab9-8d19-fdcf1a91bb3d,460830,460830,26060
-11440,true,Art Green,,CB,Active,,24514,,595926e9-f84a-4139-9664-ce7643d5ff32,D7DCB7CAD433,17360,,6dcf20a0-f31f-11ed-93d5-0b07c9520235,,1216006,
+11440,true,Art Green,NYG,CB,Active,,24514,,595926e9-f84a-4139-9664-ce7643d5ff32,D7DCB7CAD433,17360,,6dcf20a0-f31f-11ed-93d5-0b07c9520235,,1216006,
 11441,true,Thomas Incoom,CAR,LB,Active,,24250,,a2cee42f-1b94-47cf-9a65-31326295d2b8,519F736D270B,17101,,74aef700-f320-11ed-966f-93e2182ac175,,1289445,
 11442,true,Darrious Gaines,,CB,Active,,,,,,,,7a18fda0-f31e-11ed-b84c-21dff39fb0d7,,1125810,
 11443,true,Alex Palczewski,DEN,T,Active,,24551,,ac2a954c-e1a1-40f8-bf25-0586a0ad7bf7,43402888899D,17138,,9e48c440-f322-11ed-9708-f584d834f6a3,,1057547,
@@ -900,7 +900,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 11556,true,Devin Leary,,QB,Active,,,,e5b21820-487f-442f-99f7-b723e2a40d1a,14C992EF4D55,17911,,8e947d6d-f043-4e12-8a42-b7c30732cdeb,,1122502,
 11557,true,Joe Milton,PHI,QB,Active,,25025,,d7ec199d-ea3d-4f7d-bf55-5cfd2bb810c0,0365907C1878,17830,,74043480-24ef-4c26-99d4-18f43d5b41d3,,1112338,
 11558,true,Sam Hartman,WAS,QB,Active,,25109,,46690e9a-a545-4ee8-a711-bb74dcad41ef,980D8A8727DC,17664,,7e65f950-06ee-11ef-82bc-b549600b8321,,1109711,
-11559,true,Michael Penix Jr.,ATL,QB,Active,,23242,,56edcd6a-cd8c-4fb8-957e-9356d3880c44,4CC573CF0E13,17700,,6499a161-b221-4591-b122-d99ece1be64b,,1107478,
+11559,true,Michael Penix Jr.,ATL,QB,Inactive,,23242,,56edcd6a-cd8c-4fb8-957e-9356d3880c44,4CC573CF0E13,17700,,6499a161-b221-4591-b122-d99ece1be64b,,1107478,
 1156,false,Chris Greenwood,,CB,Inactive,15100,14211,,,,,,94a6dec4-9837-4bbc-a3e7-8de297f8d8ea,,,
 11560,true,Caleb Williams,CHI,QB,Active,,24927,,e4099653-fd6e-4060-9ce9-6300823ee168,7A8774F69B72,17695,,49d4b627-3f19-49a8-ae33-f539e0fb1f88,,1286445,
 11561,true,Michael Pratt,,QB,Active,,,,734d1f7e-dc87-4e26-89ea-b329e9860979,A3D327629F9D,16996,,da5f9694-1b77-4f6e-acea-6fc76145f79a,,1214318,
@@ -926,7 +926,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 1158,false,Kellen Moore,,QB,Inactive,14882,14219,,,,8069,7479,742a4673-9df8-4a79-938f-edef65087075,381798,,26399
 11580,true,Dillon Johnson,,RB,Active,,,,,CC666BA8383B,17680,,afad59f0-0701-11ef-b0ca-3d2ccff3ed8f,,1231663,
 11581,true,MarShawn Lloyd,GB,RB,Active,,23211,,3957c011-d221-4b18-b1a8-7033f431b763,BB0614A43AA9,17795,,7b8967bc-a3a5-4aa4-bd1f-2846663ca831,,1213414,
-11582,true,Carson Steele,,RB,Active,,24939,,8168fc2c-2c8a-4da7-8251-8ebb8c9707cd,371C1ED4EEC8,17909,,56312980-07cc-11ef-ae1a-ef16ff05bbda,,1319219,
+11582,true,Carson Steele,PHI,RB,Active,,24939,,8168fc2c-2c8a-4da7-8251-8ebb8c9707cd,371C1ED4EEC8,17909,,56312980-07cc-11ef-ae1a-ef16ff05bbda,,1319219,
 11583,true,Jonathon Brooks,CAR,RB,Active,,24944,,95ba8f44-f54d-41b8-a093-216358b72aac,84C4F05F8EFF,17747,,5c842941-844b-4f6a-bce4-26b377146674,,1326601,
 11584,true,Bucky Irving,TB,RB,Active,,24967,,3012395f-ace0-482d-a616-8c3f7a4918d8,A45A1C03F17B,17784,,c5249c6f-bd1b-4352-8228-de2bd499ca0d,,1287923,
 11585,false,Player Invalid,,RB,Inactive,,,,,,,,,,,
@@ -1092,7 +1092,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 11729,true,Sione Vaki,DET,RB,Active,,24930,,db45e1d6-7e47-476c-9df5-050097003868,D074211D7313,17760,,f5e0334b-b5f1-422f-a437-199c36cc108d,,1381164,
 1173,false,Jarrett Boykin,,WR,Inactive,15358,14275,,,,8110,,8920894c-dc0e-4ed6-96e5-b96eadcf2092,464364,,26083
 11730,true,T.J. Tampa Jr.,BAL,DB,Active,,25008,,18b55bed-9cd5-47b7-9992-8bfc093c0503,A984C5CF8BA9,17071,,1f02c2e7-da1f-4709-8bbc-82e6ffc6d400,,1223028,
-11731,true,Malik Mustapha,SF,DB,Active,,25163,,b75ad049-c85a-4f45-992a-746a7528f940,5D28A18E59AF,17808,,b9500cb3-e259-4d5e-a75c-66b2611c0454,,1226894,
+11731,true,Malik Mustapha,SF,DB,Inactive,,25163,,b75ad049-c85a-4f45-992a-746a7528f940,5D28A18E59AF,17808,,b9500cb3-e259-4d5e-a75c-66b2611c0454,,1226894,
 11732,true,Tory Taylor,CHI,P,Active,,25110,,2c1a3d95-a5e9-4552-bde4-d64e5e87b67a,E706CA0B6CE7,17925,,48df6eca-81f4-49ce-8908-48196a041c57,,1215955,
 11733,true,Mason McCormick,PIT,OL,Inactive,,25276,,8e5f190e-1170-417b-b4c1-7f69ae90edab,C3DB8B7BEF5B,18012,,e14b2d9f-0b10-41c6-99ae-ce918a2838be,,1131696,
 11734,true,Tyrice Knight,SEA,LB,Active,,25246,,e4976ff9-e1a8-4b44-abd2-503ba3042247,8B849E124958,17963,,d1f88078-0acd-4d6d-95f4-cf0c5bb7cb90,,1214867,
@@ -1139,7 +1139,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 11771,true,Chau Smith-Wade,CAR,DB,Active,,25140,,025e4fc0-1551-43f3-bd99-717d2d7124be,CEA42177639B,17877,,6fccf852-00cf-4c11-b856-8e4d56acc646,,1248746,
 11772,true,Deantre Prince,,CB,Active,,25156,,0de4de69-9c20-4a08-8678-8d7aa759541d,14AA91AA9D1E,17986,,67a075f3-e687-47f5-a153-a0eda2a26fd6,,1176791,
 11773,true,Keilan Robinson,,RB,Active,,25120,,4eb9f05f-3a2b-45f1-981a-9d113508d428,49583082EB90,17048,,de79955a-99ab-492e-9161-3544fd812dbd,,1172173,
-11774,true,Trevor Keegan,,OL,Active,,25191,,52fff499-5460-4f4e-9eb4-263da84f5ea6,37B88FCE4FDD,17835,,51e0ab4b-c18b-4fef-99cb-07faba2f9cb1,,1181673,
+11774,true,Trevor Keegan,TB,OL,Active,,25191,,52fff499-5460-4f4e-9eb4-263da84f5ea6,37B88FCE4FDD,17835,,51e0ab4b-c18b-4fef-99cb-07faba2f9cb1,,1181673,
 11775,true,Jaylin Simpson,MIA,DB,Active,,25145,,4a902ad8-8fd7-4d25-87ce-04c8e404b1dd,50AFECFABC3C,17841,,6cc15491-4e42-45c2-9c14-8448bc9f8993,,1173370,
 11776,true,Jacob Monk,GB,OL,Inactive,,25281,,b1018061-a49f-44ed-8915-c4062eb8cb86,9BCEF7F63ED9,18013,,4a6fd480-8a81-41f1-a0ba-1dd2e02e6c44,,1163731,
 11777,true,Jaylon Carlies,IND,DB,Inactive,,25214,,214b1088-96c3-45b7-891f-b369ea03fc86,BECA27178566,18006,,dd21aafb-0647-4b85-aa55-603fb75a859f,,1217789,
@@ -1174,7 +1174,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 11802,true,Tejhaun Palmer,LAC,WR,Active,,25338,,f380de7a-3efc-4134-9fc2-b6ab2890e01c,64053EC53A5B,18073,,99345c7e-a544-477c-8b57-a4a2b8bcce27,,1315586,
 11803,true,Dylan McMahon,LAR,OL,Inactive,,25279,,fcfd50d2-83f0-472b-9861-20bb09891a34,4C2B68C37B51,17917,,980b200f-1cde-4327-adec-564572c84a5c,,1172371,
 11804,true,Mekhi Wingo,DET,DT,Active,,24925,,1314032f-034d-4172-9744-3f211aba56d7,C96F25F3121A,17750,,f6f39738-d9ec-45bb-8d6c-e64dfccdf3e4,,1286477,
-11805,true,Jamal Hill,JAX,LB,Active,,25337,,2e099372-96b4-4f31-accf-f984fa5f0174,106E6C87970E,18059,,8ff249ba-9bd7-4faa-8e21-cfefabb561bb,,1177872,
+11805,true,Jamal Hill,ATL,LB,Active,,25337,,2e099372-96b4-4f31-accf-f984fa5f0174,106E6C87970E,18059,,8ff249ba-9bd7-4faa-8e21-cfefabb561bb,,1177872,
 11806,true,Casey Washington,CAR,WR,Active,,25304,,a517ad65-3410-4a10-b764-8c4e6a466c4e,EC06D250E86A,18044,,98b9b952-b31f-47c4-9fac-9d7516af34df,,1176431,
 11807,true,Darius Muasau,NE,LB,Active,,25243,,fa8fdfa3-56ac-4d16-9bde-279bd4b93873,6BFCEA1C9801,17868,,9ed90b2b-c650-41c0-9cee-2fbd8fc95546,,1178068,
 11808,true,Jha'Quan Jackson,,WR,Active,,25132,,690b43b6-bb0b-4777-a684-38facf954305,FD91737B0F3A,17972,,bcb054df-47e9-411c-8c9d-eef1a9a25487,,1169424,
@@ -1454,7 +1454,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 12054,true,Jimmy Ciarlo,TEN,LB,Active,,25411,,7755aa57-4f6f-4da3-b805-285c103d8b37,F815ADB378A6,18202,,a132f370-0725-11ef-a24c-e3710bb6fc6a,,1233769,
 12055,true,Tre Jenkins,,DB,Active,,,,,84CE0FE7A4EA,,,c698db00-0727-11ef-ad4b-a70571cdaa5c,,1126525,
 12056,true,Jarius Monroe,,CB,Active,,25584,,284f6b11-c3f0-48f7-9aca-70d2b85fedf2,F25844573AEC,18207,,e12dc6c0-0726-11ef-9140-5d66d58415b8,,1171133,
-12057,true,Maema Njongmeta,,LB,Active,,25237,,d905be2e-5c9e-491d-ac5e-25a95976bd0b,F24451B61B07,17964,,38c63ba0-0723-11ef-acb3-9348ceb755d6,,1180290,
+12057,true,Maema Njongmeta,JAX,LB,Active,,25237,,d905be2e-5c9e-491d-ac5e-25a95976bd0b,F24451B61B07,17964,,38c63ba0-0723-11ef-acb3-9348ceb755d6,,1180290,
 12058,true,PJ Jules,CIN,DB,Active,,25507,,848f09e6-5df8-443f-a566-5636137a2f7f,2017DA9D87A1,18066,,3a9818a0-0727-11ef-a006-5971d281be7d,,1170476,
 12059,true,Michael Dowell,,DB,Active,,,,7fe4d13d-e74a-45cc-8373-ecf4fd757c3c,938EA3721A63,18283,,4063bfe0-0728-11ef-aade-5b566af2ab88,,1126815,
 1206,false,Isaiah Pead,,RB,Inactive,14888,14421,,,,8060,,37acea2b-df62-4aa6-a064-cf63f20efc12,448246,,25760
@@ -1470,7 +1470,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 12069,true,Gottlieb Ayedze,,T,Active,,25127,,3183c764-a4db-4fbb-8825-05db48ade31a,A091458EC8EB,18010,,2c430580-072c-11ef-9d94-ad0be07b87fb,,1444132,
 1207,false,Quinton Pointer,,FS,Inactive,15136,14423,,,,,,86922605-9c45-40e4-a17d-1a95447e866c,,,26359
 12070,true,McCallan Castles,,TE,Active,,25391,,87c03f46-280b-4041-8137-da4b7fd28f3f,DE4A77394D87,18195,,302dded0-072d-11ef-bb54-e981db140060,,1127066,
-12071,true,Gabe Hall,PHI,DT,Active,,25221,,bef450c0-3f55-4f42-b894-c856d26979af,C91B4C0931F6,17907,,41778790-072d-11ef-8f9f-dd59e5c066c4,,1178701,
+12071,true,Gabe Hall,,DT,Active,,25221,,bef450c0-3f55-4f42-b894-c856d26979af,C91B4C0931F6,17907,,41778790-072d-11ef-8f9f-dd59e5c066c4,,1178701,
 12072,true,Jacob Roberts,,LB,Inactive,,26874,,5f1d828d-fc28-4d77-96ec-9f3e9df550a4,,19270,,8685ab70-072b-11ef-bd95-696f2af85280,,,
 12073,true,Jett Johnson,,LB,Active,,,,,,,,a2ebb840-072b-11ef-af51-e35c77462df1,,,
 12074,true,Talik Keaton,,WR,Active,,,,,,,,b6045f30-072c-11ef-819e-5905a86bb911,,,
@@ -2032,7 +2032,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 12575,true,Seth McLaughlin,DET,OL,Active,,26245,,4c72b946-c99a-4288-9f1c-bafa1df80b99,3D2B770BFB9F386E,17873,,1e325ce0-22fe-11f0-a356-7595009c1109,,,
 12576,true,Benjamin Morrison,TB,DB,Inactive,,26025,,b8a67e6e-90b3-4ea7-a9b4-960ee218dda8,04F91DD10B379227,18590,,33859ece-2c7f-4fe2-9c16-aff3c1e0b9e0,,,
 12577,true,Anthony Belton,GB,OT,Active,,26175,,d8b5256f-2924-443c-ab05-6963eb3721bc,2DA606E8851DBAED,17901,,e45b8756-f7c9-4c79-8d0b-df8bb71155bd,,,
-12578,true,Carson Schwesinger,CLE,LB,Active,,26027,,84beb8a7-97d3-4b31-bbdd-ab8827d4c525,4F5AA6785277368E,18717,,c81bb255-a30e-4488-9696-e624f0ff9042,,,
+12578,true,Carson Schwesinger,CLE,LB,Inactive,,26027,,84beb8a7-97d3-4b31-bbdd-ab8827d4c525,4F5AA6785277368E,18717,,c81bb255-a30e-4488-9696-e624f0ff9042,,,
 12579,true,Jordan Burch,ARI,DL,Inactive,,26202,,2e8132d6-6b0e-4270-b670-156ba36dfbe6,F369ABD5DF1D9DDB,18664,,930464fc-202d-4592-9a04-ef830194cef0,,,
 1258,false,Derrick Shelby,,DE,Inactive,15278,14645,00-0029111,,,8470,8017,86a412bb-7db6-4c6a-86b0-499afd326fd9,383524,,26297
 12580,true,Landon Jackson,BUF,DL,Active,,25000,,83848c49-8f8e-49ae-b142-e50f46f7e3d0,8F557FD1DFFBDA4A,18663,,0e8fa07d-6827-477a-acde-467568aa0c7d,,,
@@ -2065,7 +2065,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 12604,true,Andrew Mukuba,PHI,DB,Active,,26064,,45d8377c-5381-41f7-9e0e-5014187f2716,7A2A8D85518AB689,18626,,0cb34ce3-42de-42d3-88a4-d242e43b2e34,,,
 12605,true,Jacob Parrish,TB,DB,Active,,26035,,8235986d-6c20-49a0-833f-d087fc027998,464F254D90E25851,18591,,5c292ee4-9ffa-4ee3-afe6-d7ce5001b003,,,
 12606,true,Ozzy Trapilo,CHI,OL,Active,,26247,,a6876c7b-646a-4e7e-b967-93490750f37f,7794C00F3D4F7DA4,18766,,7b656870-9a01-46dc-8319-662333d74463,,,
-12607,true,Jamon Johnson,,LB,Active,,26154,,67b58f26-c20d-4a98-883a-5e54d76ba85b,534F71B7ACD17D7A,18737,,67ffa300-250b-11f0-98d3-01166c061cfb,,,
+12607,true,Jamon Johnson,MIA,LB,Active,,26154,,67b58f26-c20d-4a98-883a-5e54d76ba85b,534F71B7ACD17D7A,18737,,67ffa300-250b-11f0-98d3-01166c061cfb,,,
 12608,true,Tyler Batty,MIN,DL,Inactive,,26184,,95ed06a7-5feb-413c-a0ea-49a875012433,44B4325F396BD1D0,18680,,97dd6190-245a-11f0-8e0c-91ceb47b429a,,,
 12609,true,Fadil Diggs,NO,DL,Active,,26189,,fcc17adb-dc90-4c82-99a0-b1947807963f,E196D34344D0E976,18681,,5c0a3fa3-45eb-48f0-93de-7c03f47f760b,,,
 1261,true,David DeCastro,,OG,Active,14935,14650,00-0029678,,,8123,7412,f7e3c1cb-6ec1-45fa-ad64-6b01957c34b1,,,25734
@@ -2111,7 +2111,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 12646,true,Barrett Carter,CIN,LB,Active,,25024,,040cf5a1-67c5-49e3-be48-b5d00dfe629f,D30523F4A9C943F4,18720,,92ddcecf-9837-460b-9117-b3ec5447e356,,,
 12647,true,Billy Bowman Jr.,ATL,DB,Active,,26118,,84be6ef6-a891-47ee-9fc5-ab3ff6b8bf92,50D3055A655AA64C,18618,,4f423d1f-622b-45e7-a8c7-18d37d27978b,,,
 12648,true,Cody Simon,ARI,LB,Active,,26074,,5d85667c-9a10-40d9-865c-94a061733cc5,CCF5E11D14ED1EA7,18723,,bb0b9a85-f3f0-40e5-86fe-0434494caf17,,,
-12649,true,C.J. West,SF,DT,Active,,26130,,0b52d9b6-dd0b-4bc3-ae35-3278ce9ddfb8,F11DF13D1C29A7B3,18702,,4e1e4a5a-a8c2-45e8-8c0b-c8ac10724666,,,
+12649,true,C.J. West,SF,DT,Inactive,,26130,,0b52d9b6-dd0b-4bc3-ae35-3278ce9ddfb8,F11DF13D1C29A7B3,18702,,4e1e4a5a-a8c2-45e8-8c0b-c8ac10724666,,,
 1265,false,Daryl Richardson,,RB,Inactive,15111,14696,,,,8309,,837bce25-3d09-47a7-9840-b9afa3c0074c,616069,,25962
 12650,true,Danny Stutsman,NO,LB,Active,,26071,,5e310043-cc70-4a4a-8f29-90f7f35ca143,09B0F56F6D227BA4,18722,,1dea6eaf-2631-4fa0-80a8-476bbd93af92,,,
 12651,true,Ty Robinson,PHI,DT,Active,,26222,,a17cc0e0-3e38-4fc9-8ea4-e9f0db2f64d9,A650743C9ACB5F55,18688,,193ab2af-e24e-4abc-aad7-196328445984,,,
@@ -2308,7 +2308,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 12823,true,Joe Evans,,DT,Active,,,,51889763-9c2e-4782-a38c-2eb406ed127c,21153EFE4E8C369C,19081,,348d74a0-23af-11f0-80f9-77c293eb8b40,,,
 12824,true,Maddux Trujillo,,K,Active,,26500,,288df749-f84f-495c-ba38-fff2a9fdee3a,4FA1F4298360FDCC,18882,,bedb8120-23b3-11f0-8ddb-c1d5ce2f7de3,,,
 12825,true,Ryan Heicher,,P,Active,,,,,2C6A4D3ED7873770,,,d2817e80-23b5-11f0-864a-6f45e0de867e,,,
-12826,true,Ulysses Bentley,,RB,Active,,25967,,2c36411f-539d-4dea-866b-d5a4fabf1037,1E2F457E03D0A80B,18640,,f71d0370-23b2-11f0-b632-8947e146a0ae,,,
+12826,true,Ulysses Bentley IV,CLE,RB,Active,,25967,,2c36411f-539d-4dea-866b-d5a4fabf1037,1E2F457E03D0A80B,18640,,f71d0370-23b2-11f0-b632-8947e146a0ae,,,
 12827,true,Myles Purchase,,DB,Active,,26389,,8b06a8ce-27ae-487e-bef5-e47e9c35ec3e,1DCF5CD19457DE4F,18849,,c5766270-23b8-11f0-b346-0de67f8c5704,,,
 12828,true,Desmond Little,,DE,Active,,,,a998abea-3676-42a6-b420-48f0f84653b1,978490FA4F0E3477,19080,,16e4c2c0-23bc-11f0-847c-21390597108d,,,
 12829,true,Coleman Owen,GB,WR,Active,,25893,,b0e9f5f6-771b-4974-8550-5c72c164894d,7E789FE640466F97,18877,,a9afb800-23ba-11f0-aa7d-833b948e6c02,,,
@@ -2328,7 +2328,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 12841,true,Garmon Randolph,CIN,LB,Active,,26317,,2d681ece-387e-4cc6-bc21-41f66cfffc7a,6452F2FCE1D71F69,18850,,f475c020-23d1-11f0-a1b4-0388130a8f25,,,
 12842,true,Timothy McKay,,OG,Active,,26367,,c3ed2f69-2b36-4864-b036-3ea8d94fa05a,4C492FE0F644FEC6,19203,,2b354b70-23d3-11f0-bc60-4fa0c666c71f,,,
 12843,true,Trey Rucker,,DB,Active,,,,,4E35B3B300B88BB4,19182,,387085f0-23d5-11f0-8efa-1f75dd75f03b,,,
-12844,true,Ricky Barber,,DT,Active,,26513,,8b35cbd3-98f4-4edf-b91a-6817a41c8eba,9B195FB975336365,19181,,a0219640-23d4-11f0-9080-13f0cf122124,,,
+12844,true,Ricky Barber,WAS,DT,Active,,26513,,8b35cbd3-98f4-4edf-b91a-6817a41c8eba,9B195FB975336365,19181,,a0219640-23d4-11f0-9080-13f0cf122124,,,
 12845,true,Car'lin Vigers,PIT,CB,Active,,26442,,d762ffab-df41-46b5-b9b6-9ea62572ff11,BD9B44678970861E,19183,,bb43c680-23d6-11f0-b568-734f69bd9c86,,,
 12846,true,Fentrell Cypress,,CB,Active,,,,5417a4d8-727b-481b-8ad4-5678b375d707,9E75D271FE9678AD,18803,,c693ec20-23d3-11f0-83e2-61b70bce672a,,,
 12847,true,Robert McDaniel,,CB,Active,,26366,,ab48d8bd-cd40-4d0e-b828-e47036675568,6BA6DE334C180343,18579,,d63b6bb0-23d5-11f0-a537-bf0cb87313e6,,,
@@ -2530,7 +2530,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13022,true,Sone Ntoh,,RB,Active,,,,,3540BF2AF19B95ED,18903,,c2d12a90-254e-11f0-bbb1-dfff98110c96,,,
 13023,true,Gerad Lichtenhan,BAL,OT,Active,,26577,,e40f0ef6-c291-48c6-b454-db80ee0ddc00,CC389118E871884B,,,c9b192a0-254e-11f0-bbb1-dfff98110c96,,,
 13024,true,Jay Higgins IV,BAL,LB,Active,,26072,,3e997ff5-5a46-4e49-b43c-1fdda2547a2b,E76865FD5943B35C,18732,,d4476190-254e-11f0-bbb1-dfff98110c96,,,
-13025,true,Easton Kilty,,OL,Active,,26326,,b32a95ee-5461-49e6-88fe-3282ae2875c4,8294298EF9EF66D5,,,0dec6eb0-2552-11f0-9371-f9b494c39630,,,
+13025,true,Easton Kilty,IND,OL,Active,,26326,,b32a95ee-5461-49e6-88fe-3282ae2875c4,8294298EF9EF66D5,,,0dec6eb0-2552-11f0-9371-f9b494c39630,,,
 13026,true,Moochie Dixon,,WR,Active,,,,a0192547-ee3e-4f4a-8728-71c0020ae263,2B931506E7651258,18859,,2c219630-2552-11f0-9371-f9b494c39630,,,
 13027,true,Dalys Beanum,,CB,Active,,26456,,04bedf23-b3d2-4731-9c6a-b672123921eb,B18EE8377FD350F7,19168,,796387b0-2551-11f0-9371-f9b494c39630,,,
 13028,true,Elliott Davison,NE,DB,Active,,26454,,d299d9d9-e504-4072-8ad3-0294f2a98ad4,26660437D106D85D,19169,,9b9a1330-2551-11f0-9371-f9b494c39630,,,
@@ -2540,7 +2540,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13031,true,Jasheen Davis,,DE,Active,,,,b59c5ef9-d14d-459f-95d6-d9b1bd97a1f5,477C6E602221995E,17855,,eded83b0-2551-11f0-9371-f9b494c39630,,,
 13032,true,Marshall Lang,MIN,TE,Active,,26600,,5d40d40c-a7a8-4aec-9c45-75be80acbf21,0571792BF5EE86C5,18875,,0261e2b0-2556-11f0-a1f5-874a624d4069,,,
 13033,true,Zy Alexander,,CB,Active,,,,c55e39f4-6c88-4929-bf6d-033c1a80768d,BB11FDD390A29F3A,18586,,205a1db0-2555-11f0-831a-e7109f1dfb24,,,
-13034,true,Tyrone Broden,,WR,Active,,26595,,df2fc8a5-0653-46a7-b839-855155e3ba77,0BEE0371B2DCCB9E,18874,,2fda9f30-2555-11f0-831a-e7109f1dfb24,,,
+13034,true,Tyrone Broden,SEA,WR,Active,,26595,,df2fc8a5-0653-46a7-b839-855155e3ba77,0BEE0371B2DCCB9E,18874,,2fda9f30-2555-11f0-831a-e7109f1dfb24,,,
 13035,true,Amari Kight,LV,OT,Active,,26599,,0d4ebd1d-9b8a-4f55-880d-efd04690d616,5FCA36B378340555,18969,,4fde6c30-2555-11f0-831a-e7109f1dfb24,,,
 13036,true,T.J. Jackson,,DL,Active,,,,,754213E4219DB253,,,99b773b0-2555-11f0-8651-750178bece22,,,
 13037,true,Connor O'Toole,SEA,DE,Active,,26409,,820092c0-13af-4609-9b3d-22fca3ff4741,E0838413F6655DA6,18971,,ac0e94d0-2555-11f0-8651-750178bece22,,,
@@ -2562,11 +2562,11 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13051,true,K.C. Ossai,HOU,LB,Inactive,,26423,,64bd1a8d-5a8e-400f-8062-8d42b3f6703b,ACABD5E3C8CB459D,18893,,77128740-255b-11f0-9086-8b7ff6c4841b,,,
 13052,true,Eli Cox,JAX,C,Active,,26227,,03a4ef84-1d27-4d67-8a8a-31471aca6ead,9CDE5155C07C0910,18753,,9b43aa40-255b-11f0-9086-8b7ff6c4841b,,,
 13053,true,Daniel Jackson,,WR,Active,,,,c84d1bfc-56af-4940-8362-3884c514bd71,5F6F55D85CA9ADEB,18571,,ba758140-255b-11f0-9086-8b7ff6c4841b,,,
-13054,true,Junior Tafuna,HOU,DT,Active,,26204,,179078a2-9f7c-4ffc-a9ca-7d75cb06c9aa,0FC6D539767CC5E3,18711,,d153ff40-255b-11f0-9086-8b7ff6c4841b,,,
+13054,true,Junior Tafuna,,DT,Active,,26204,,179078a2-9f7c-4ffc-a9ca-7d75cb06c9aa,0FC6D539767CC5E3,18711,,d153ff40-255b-11f0-9086-8b7ff6c4841b,,,
 13055,true,Clarence Lewis,,CB,Active,,26488,,d6b1cdde-9053-46d5-9ea9-593f0421678a,5DF29CE0F95156A0,19031,,01273440-2560-11f0-af22-1731557928d7,,,
 13056,true,David Gbenda,,LB,Active,,,,19d6ef32-5668-4515-a89c-7257b42122e2,BB46722CB5604951,19027,,0d06a4c0-2561-11f0-af22-1731557928d7,,,
 13057,true,Davion Ross,,DB,Active,,,,61594ab8-c2cb-4154-8d5a-20870944e831,3482AEBAB12DC811,19034,,65c569d0-2560-11f0-af22-1731557928d7,,,
-13058,true,Cam Horsley,,DT,Active,,26128,,899e1fb4-6805-4fdc-81ae-7768d294955e,B84627937443E801,18703,,84670ec0-2560-11f0-af22-1731557928d7,,,
+13058,true,Cam Horsley,TEN,DT,Active,,26128,,899e1fb4-6805-4fdc-81ae-7768d294955e,B84627937443E801,18703,,84670ec0-2560-11f0-af22-1731557928d7,,,
 13059,true,Jalen Kimber,,CB,Active,,26298,,65cd5ad2-f579-47f3-83c5-95b2c98e753b,E11621826F7D7AC3,19029,,e22614c0-2560-11f0-af22-1731557928d7,,,
 1306,false,Jeremy Ross,,WR,Inactive,14500,14787,,,,7654,,ac45cfcf-6a9b-477c-8b49-45f624831d8c,332551,,25312
 13060,true,Isaiah Raikes,,DL,Active,,26364,,d3b83ced-45fc-4f9a-8c4f-62b11fa8ab17,508DA93E01B22FFD,19033,,e58a1cc0-255f-11f0-af22-1731557928d7,,,
@@ -2649,7 +2649,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 1313,false,Michael Preston,,WR,Inactive,14610,14806,,,,,,8ec84057-a244-491c-8f5e-36252a8ca70e,580909,,25144
 13130,true,Jackson Woodard,MIA,LB,Active,,26150,,cd194a1b-a853-4435-9ced-225db876f20c,91F0E49C71CBF353,18726,,897853b0-2632-11f0-9fc9-5d705ca3d742,,,
 13131,true,Isas Waxter,LAC,DB,Active,,26148,,c1a2e42e-46be-47b0-98fd-2867222450b2,3D87BA14266954A1,18613,,d86c8910-2631-11f0-86d3-951d8223bd3d,,,
-13132,true,JJ Roberts,,DB,Active,,26287,,d5ad5509-dfa8-4054-aa57-be2f1c89927c,9148DF6B7A1F3CAA,19064,,266a09c0-262e-11f0-9779-dd9f3cf183b7,,,
+13132,true,JJ Roberts,TB,DB,Active,,26287,,d5ad5509-dfa8-4054-aa57-be2f1c89927c,9148DF6B7A1F3CAA,19064,,266a09c0-262e-11f0-9779-dd9f3cf183b7,,,
 13133,true,Mason Narcisse,,DL,Active,,,,,B3D89BFF97D32F35,,,bdf0a060-262e-11f0-8aca-51bf3e02eda3,,,
 13134,true,Bryce Ganious,,DL,Active,,,,4a98ba06-8a8e-4415-92a8-6985416ce6f1,C3A8F828CDE90682,19215,,4ada9c30-262d-11f0-9ccb-9ba657eeb91f,,,
 13135,true,Garnett Hollis,,CB,Active,,,,f03ec2d5-2b0e-424c-a473-5d1149ccde32,D5563442F855A55D,19028,,20fbe140-262c-11f0-b60d-5dffc68a5b49,,,
@@ -2733,7 +2733,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13205,true,Luke Deal,,TE,Active,,,,d08c8309-cf20-4266-bdbf-e8d2551ba3d6,94D91A929AB10411,19132,,918eb710-2f6f-11f0-b6de-159c28b457ba,,,
 13206,true,Dvon J-Thomas,,DT,Active,,,,0954dfd7-006b-43e7-855f-d44bf3778a17,1B217963FD76E972,19138,,a1d2d9e0-2f73-11f0-bb21-639920b278b0,,,
 13207,true,Mose Vavao,,OL,Active,,,,02b41dfd-0e61-4bb8-b05f-2d70200f06ed,81450B0082D9D130,,,69099150-2f71-11f0-a03b-217b79594bbd,,,
-13208,true,Kyrese Rowan,,WR,Active,,26688,,ee46d102-a032-4f94-8fdc-d596d68b77fc,21E2A8FE488C9EAE,19140,,43d85f40-2f78-11f0-8abe-47b509daf5d5,,,
+13208,true,Kyrese Rowan,NO,WR,Active,,26688,,ee46d102-a032-4f94-8fdc-d596d68b77fc,21E2A8FE488C9EAE,19140,,43d85f40-2f78-11f0-8abe-47b509daf5d5,,,
 13209,true,Jordan Turner,DEN,LB,Active,,26687,,b052787c-da16-46c8-b55d-85ec4aa0499a,6504015D99E0173D,19139,,af3e3a30-2f77-11f0-ba1a-55a5c95161f5,,,
 1321,false,Mike Brown,,WR,Inactive,15448,14817,,,,15687,,470c7f4b-0839-4290-a8cd-ff185ae350f3,401278,,26335
 13210,true,Drake Dabney,GB,TE,Active,,25002,,6ae229a1-615c-4b5a-bd8c-83c825ceaab0,3C2F9EBD7A8AB811,19137,,7afbcb90-2f70-11f0-8052-89a0c8fe065f,,,
@@ -2819,7 +2819,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13283,false,Hollywood Smothers,,RB,Active,,,,,,,,,,,
 13284,true,Dylan Devezin,,RB,Active,,,,,,,,,,,
 13285,true,Malachi Fields,NYG,WR,Active,,25935,,fd645449-2091-46a8-a763-a775c504667c,,19313,,ed9f9d96-d1e5-43bd-ac69-cbd29bb0b9bb,,,
-13286,true,Jadarian Price,SEA,RB,Active,,26765,,41893911-90f6-43d7-a4d6-8f67bb83bc61,,19299,,17b64129-5118-4525-ac9a-d79ff5313568,,,
+13286,true,Jadarian Price,SEA,RB,Inactive,,26765,,41893911-90f6-43d7-a4d6-8f67bb83bc61,,19299,,17b64129-5118-4525-ac9a-d79ff5313568,,,
 13287,true,Jeremiyah Love,ARI,RB,Inactive,,26768,,567a2849-2939-4c91-a86b-57333d325117,,19235,,ca61f1e4-5a51-45b8-b8e3-f6564d9c2648,,,
 13288,true,Nicholas Singleton,TEN,RB,Active,,27045,,a7a8fe51-6fa9-4a7c-965b-e2ce9ab8ceb0,,18518,,0111286e-ef59-40dd-97e8-967204490e34,,,
 13289,true,Drew Allar,PIT,QB,Active,,28045,,311de6fd-7226-4ec6-9df5-405da85c7d29,,19286,,0667d256-9f37-4b21-b1c9-fb105aaf97a2,,,
@@ -2913,7 +2913,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13368,true,Jermod McCoy,LV,DB,Active,,26918,,72cf3f4b-76cc-4c63-95f1-a2673fad9525,,19403,,014fb6fe-360a-43fe-b15d-22a29da5dc4d,,,
 13369,true,Brandon Cisse,GB,DB,Active,,26866,,07355b18-efff-4345-b27e-1e4a83466c63,,19414,,b691ebe0-b5c5-4a3f-ab07-5543dde036d1,,,
 1337,true,Brad Wing,,P,Active,16241,14854,,,F37914BCC7BD,9576,,97d1bb60-84c7-4ef3-8427-c882e8091781,540529,540529,27059
-13370,true,Chris Johnson,MIA,DB,Active,,26854,,89fd875f-8d0f-43e7-bb29-e0db37ca84e6,,19575,,46280bf6-970a-413f-beb7-0d10503d5cdc,,,
+13370,true,Chris Johnson,MIA,DB,Inactive,,26854,,89fd875f-8d0f-43e7-bb29-e0db37ca84e6,,19575,,46280bf6-970a-413f-beb7-0d10503d5cdc,,,
 13371,true,Dillon Thieneman,CHI,DB,Active,,26869,,e770ab46-c538-42f7-8f44-b3df7a5a7e3a,,19410,,e6d0faa6-8920-4928-8951-8cb29d8c914b,,,
 13372,true,R Mason Thomas,KC,DL,Active,,26786,,24da9744-af69-4b74-b8a5-da457c62bd79,,19416,,46a94b02-d697-4c9e-a88f-26b893ea1b39,,,
 13373,true,Caden Curry,IND,DL,Inactive,,26986,,93ec9273-3c2f-48d8-b1ea-371f524a9acf,,19499,,6982e70a-287a-4443-8221-182198a60404,,,
@@ -2978,7 +2978,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13426,true,Sawyer Robertson,,QB,Active,,26749,,235dd969-bbc4-4551-a1ef-9e3e12429e43,,19291,,1b677900-4193-11f1-bd8f-f5587dd21bde,,,
 13427,true,Diego Pavia,,QB,Active,,26856,,68236415-2f95-48ab-b2a3-77eda8032e70,,19290,,125e9b80-426b-11f1-9d61-c7109dbf1b70,,,
 13428,true,Joey Aguilar,ARI,QB,Active,,28136,,37565a84-3987-4312-bd13-3454dcdec9a3,,19427,,ca2ec650-419d-11f1-a791-7db750a0dbd9,,,
-13429,true,Seydou Traore,MIA,TE,Active,,26956,,186a1dfe-6bc5-490b-ad09-f5460d254d2f,,19681,,a2c31add-0862-4636-b6fc-84e796772db8,,,
+13429,true,Seydou Traore,MIA,TE,Inactive,,26956,,186a1dfe-6bc5-490b-ad09-f5460d254d2f,,19681,,a2c31add-0862-4636-b6fc-84e796772db8,,,
 1343,true,Jordan Poyer,,DB,Active,15979,14860,00-0030114,f568c10f-82ea-4be5-bb64-a6ba8a109e40,590493B51E4A,8639,8448,95fab6fa-3ee1-47d0-93ad-c7ff41744be7,,498183,26841
 13430,true,RJ Maryland,,TE,Inactive,,28062,,55a41a1b-b491-40d2-a519-d3e15348707e,,19361,,ee887ce0-4282-11f1-b4e9-874e09b60b90,,,
 13431,true,Miles Kitselman,DET,TE,Active,,26959,,679e17d7-cb36-435a-881d-f68ae641fc08,,19356,,79536610-427d-11f1-b8f3-b5d71f60077b,,,
@@ -3151,7 +3151,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13582,true,Anthony Smith,DAL,WR,Active,,26806,,16ae98d8-01cb-47a6-a5a3-092628a38fe1,1BDA939AC9BA2A90,19371,,c5491a6f-51bc-4207-bf5f-89e3693c2ddd,,,
 13583,true,Ethan Onianwa,ATL,G,Active,,27029,,6a7e9ddd-1e43-4f70-a970-ea18d5a946a4,,19706,,3d0e6e66-3554-443f-95c5-ee2285db43bf,,,
 13584,true,Rayshaun Benny,BAL,DT,Active,,27006,,6df200d7-26a7-4c0a-938b-1ef0bdc0fa90,,19494,,8960260b-59cf-4be2-92e2-213ae5457b90,,,
-13585,true,Evan Beerntsen,,OL,Active,,28083,,5da9c06e-8a6d-44c5-80f0-203957370b8b,,19435,,bc8e2111-1805-40ff-bf38-b236b825f6ba,,,
+13585,true,Evan Beerntsen,HOU,OL,Active,,28083,,5da9c06e-8a6d-44c5-80f0-203957370b8b,,19435,,bc8e2111-1805-40ff-bf38-b236b825f6ba,,,
 13586,true,Jackson Kuwatch,CAR,LB,Active,,28189,,e5faccfd-55b8-4dfa-8e91-67f07b187b21,,19752,,bc7d3b9c-ca84-4d01-a67f-dcd44755367b,,,
 13587,true,Parker Hughes,JAX,LB,Inactive,,28230,,a5447f03-e8ec-425c-a2ea-2f463dee49e2,,19803,,84362976-ccc5-4d9b-b497-9c1c29aae02b,,,
 13588,true,Zach Durfee,JAX,DE,Inactive,,28182,,064b0054-7139-40ba-814d-c13cb8b06ed8,,19714,,b034cece-b390-415a-9107-1806a0adba41,,,
@@ -3202,7 +3202,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13628,true,Niles King,,LB,Active,,28252,,fd4c72b1-2d60-44c2-97bb-a65b94b43a95,,,,304bc820-41a8-11f1-b75a-c5c03377e85d,,,
 13629,true,Jacobian Guillory,,DL,Active,,28251,,717c93c2-f73a-4390-8851-c356964d89eb,,,,4fb28740-41a7-11f1-9644-5b6a5abe707b,,,
 1363,false,Michael Buchanan,,DE,Inactive,15959,14884,,,,,,d796c5e2-7237-4f9e-9933-806babe71556,,,
-13630,true,Evan Svoboda,,TE,Active,,28163,,cbb017a9-698a-4d0a-8ba9-97e157e03c28,,19683,,5109dd10-41ab-11f1-a54a-b3f0520f2e09,,,
+13630,true,Evan Svoboda,NO,TE,Active,,28163,,cbb017a9-698a-4d0a-8ba9-97e157e03c28,,19683,,5109dd10-41ab-11f1-a54a-b3f0520f2e09,,,
 13631,true,Terry Webb,LAC,DL,Active,,28250,,70de65fb-4313-4c78-b89d-b002ff614386,,,,7ecf8ba0-41ab-11f1-b0f4-c78c1521f15c,,,
 13632,true,Devonte Ross,,WR,Active,,25908,,c9f60d4d-4409-46c8-b1ed-03a84f2ddda7,,19625,,9103c2d0-41a8-11f1-9556-7dfd6f6421a1,,,
 13633,true,Rodney Shelley,LAC,CB,Inactive,,28254,,54be6fbd-64a2-4ee1-8cb7-6d189b96c63c,,19832,,af58a750-41a8-11f1-8ad5-d910ffb724bd,,,
@@ -3210,7 +3210,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13635,true,Avery Smith,LAC,CB,Active,,28130,,b9a3eebc-53a3-4589-a113-0e08823d43ac,BB12092B12DEF66B,19593,,d6066da0-41a9-11f1-a265-01abfcf61716,,,
 13636,true,Jacob Spomer,LAC,C,Active,,28253,,9f2b8576-9200-4a26-8efc-6c67699ab326,,,,ee367c70-41aa-11f1-8bee-1bbc19a11591,,,
 13637,true,Dashawn Jones,,CB,Active,,28257,,eb3cf630-e1f8-4a4c-b794-bcd35bcd9514,,,,00caf080-41b2-11f1-8ec8-1d0a264d5ddf,,,
-13638,true,Jay'Viar Suggs,NO,DT,Active,,28261,,46bd4463-e828-4e6d-a0f4-0cf6006d8d9d,,,,1feb7780-41b4-11f1-911f-b5ad85356a5d,,,
+13638,true,Jay'Viar Suggs,,DT,Active,,28261,,46bd4463-e828-4e6d-a0f4-0cf6006d8d9d,,,,1feb7780-41b4-11f1-911f-b5ad85356a5d,,,
 13639,true,Alex Wollschlaeger,NO,OT,Active,,28262,,7f7cedd8-2c5c-4cb4-be42-30b1358d707a,FF23C4FE3BBF17CC,,,4d1e8300-41b4-11f1-ae8d-a9e0cec4c332,,,
 1364,true,Jamie Collins,,LB,Active,15830,14885,00-0030421,,,8715,8499,ca760cb5-83dd-4415-acc8-ef8b508ba976,512963,512963,26675
 13640,true,Alan Herron,NO,OT,Active,,27031,,b42dddb2-04ea-4927-b919-8bc915c148df,769DAE311EF25527,,,7e5ecba0-41af-11f1-b6d1-8379468637e3,,,
@@ -3226,7 +3226,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 1365,false,Aaron Dobson,,WR,Injured Reserve,15834,14886,,,,8795,8479,ac673b16-3268-43df-a521-4dfd864698cc,512627,,26682
 13650,true,Bryan Thomas Jr.,JAX,DE,Active,,28188,,ccfa96f9-9478-46d3-a8ce-584f6f3ff80d,,19719,,bdda6330-41b8-11f1-90a2-a5115a70dc1d,,,
 13651,true,Jordan White,,OL,Active,,28177,,0d7c3a95-9edc-4b58-8e43-3061aaf430e4,,,,c371c5f0-41b7-11f1-b928-0951fc65b004,,,
-13652,true,Jalen Hunt,,DL,Active,,28204,,e0b723c2-97ed-4d4b-88a7-802dd9cd4ad8,,,,d19fa100-41bd-11f1-9687-175aca129f5c,,,
+13652,true,Jalen Hunt,NO,DL,Active,,28204,,e0b723c2-97ed-4d4b-88a7-802dd9cd4ad8,,,,d19fa100-41bd-11f1-9687-175aca129f5c,,,
 13653,true,Preston Hodge,,CB,Active,,28273,,83c94084-a58a-49c1-9e52-ce90b722d6c6,,,,d96395d0-41be-11f1-bb2c-dda4fb0ffa37,,,
 13654,true,Devon Marshall,,CB,Inactive,,28274,,ef36ff34-2a31-4cf7-bab4-912a2444d774,,19963,,ee61cd00-41bc-11f1-b01e-4947c61c1366,,,
 13655,true,Jalen Stroman,SF,DB,Active,,27043,,a81ea389-0714-4a1a-8807-adef7e714a51,,,,42f00390-41c3-11f1-abe8-9353007f2eed,,,
@@ -3397,7 +3397,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13803,true,Tanner Wall,,DB,Active,,28427,,0462fe8a-b509-454e-8348-67da4159898f,,,,7ea6b090-42a0-11f1-bcbb-bb20c169fa7c,,,
 13804,true,Kansei Matsuzawa,LV,K,Active,,28428,,215a17bc-705d-44e2-be13-bc851523829d,,19867,,b68b2950-42a0-11f1-857e-4b227ded526c,,,
 13805,true,E.J. Williams,,WR,Active,,28423,,d25b4c31-18c1-4e7d-9fe4-7e0e9fd6195d,,19664,,be5292d0-429c-11f1-93f6-a3d354743173,,,
-13806,true,Matt Lauter,NO,TE,Active,,28424,,2dca4083-a40f-4924-9bfb-7c4a68ec9206,,19689,,c44968c0-429d-11f1-b68c-8743ccb81d58,,,
+13806,true,Matt Lauter,,TE,Active,,28424,,2dca4083-a40f-4924-9bfb-7c4a68ec9206,,19689,,c44968c0-429d-11f1-b68c-8743ccb81d58,,,
 13807,true,Gary Smith III,,DT,Active,,28082,,ad5511fc-6490-4830-9c1d-4a34e9329dcc,,,,c92e8b20-429f-11f1-8b3e-a756bb2d0866,,,
 13808,true,Wesley Bailey,LAR,DL,Active,,28429,,86c51747-6397-409e-a0cf-3024f7eab808,,19723,,008e8d70-42a7-11f1-8ff8-33ecf41a6316,,,
 13809,true,Nikhai Hill-Green,,LB,Active,,28431,,6802ad0c-a6f9-4974-8f06-50ada65ea151,,,,1673cc70-42a9-11f1-8b0c-83aabe06dd2a,,,
@@ -3477,7 +3477,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13876,true,Duce Chestnut,,DB,Active,,,,3ba10277-6bf7-4baf-936b-daecc90a31eb,,,,9cf4edd0-432e-11f1-aa5a-b35b98b16c34,,,
 13877,true,Maximus Pulley,LAR,DB,Active,,28479,,c698d0dd-ccf1-4db1-a0cb-a616cbc99df2,,19606,,afec82c0-4330-11f1-8cff-f7bce7441730,,,
 13878,true,Ka'ena De Cambra,,C,Active,,28264,,0609be94-0644-4671-a4e4-ecd4f16b636d,,,,3c28ee90-4331-11f1-8baa-0990cbdb74b0,,,
-13879,true,Jameson Geers,,TE,Inactive,,28442,,24fc522c-6391-4f9f-906a-9d61a4fa06d4,,19355,,72669520-4331-11f1-badb-d10de616beeb,,,
+13879,true,Jameson Geers,MIA,TE,Active,,28442,,24fc522c-6391-4f9f-906a-9d61a4fa06d4,,19355,,72669520-4331-11f1-badb-d10de616beeb,,,
 1388,true,Tyler Eifert,,TE,Inactive,15788,14918,00-0030549,,,8782,8408,14ecf9dd-3a77-4847-8e62-407cd1182f1c,508968,,26644
 13880,true,Bryce Henderson,,OL,Active,,28452,,e071ca2f-0eb7-4f40-9224-d5ba909ab57e,,,,2a7426f0-433c-11f1-8269-a5862541dba9,,,
 13881,true,Al'zillion Hamilton,NE,DB,Active,,28451,,a4ba07d9-2135-43e8-aa9d-26c7b6ea19ce,A3C84B29F142B86A,19833,,9618d0e0-4341-11f1-bcb7-231ee22286b1,,,
@@ -3532,14 +3532,14 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13925,true,Jacob Graham,,LS,Active,,,,,,,,ffeb1720-4a1d-11f1-88eb-dde1d886c9a2,,,
 13926,true,Ben Barten,,DL,Active,,28471,,ab6d14d8-f865-40f6-9a63-2b79e5bf4409,,,,3ad47000-4a61-11f1-aeaa-73fa20174fb9,,,
 13927,true,Zxavian Harris,,DL,Active,,26977,,8b964a46-0705-43a1-a623-013a0faa842e,,19507,,3a9233b0-4a5d-11f1-a2a5-7fc2ef036481,,,
-13928,true,Geno VanDeMark,,OL,Active,,28529,,02b6ac26-a78f-4061-9400-847397f66021,,,,34be45e0-4a9a-11f1-812e-c343b0c476f2,,,
+13928,true,Geno VanDeMark,NYG,OL,Active,,28529,,02b6ac26-a78f-4061-9400-847397f66021,,,,34be45e0-4a9a-11f1-812e-c343b0c476f2,,,
 13929,true,Sahmir Hagans,,WR,Active,,28528,,f367ac9a-5eb8-44d2-b6f5-acc125b4368b,,20047,,3896b000-4a98-11f1-a0d7-7d827fdcba86,,,
 1393,false,T.J. Johnson,,C,Inactive,15915,14923,00-0030126,,,9574,,dadcbaf3-cd13-43dd-8b7a-9f81db468872,,,26874
 13930,true,Jordon Vaughn,,RB,Active,,28409,,,,20050,,71329c70-4a99-11f1-be4e-833c73aebd99,,,
 13931,true,E.J. Horton,,WR,Active,,28407,,c50b87b7-18ae-439c-bdd2-ee4883a63b66,,19678,,e41f3190-4a98-11f1-bda2-1b8678242b47,,,
 13932,true,Jim Bonifas,,OL,Active,,28447,,08e4c298-bb7d-42ff-86da-b4ecee91c54d,,,,02f731b0-4afa-11f1-bad5-2d2617e6007a,,,
 13933,true,Kevin Cline,,OL,Active,,28333,,7a871c26-c3ca-4b0c-9845-26b8c5c49fa2,,,,5d1654a0-4afa-11f1-9fec-3bae0eaf0896,,,
-13934,true,Rodney McGraw,MIA,DL,Active,,28448,,8b2a8729-dc2b-4e1f-9b0f-e538ad6a1019,,20052,,b2870020-4af9-11f1-b0c9-876af633df92,,,
+13934,true,Rodney McGraw,MIA,DL,Inactive,,28448,,8b2a8729-dc2b-4e1f-9b0f-e538ad6a1019,,20052,,b2870020-4af9-11f1-b0c9-876af633df92,,,
 13935,true,Kahlil Saunders,,DL,Active,,28530,,ae703ec7-0bf2-43da-91d8-16f09d03ee8d,,,,bf8ca120-4afa-11f1-96d0-c7d09bce54b6,,,
 13936,true,Cade Denhoff,,DE,Active,,28303,,fd7fa4a8-3a40-4492-9b8c-d3c78748df1f,,,,3c3dba30-4af4-11f1-9b49-bfbd7c985b5e,,,
 13937,true,Jackson Acker,,FB,Active,,28302,,bdea27ff-937a-4683-8665-aa1b6351a6aa,,20060,,6fa66440-4af3-11f1-903f-ff784d664cf3,,,
@@ -3569,7 +3569,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13959,true,Ayden Garnes,TB,DB,Active,,28221,,c1385bdb-9e2f-45b2-85b8-298785418c5f,C4570539EADFF7A6,19793,,6b6f3fe0-4b17-11f1-96e9-6fca010a0de9,,,
 1396,false,Josh Aubrey,,SS,Inactive,16312,14928,,,,9094,,3e97f3b8-3b42-4854-9116-e311c2bd04e9,,,27146
 13960,true,Ja'Qurious Conley,,DB,Active,,28492,,,,,,ac5a8320-4b17-11f1-97fe-113ae9b64a19,,,
-13961,true,Henry Lutovsky,TB,OG,Active,,28175,,bb2bc752-9910-42ce-b1c9-7b15bc6000f0,,,,af514a60-4b16-11f1-9de9-c1aee4d8229d,,,
+13961,true,Henry Lutovsky,,OG,Active,,28175,,bb2bc752-9910-42ce-b1c9-7b15bc6000f0,,,,af514a60-4b16-11f1-9de9-c1aee4d8229d,,,
 13962,true,Cameron Dorner,,WR,Active,,28137,,476f19c1-6f4c-43c7-8fbc-0c570c98a316,,19252,,6a84d120-4b1d-11f1-97a7-67f28df70415,,,
 13963,true,Nick DeGennaro,WAS,WR,Active,,28460,,45aa1eb2-cb97-4132-bcdb-fa008c83e085,,19677,,f8030130-4b1c-11f1-be6b-7b75def7b553,,,
 13964,true,Myles Montgomery,NE,RB,Inactive,,28463,,58574e94-96f4-4723-be41-b5e1dccdb8fc,,20074,,7b27c7b0-4b1f-11f1-a3bd-a959a689b398,,,
@@ -3579,7 +3579,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 13968,true,Drew Stevens,WAS,K,Active,,28108,,f7495f4f-b9a2-44a3-8284-e762c6fc71d9,,18511,,4f268040-4b31-11f1-ab56-ddbbfa067d51,,,
 13969,true,Jy Gilmore,,DB,Active,,,,,,,,1ed68080-4b35-11f1-a2b9-f37618039926,,,
 1397,false,Brandon Bogotay,,K,Inactive,15776,14929,,,,,,2098e7f6-52ef-440a-8727-da1d40ddec2d,512110,,
-13970,true,Riley Wilson,ARI,LB,Active,,28538,,ce81a675-4f77-40c7-8a91-afcdc16f06a0,,19740,,4a56c860-4b34-11f1-bfa7-fd97222ec904,,,
+13970,true,Riley Wilson III,ARI,LB,Active,,28538,,ce81a675-4f77-40c7-8a91-afcdc16f06a0,,19740,,4a56c860-4b34-11f1-bfa7-fd97222ec904,,,
 13971,true,Caden Fordham,TB,LB,Active,,28494,,f10b12e4-4ed8-4031-8b84-fada9eebbbae,,19814,,a935e460-4b34-11f1-9373-0748d497523d,,,
 13972,true,Brandon Frazier,,TE,Active,,28526,,,,,,30232bf0-4b34-11f1-aae0-19f8646b7d0c,,,
 13973,true,Keelan Marion,,WR,Active,,28284,,ce39e6d8-761b-4274-ac9c-fff3d4cafe63,,,,6e9e95c0-4b36-11f1-8843-3d4078131da2,,,
@@ -3649,7 +3649,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 1403,false,Garrett Gilkey,,G,Inactive,16032,14947,,,,9158,,ae013e04-53b5-4abd-823d-c9dda4720ddf,,,
 14030,true,Wayne Matthews III,CHI,LB,Active,,28584,,a6be5ab1-7a64-41f1-957c-b88480e90890,,,,32337250-4d79-11f1-932a-4df0e148d29c,,,
 14031,true,Kyron Hudson,,WR,Inactive,,28583,,516ea677-d2e1-4cf7-bd08-973a79f1bbb1,,20082,,e42db110-4d78-11f1-8317-9da510540914,,,
-14032,true,Xavier Holmes,NE,DL,Active,,28573,,bb222d58-4897-4124-9951-f5e80a868da1,,,,122cf0c0-4d7a-11f1-9d2c-096c58959a69,,,
+14032,true,Xavier Holmes,,DL,Active,,28573,,bb222d58-4897-4124-9951-f5e80a868da1,,,,122cf0c0-4d7a-11f1-9d2c-096c58959a69,,,
 14033,true,Larry Worth,,DB,Active,,28212,,1f9ae8dd-4b66-4ecc-aea0-29fe09a36ca2,,,,d6f2eac0-4d81-11f1-ae0f-b95923243c0c,,,
 14034,true,Brock Rechsteiner,,WR,Active,,28585,,ad7e4cda-897c-4ac3-80d1-22e823ff79cb,,20099,,b9f53af0-4e07-11f1-b3af-b9ab72b57c06,,,
 14035,true,Eric O'Neill,DET,DE,Active,,28367,,36770313-2c0f-4217-be06-b47e516954fe,,19629,,2f061630-4e34-11f1-9ca7-11998ca17b85,,,
@@ -3677,7 +3677,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 14055,true,Louis Hansen,,TE,Active,,28603,,9a0e0392-5ab3-4858-b9b9-5de0359f11bc,,20119,,81490db0-5fd4-11f1-ad87-497c39a28d8b,,,
 14056,true,Kyre Duplessis,,WR,Active,,28604,,eb1fbbb9-6cd3-4842-a489-d03bd101fb61,,20118,,7d1fbfa0-6032-11f1-8878-174e40a66234,,,
 14057,true,Zion Wilson,PHI,DT,Active,,28605,,fa6a2895-1265-4580-90dc-4716bb8369c9,,20120,,fef8cb60-6128-11f1-bf61-75aa20afb09e,,,
-14058,true,Malick Meiga,,WR,Active,,28322,,01c8c1ff-a547-419c-a04a-d610e4af1ff7,,20121,,dab522e0-637a-11f1-b3ac-1141f054753e,,,
+14058,true,Malick Meiga,MIA,WR,Active,,28322,,01c8c1ff-a547-419c-a04a-d610e4af1ff7,,20121,,dab522e0-637a-11f1-b3ac-1141f054753e,,,
 14059,true,Sean Fresch Jr.,DEN,CB,Active,,28606,,151ee8b4-a528-449f-856f-a0a8c92646eb,,20123,,bcaf78b0-6981-11f1-a6f3-3f8f46fdc411,,,
 1406,false,Reggie Dunn,,WR,Inactive,16059,14954,,,,,,ad38088f-ce13-45aa-b410-ffd13c87d730,399405,,26905
 14060,true,Blake Cotton,,DB,Inactive,,28608,,,,20125,,c5b345f0-6b42-11f1-b6df-a777fd4b9e6d,,,
@@ -3690,7 +3690,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 14067,true,Jeff Weimer,,WR,Active,,25928,,b2a545ff-4a39-436c-84f8-a3b9774e4b6e,,20134,,62f39f90-8f8d-11f1-8114-c53dbf341dfb,,,
 14068,true,Drew Biber,,TE,Active,,28639,,6f199533-c27f-49a6-9175-a4f50dfcb54f,,20135,,280b83b0-9051-11f1-b3b0-cd82f5962dbd,,,
 14069,true,Connor Hulstein,,TE,Inactive,,28645,,48d46bc7-5187-42cc-a462-ff2f95a8e1e9,,20136,,0904b1e0-90e1-11f1-a743-ada445414213,,,
-1407,true,Chris Hubbard,,T,Active,16076,14959,00-0029963,e6e3c796-bc1f-4493-b0c1-23f8da39c85d,7697DB297C2D,9575,8729,ffa1d197-25af-43a9-ae61-05ab20a0a5be,,513020,26909
+1407,true,Chris Hubbard,DET,T,Active,16076,14959,00-0029963,e6e3c796-bc1f-4493-b0c1-23f8da39c85d,7697DB297C2D,9575,8729,ffa1d197-25af-43a9-ae61-05ab20a0a5be,,513020,26909
 14070,true,Jordan Washington,,CB,Active,,28646,,4e58fb32-bda0-49f8-b69c-702877b565c4,,,,11ae0000-9116-11f1-9bad-e5db86960445,,,
 14071,true,Grant Finley,NYG,FB,Active,,28647,,4ec3ee6f-7870-416f-be6f-914c65262753,,20138,,65f465a0-91c0-11f1-bda9-1b74b0562eb5,,,
 14072,true,Daniel Rickert,,DE,Inactive,,28648,,bffacaea-1eb1-4ea1-ad85-43ab1a996600,,19722,,06a476a0-9295-11f1-bb98-a7b2f602d2e2,,,
@@ -4888,7 +4888,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 2465,true,Kenny Bell,,WR,Inactive,2514150,16922,00-0032113,,,10219,10538,16b3f403-d14e-44f4-9046-0d8ede0687ce,540610,,28550
 2466,false,Ryan Russell,,DE,Inactive,2511687,16923,00-0031948,,,10465,,128f79ed-c225-41f1-a10b-b9eb8c477c77,548422,,28551
 2467,false,Lorenzo Doss,,CB,Inactive,2972135,16924,00-0032136,,,10425,,e0b78e61-b0b9-4115-95f5-ad8d6013d685,693438,,28552
-2468,true,Bradley Pinion,MIA,P,Active,2977680,16925,00-0032065,eb2ad399-3752-4ba2-b60d-f0419944b77c,3192C371A8B2,10466,,9000be32-15ad-4c43-bf8d-79a9c7113cdd,,653095,28553
+2468,true,Bradley Pinion,MIA,P,Inactive,2977680,16925,00-0032065,eb2ad399-3752-4ba2-b60d-f0419944b77c,3192C371A8B2,10466,,9000be32-15ad-4c43-bf8d-79a9c7113cdd,,653095,28553
 2469,true,Joe Cardona,LAR,LS,Active,2575907,16926,00-0032228,d84e1928-99be-4dfa-9ffd-8e082f61f980,9DE7B9E0EE6E,10467,10542,90517709-322d-47af-9360-77775a93496b,,605134,28554
 247,false,Harry Douglas,,WR,Inactive,11318,6211,,,,5699,4863,e4ba7c28-6942-411e-a528-1dc1a8a8ccc7,229493,,8861
 2470,false,Damian Swann,,CB,Inactive,2578561,16927,,,,10426,,41145000-8ec2-4de0-996e-3c5a07377205,607103,,28555
@@ -6610,7 +6610,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 4015,true,Boseko Lokombo,,OLB,Active,2475164,18855,,,,9692,,849e7dec-2582-41f8-b391-4e3c287d28c9,,,30103
 4016,false,Bill Belichick,,,Inactive,,18856,,,,,8354,,,,
 4017,true,Deshaun Watson,CLE,QB,Inactive,3122840,18857,00-0033537,229110eb-8af5-43d1-a441-fe74535d4d5d,E96B7CB81FFD,11712,12151,eec5265c-7731-4bb6-8af2-4f98a67f9ab7,828743,828743,30125
-4018,true,Joe Mixon,,RB,Active,3116385,18858,00-0033897,37191bf5-b702-42c9-83f3-f6dddc049fd4,41719D0DCB73,11707,12147,7797f36e-87e8-4282-b6d2-bdb1774fc3b3,820727,820727,30161
+4018,true,Joe Mixon,SEA,RB,Active,3116385,18858,00-0033897,37191bf5-b702-42c9-83f3-f6dddc049fd4,41719D0DCB73,11707,12147,7797f36e-87e8-4282-b6d2-bdb1774fc3b3,820727,820727,30161
 4019,false,Jason Garrett,,,Inactive,,18859,,,,,8343,,,,
 402,false,Victor Butler,,OLB,Inactive,12641,8826,,,,,,c25e9222-b7be-4ab9-ab3c-81fa72897e7c,,,
 4020,false,Matt Lafleur,,,Inactive,,18860,,,,,12165,,,,
@@ -7445,7 +7445,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 4769,false,Tevin Floyd,,LB,Inactive,3049736,19685,,,,12302,,,,,30906
 477,false,Mike Leach,,LS,Inactive,2482,9784,,,,3759,,84dab0f0-9a3f-4839-9970-7461ce728bea,,,5381
 4770,false,Duplicate Player,,WR,Inactive,,19687,,,,,,,,,
-4771,true,Greg Van Roten,,OG,Active,15718,19690,00-0029685,1ff2a796-aa21-4321-80a2-50b054bed62b,C780107BFC2B,8607,8291,6d7ca819-8c58-4c41-bba7-643ba9553eb8,,470232,26569
+4771,true,Greg Van Roten,NE,OG,Active,15718,19690,00-0029685,1ff2a796-aa21-4321-80a2-50b054bed62b,C780107BFC2B,8607,8291,6d7ca819-8c58-4c41-bba7-643ba9553eb8,,470232,26569
 4772,true,Dejaun Butler,,CB,Active,3933060,19691,,,,,,1019870b-6567-4cb0-84ce-58a7417e1acb,,,30909
 4773,true,Parker Collins,,C,Active,3049566,19515, 00-0033682,,,12982,,4454ebd3-84f9-40d1-8d7d-8917929b6af5,,,30397
 4774,true,De'Mard Llorens,,RB,Active,3050667,19629,,,,12397,,abcb9503-376e-4335-9bdc-4a63c3975a15,747294,,30866
@@ -8689,9 +8689,9 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 589,true,J'Marcus Webb,,OT,Active,13483,11369,00-0027609,,,6794,,1ed30e79-c25f-4ce1-a17f-94a4bf6d3686,,,24194
 5890,true,Damien Harris,,RB,Active,3925347,20790, 00-0035657,,61485D73BD18,13636,14038,59482736-ce42-4058-b68e-0f9f66eac2d9,884014,884014,31919
 5891,true,Yodny Cajuste,,OL,Active,3116455,21004, 00-0035252,73df27a2-d530-4c90-aeef-db78d0c68e5a,7CB1FB97DE23,13763,,1be82e0f-4b22-4a82-b3fc-5835aa214f7a,,830481,31933
-5892,true,David Montgomery,HOU,RB,Active,4035538,20882, 00-0035685,7a0ad4e9-56c4-40b4-8da6-511ac66f9d79,A2114935F695,13556,13978,1c9e1cd5-8cb1-4a15-a2c8-3a0c0fd5423c,946739,946739,31905
+5892,true,David Montgomery,HOU,RB,Inactive,4035538,20882, 00-0035685,7a0ad4e9-56c4-40b4-8da6-511ac66f9d79,A2114935F695,13556,13978,1c9e1cd5-8cb1-4a15-a2c8-3a0c0fd5423c,946739,946739,31905
 5893,true,C.J. Gardner-Johnson,,DB,Active,4034953,20766, 00-0035253,82c4b671-85ae-4d53-9d71-45666bc1d766,A9B01103B244,15189,,5fb6e9f1-2efa-44c9-876f-4d635484be88,,910391,31937
-5894,true,Germaine Pratt,,LB,Active,3116724,20915, 00-0035697,cfc05851-7cd1-436a-a426-6c5176a08384,4DFC04F4EA02,13436,,ac012bab-43f3-4e8c-9cf4-0fb20ffa55a2,,820884,31904
+5894,true,Germaine Pratt,CLE,LB,Active,3116724,20915, 00-0035697,cfc05851-7cd1-436a-a426-6c5176a08384,4DFC04F4EA02,13436,,ac012bab-43f3-4e8c-9cf4-0fb20ffa55a2,,820884,31904
 5895,true,Chris Lindstrom,ATL,G,Active,3672833,20857, 00-0035630,8938eb12-4fc6-4820-b1b7-4f98b26bab81,A549C16F50D2,13808,14088,e02c98ff-b5d8-4647-a4ed-bba595ae9e5a,,865908,31846
 5896,true,Tre Lamar,,ILB,Inactive,4035474,20851, 00-0035326,,,13571,,48a49ac2-640c-4ef5-9192-4ba6ccc306ea,913532,,32453
 5897,true,Lukas Denis,,FS,Active,3915291,21066, 00-0035470,,C28226F18F3D,13853,,8e4979d6-aa7f-4b18-a0ff-74021728ca1d,,883406,32478
@@ -9013,7 +9013,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 6180,true,Darius Williams,,CB,Active,3145366,21080,,,,15487,,003999e7-4bb2-48a9-a2ec-7eb3b85a7d82,,,32215
 6181,true,Trevon Wesco,,TE,Active,4039253,20977, 00-0035259,,780A1B1810F7,13828,,f6c34178-e063-444b-96b3-df6b3cf66419,919456,919456,31953
 6182,true,Jordan Wyatt,,CB,Active,3128431,20999,,,,,,993410d1-47a0-425c-804c-6bbecf2dbe12,,,
-6183,true,Andrew Van Ginkel,MIN,LB,Active,3133487,20971, 00-0035272,7070abc3-0f39-40e8-b277-67537aa5baab,05ACBED8BE68,13887,,7b47d190-168b-44bc-bb91-a688fe28f768,,840243,31983
+6183,true,Andrew Van Ginkel,MIN,LB,Inactive,3133487,20971, 00-0035272,7070abc3-0f39-40e8-b277-67537aa5baab,05ACBED8BE68,13887,,7b47d190-168b-44bc-bb91-a688fe28f768,,840243,31983
 6184,true,Derrek Thomas,,DB,Active,3126238,20962, 00-0035095,,,13886,,3d988522-2246-4517-8537-c1bfa7989f79,,,32329
 6185,true,Easton Stick,TB,QB,Active,3120590,20953, 00-0035282,92e7bfa7-3b8a-4edb-bcfd-6457dd744d07,3D0E7731D421,13627,,af291d43-a51f-44ce-b8ac-430ec68c78c8,831007,831007,31998
 6186,true,Armon Watts,,DT,Active,3128685,20975, 00-0034992,,9FB450C460FF,13776,,1cb784d8-de4d-4962-a775-c7379b7053c2,,837920,32022
@@ -9662,7 +9662,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 6793,true,Tristan Wirfs,TB,T,Active,4240589,22033,,0507635b-2b19-4754-af5b-5560ee0fc0a4,BD3DB19C60B8,14616,,e39240b4-cac5-453f-b99f-6bbbdd1c9c82,,1059225,32683
 6794,true,Justin Jefferson,MIN,WR,Active,4262921,21685,,9e26a3d3-5831-43df-94c7-eef45f108d79,450F0163A86E,14509,,4131d4ee-0318-4bb5-832a-4dec80668a4f,,1069535,32692
 6795,true,Ross Blacklock,,DT,Active,4038557,22054,,,9637395B81A5,14406,,7e2046da-1bdb-49b6-abb1-c35e725d84a3,,913388,32709
-6796,true,Mekhi Becton Sr.,GB,OT,Active,4240090,22009,,c769cdc2-ec89-4698-b0ba-1f7cb329715a,393D9B466F21,14391,,8639eb45-a9dd-4b3b-91f1-01319af3bdd0,,1062285,32681
+6796,true,Mekhi Becton Sr.,,OT,Active,4240090,22009,,c769cdc2-ec89-4698-b0ba-1f7cb329715a,393D9B466F21,14391,,8639eb45-a9dd-4b3b-91f1-01319af3bdd0,,1062285,32681
 6797,true,Justin Herbert,LAC,QB,Active,4038941,21681,,a25ff29c-18c3-4c85-ad26-9c8d82847a79,8959F596AE5D,14446,,f0a8f8e3-b9e9-46ed-85e4-eec6452a8a44,,910562,32676
 6798,true,Jalen Reagor,MIA,WR,Active,4241802,21686,,330f2ab4-741b-4018-a6bb-3b36990d83aa,4F52B037428B,14421,,06ff7f42-5fe7-4899-84a5-9ba5349d17e8,,976066,32691
 6799,true,Grant Delpit,CLE,DB,Active,4242208,21918,,6674151f-5b70-4ab2-a88c-331d2c86aa93,15CFD4394CFE,14507,,1bbe7ce0-3707-4d4d-b8f6-7577008f1763,,976282,32714
@@ -10440,7 +10440,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 7493,true,De'Jon Harris,,LB,Active,4035577,22468,,,,14553,,8ca83e4e-d3a5-4dcb-a917-e58e36b77721,,,33321
 7494,true,Kyahva Tezino,,LB,Active,3921659,22469,,,ECD1502216F18C21,14910,,2cb466a9-fce5-49ab-bff6-b0b0f8960cac,,886204,33323
 7495,true,Courtney Wallace,,DT,Active,,22470,,,,14911,,7d9db1c5-3b67-4b91-b430-94e60af13d77,,,33324
-7496,true,Nick Westbrook-Ikhine,IND,WR,Active,3929785,21734,,59656272-c481-4ab2-b02e-103c837d3636,DBB1F671DFEE,14750,,5e63e674-adf3-4f4e-929e-4a0ff2cfb1df,,883259,33348
+7496,true,Nick Westbrook-Ikhine,,WR,Active,3929785,21734,,59656272-c481-4ab2-b02e-103c837d3636,DBB1F671DFEE,14750,,5e63e674-adf3-4f4e-929e-4a0ff2cfb1df,,883259,33348
 7497,true,Kamaal Seymour,,OT,Active,3930054,22471,,,,15145,,eac6612e-0eab-4a65-9057-60fc95d9ca3a,,884695,33326
 7498,true,Rex Sunahara,CLE,LS,Active,,22472,,b9416333-7e02-448b-9618-a5cceeb1b7d3,16D24675AFCB,15170,,1f3d0803-dad7-42dd-b149-da0c65f5a87e,,891125,33361
 7499,true,Paul Quessenberry,,TE,Active,2575891,22475,,,,15179,,362244ff-545a-4123-8b4d-6a4bc6f24ce1,,605171,33364
@@ -10509,7 +10509,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 7556,true,Marquez Stevenson,,WR,Active,,,,,,15436,,e6f6dd1f-536f-41be-bf56-7ea6999d5b2c,,921399,
 7557,false,Player Invalid,,TE,Inactive,,,,,,,,,,,
 7558,true,Whop Philyor,,WR,Active,,,,,,15418,,a9ad5705-6ee6-483c-b1ee-6f257ad94514,,1065163,
-7559,true,Ihmir Smith-Marsette,,WR,Active,,22595,,f97c93ac-60a6-41fa-963f-d4df43fc1c60,F14F275570BD,15287,,39156891-0d05-470b-8b64-751602820bb1,,1059221,
+7559,true,Ihmir Smith-Marsette,BAL,WR,Active,,22595,,f97c93ac-60a6-41fa-963f-d4df43fc1c60,F14F275570BD,15287,,39156891-0d05-470b-8b64-751602820bb1,,1059221,
 756,false,Bryan McCann,,CB,Inactive,13609,12458,,,,,,ea2faa5d-9ace-4b32-9634-581d400945c5,,,
 7560,true,Pooka Williams,,RB,Active,,,,,,15223,,5bf3aeab-9430-4b76-a4fc-e973a0c8b3b1,,1124459,
 7561,true,Elijah Mitchell,,RB,Active,,22535,,b2876e6e-5174-468c-8dc0-174187324843,B480027E53AC,15379,,8ba68abf-e9d2-4927-bf8d-476f271d840c,,1050833,
@@ -10806,7 +10806,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 7828,true,Noah Gray,KC,TE,Active,,21785,,5d1e5e27-7fad-4941-8a68-dd58c02c117f,DE86A90D0B9A,15459,,c97dfcb6-b999-476f-8487-f3848e92df17,,1056981,
 7829,true,Tommy Doyle,,OT,Active,,,,,84F25A4B5981,15555,,f32c4441-b0de-4bbe-a9cf-d7b88acaefe7,,915940,
 783,false,Rafael Bush,,SS,Injured Reserve,13544,12668,00-0027195,,,6909,6037,422f9f66-97d7-4bae-9840-24b3a24655e8,303006,,24259
-7830,true,Shaun Wade,,CB,Active,,22763,,7ef37f66-41db-45ab-a563-c95e701fc232,C1C06871E9D9,15193,,6dbc1c10-83ed-40ba-b747-365ef1c0623a,,976519,
+7830,true,Shaun Wade,PHI,CB,Active,,22763,,7ef37f66-41db-45ab-a563-c95e701fc232,C1C06871E9D9,15193,,6dbc1c10-83ed-40ba-b747-365ef1c0623a,,976519,
 7831,true,Brenden Jaimes,,OL,Active,,22853,,d85eacc5-5b4e-4b72-8af1-0e78dd7ce764,8F40631A553F,15554,,c30928f5-eef3-4aa8-be16-fa5d960b955b,,976488,
 7832,true,Daviyon Nixon,,DT,Active,,,,,23941E688855,15320,,a938a2b4-753b-47bc-ab25-61842c78571e,,1109667,
 7833,true,Isaiahh Loudermilk,,DE,Active,,22920,,aeb49fb6-6b34-4226-afcd-71429ee03d34,CDC26AFA1DD8,15347,,ff28a5cc-3780-4f94-8c40-d713ff75cd0d,,924375,
@@ -10826,7 +10826,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 7846,true,Caleb Johnson,HOU,LB,Active,,22942,,0b104b65-f975-4e03-80b1-de221f274bff,F8B431FA7396,15724,,8cbac569-6612-41fe-ae95-beb9e4771ed3,,946206,
 7847,true,Gunnar Vogel,,OT,Active,,,,,,,,8f107315-e78c-4183-bd16-e3e5aa35c162,,920948,
 7848,true,Scooter Harrington,,TE,Active,,,,,,15722,,ba7bb51e-eb93-457e-91b1-5e44fc352206,,923766,
-7849,true,Charles Snowden,ATL,LB,Active,,22796,,7692695d-bf43-4bca-837e-ef2f9e695f04,341F7A4F3E66,15270,,e5ea211c-bcd2-4a7b-b6ef-911e7e796266,,1061759,
+7849,true,Charles Snowden,,LB,Active,,22796,,7692695d-bf43-4bca-837e-ef2f9e695f04,341F7A4F3E66,15270,,e5ea211c-bcd2-4a7b-b6ef-911e7e796266,,1061759,
 785,false,Lemuel Jeanpierre,,C,Inactive,13509,12694,,,,7032,,0ec13c88-ecfd-437b-a84a-36ce94b51a8f,,,24239
 7850,true,Justus Reed,,DE,Active,,,,,,15710,,0286d565-4914-492c-a726-9c1be03c8c39,,,
 7851,true,Chandon Herring,,OL,Active,,,,,,15632,,090d7fd9-5a44-454a-88e2-db84fd18fd1f,,945453,
@@ -10858,7 +10858,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 7875,true,Teton Saltes,,OL,Active,,,,,,15694,,07c68f38-f4aa-4129-9ffe-7a9b8257c05e,,912114,
 7876,true,Michael Dwumfour,,DT,Active,,,,e2be6b38-cd88-43f3-9e10-7912736d77ce,A17728D50F50,15697,,426048d5-8634-4df9-a0cc-b92f2c76a03d,,946016,
 7877,true,Hamilcar Rashed,,DE,Active,,,,,F9BC686A0927,15327,,9ed520e7-a3d6-4e80-9815-a145631d20fd,,923460,
-7878,true,Milo Eifler,,LB,Inactive,,23072,,a652f93e-ec96-46ef-b715-76412ae74520,019F4DBB6EFC,15388,,c75717d2-be1d-4305-9bae-5a18d9cedca6,,924127,
+7878,true,Milo Eifler,SF,LB,Active,,23072,,a652f93e-ec96-46ef-b715-76412ae74520,019F4DBB6EFC,15388,,c75717d2-be1d-4305-9bae-5a18d9cedca6,,924127,
 7879,true,Tristen Hoge,DEN,G,Active,,,,,,,,e731bbc1-09b2-4cf3-8aa2-00d00f9b2d29,,867669,
 788,true,Dion Lewis,,RB,Injured Reserve,14198,12708,00-0028087,,,7364,6483,b25ba2bd-80bd-4295-9034-cf9242fb207b,494724,,24936
 7880,true,Jack Heflin,NYJ,DT,Active,,22945,,0647d7d4-34d7-4050-aaa6-06769ce8799b,B4C398F767C5,15613,,00ba8fa0-93ee-4e40-823a-d03a2639fce1,,926720,
@@ -11311,7 +11311,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 8282,true,Delarrin Turner-Yell,ATL,DB,Inactive,,23562,,cef44e75-7935-4fb6-9ace-84c6174b8384,C054186770F8,16144,,f0677d8a-b387-42c7-b76c-a2b522e8c787,,1125593,
 8283,true,Brian Asamoah II,ATL,LB,Active,,23283,,834c402c-dfe5-478c-86ca-d674e7152e9b,5E854A57CBCD,15993,,b6a3e040-ad0b-4242-82a4-871ba158644b,,1125630,
 8284,true,Vincent Gray,,DB,Active,,,,,EF2536F5B6C0,16151,,30b92fd0-cc9c-11ec-952e-a10f2c98fc4d,,1130226,
-8285,true,Josh Ross,,LB,Active,,23784,,753f08bb-b986-4707-a187-3c8da0ae9fc9,B7BD8F693FCE,16189,,82546a90-c980-11ec-a1a0-57a82b503f37,,1074724,
+8285,true,Josh Ross,SEA,LB,Active,,23784,,753f08bb-b986-4707-a187-3c8da0ae9fc9,B7BD8F693FCE,16189,,82546a90-c980-11ec-a1a0-57a82b503f37,,1074724,
 8286,true,Dax Hill,CIN,DB,Active,,23346,,1ff7e108-b061-4e8d-a7f9-c1c779907fd5,89890550F3E6,15941,,46b69ef9-920c-4645-abf7-139738e3fd9c,,1181645,
 8287,true,David Ojabo,NO,DL,Active,,23369,,b9679b91-6a66-4fa5-a009-31e58bb78265,E69BF15F78DF,15927,,6f19e499-48e5-495d-b889-523fbba45608,,1164532,
 8288,true,Christopher Hinton,,DL,Active,,,,5aad63ae-52a5-43ea-95d6-dce95792d768,4A1C08BD7EA0,,,fd3f7640-d264-11ec-b16e-cf7159baf83d,,1181648,
@@ -11352,7 +11352,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 8319,true,DeMarvin Leal,,DL,Active,,23363,,ca40b958-d8ed-41fa-a1a7-94b05c46ed81,CFA423ABB8C1,15929,,e3914d23-2eef-4e76-b27a-1a5919bd69bd,,1163072,
 832,false,Ryan Whalen,,WR,Inactive,14131,12857,,,,7411,,4a99b4bf-e03e-4253-8b9b-c070ef796daf,,,24954
 8320,true,A.Hansford Hansford,,LB,Active,,,,,,,,ef4739d0-d311-11ec-8b77-45b1765fd110,,922133,
-8321,true,Tariq Castro-Fields,,DB,Inactive,,23550,,eb96426e-3c01-492e-b695-95e1a1e34af7,0A5DD87F8D66,15959,,2eb34969-3de2-454f-a822-bf1908dabcaa,,1067088,
+8321,true,Tariq Castro-Fields,PHI,DB,Active,,23550,,eb96426e-3c01-492e-b695-95e1a1e34af7,0A5DD87F8D66,15959,,2eb34969-3de2-454f-a822-bf1908dabcaa,,1067088,
 8322,true,Jesse Luketa,HOU,LB,Active,,23391,,09c4bec5-d2eb-4e9c-90eb-b0293b768d4a,E94C9FEC9C14,15960,,0def3077-a774-45d7-aa2d-2a6d42f5a54b,,1107591,
 8323,true,Jaquan Brisker,PIT,DB,Active,,23416,,0c91ad8e-6e5c-4222-8491-8e7fec19d1ad,2D1F2CD55AE0,15958,,965096f8-96e9-4998-9681-133174582621,,1174171,
 8324,true,Brandon Smith,,LB,Active,,,,,319FBA6D953C,15961,,7a981b1c-91ea-4c7a-8933-3ca98fc03020,,1164928,
@@ -11540,7 +11540,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 8489,true,Drew Ogletree,IND,TE,Active,,23608,,fe4d501e-b7ed-494d-b962-ef46684a26b7,E970C474D622,16277,,59f460a8-b5af-40e6-840c-429762b278b3,,1271740,
 849,false,Mister Alexander,,ILB,Inactive,14534,12932,,,,,,3fba52b0-0165-4cb6-84bf-63e445e1e783,,,
 8490,true,Curtis Brooks,,DT,Active,,,,,4F7108F2581E,16280,,d4e32119-678d-4e34-9075-9e1dde886d1a,,911022,
-8491,true,Austin Deculus,,T,Active,,23496,,57a6157a-ff2e-4543-9bc4-815436b9b651,70E18A5F45C7,16087,,c40c4be4-e0e0-42d6-8fff-bef868945597,,976638,
+8491,true,Austin Deculus,HOU,T,Active,,23496,,57a6157a-ff2e-4543-9bc4-815436b9b651,70E18A5F45C7,16087,,c40c4be4-e0e0-42d6-8fff-bef868945597,,976638,
 8492,true,Sam Roberts,,DE,Active,,23610,,e932a1a5-4cfe-48c3-823d-e2374b5af325,C2600428F4BF,16278,,231a38f6-18a4-4875-9b86-bdb26d2d26c4,,1384863,
 8493,true,Chasen Hines,,G,Active,,,,,082CEAA5D2BC,16012,,2e98ece3-0046-423d-aa8d-17b3790d11de,,1109988,
 8494,true,James Houston,DAL,LB,Active,,23617,,9e8e8319-d605-4933-86d5-559778eafe55,B65A0841372E,16281,,6f9be289-1bfa-46b8-b246-57adb586c641,,974827,
@@ -11626,7 +11626,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 8566,true,T.D. Moultry,,LB,Active,,,,,,16309,,d1d0c930-ca23-11ec-9f1c-b7114d38a85b,,1054199,
 8567,true,Khalan Tolson,,LB,Active,,,,,,16172,,3be80b70-ca20-11ec-aeb5-1b91b32ddede,,1122576,
 8568,true,John Lovett,,RB,Active,,,,,,16243,,42073140-ca1e-11ec-aeb5-1b91b32ddede,,1066889,
-8569,true,Arron Mosby,,LB,Active,,23776,,36f3c879-ee52-43ba-b8e1-5cb5796be0a7,3C3692D47080,16509,,573375f0-ca1f-11ec-aeb5-1b91b32ddede,,976800,
+8569,true,Arron Mosby,NE,LB,Active,,23776,,36f3c879-ee52-43ba-b8e1-5cb5796be0a7,3C3692D47080,16509,,573375f0-ca1f-11ec-aeb5-1b91b32ddede,,976800,
 857,false,T.J. Yates,,QB,Inactive,14114,12956,,,,7485,6603,20170818-32ab-4892-987e-ea75efcd8c4f,323383,,24939
 8570,true,Derek Wright,,WR,Active,,,,,1049C8887E31,16511,,6f02ee30-ca20-11ec-aeb5-1b91b32ddede,,1165720,
 8571,true,Ra'Shaun Henry,,WR,Inactive,,,,,5E90566D529F,16507,,b4d78bd0-ca1d-11ec-aeb5-1b91b32ddede,,921693,
@@ -11707,7 +11707,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 865,false,Chris Prosinski,,FS,Injured Reserve,14072,12997,,,,7628,,203e67cc-fac1-4903-b888-98899c3a44b7,323800,,24908
 8650,true,Lujuan Winningham,,WR,Active,,,,,,16352,,cad65d70-cbb8-11ec-88c8-199e5defa0d2,,1053065,
 8653,true,Derrick Tangelo,,DT,Inactive,,,,,,15963,,0cf473f0-cc80-11ec-8d55-87af3a9174bd,,1057517,
-8654,true,Timmy Horne,,DT,Active,,23861,,5ddbf845-cf9c-4b7d-babf-e88f7563e4dd,B4B0674F9B3F,16494,,16b730e0-cc7f-11ec-8d55-87af3a9174bd,,946259,
+8654,true,Timmy Horne,SF,DT,Active,,23861,,5ddbf845-cf9c-4b7d-babf-e88f7563e4dd,B4B0674F9B3F,16494,,16b730e0-cc7f-11ec-8d55-87af3a9174bd,,946259,
 8655,true,Seth Vernon,,P,Active,,23862,,c9f9a5fa-82c1-40ec-94c2-6950c25e723e,C2AAD8B1B3C2,16496,,3a997b20-cc80-11ec-8d55-87af3a9174bd,,1168524,
 8656,true,Tyshaun James,,WR,Active,,,,,,16331,,4afcff10-cc7f-11ec-8d55-87af3a9174bd,,1073234,
 8657,true,Kuony Deng,,LB,Active,,,,,,16491,,6dfc0020-cc7e-11ec-8d55-87af3a9174bd,,920146,
@@ -12009,7 +12009,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 8923,true,Vitaliy Gurman,,G,Active,,,,,529C8C97D53A,,,6056e8a0-133b-11ed-b724-af93d2b51746,,1239851,
 8924,true,Thomas Odukoya,KC,TE,Active,,23889,,9e36dbaa-5219-4947-b316-af3a5c4b288f,81E79CEF2EDC,16400,,0a25d350-133c-11ed-b006-a39c0834c6a9,,1108526,
 8925,true,Tre Avery,,CB,Active,,24001,,5dcfeb5a-69b9-4d40-a934-f29ebbfb679e,0DD2C8A81F8C,16575,,bb6a7db0-133b-11ed-9919-531ded80fd4f,,977306,
-8926,true,Xavier Newman-Johnson,NE,OL,Active,,24006,,6c22a93b-d018-4db6-80d3-321715b20ccc,29D0269DA401,16580,,e8310130-133a-11ed-b19a-5369730dd1a9,,1066898,
+8926,true,Xavier Newman-Johnson,,OL,Active,,24006,,6c22a93b-d018-4db6-80d3-321715b20ccc,29D0269DA401,16580,,e8310130-133a-11ed-b19a-5369730dd1a9,,1066898,
 8927,true,Jalen McKenzie,,T,Active,,,,331242a7-66a3-4b50-b801-b382f912fd1f,14312AF93FB0,,,c3fbd4a0-133c-11ed-803c-3d5f502ff36f,,1066371,
 8928,true,Daylen Baldwin,,WR,Active,,,,,A6BA2FF913C8,16169,,bdfc7130-1351-11ed-9aaa-89106bfa2f85,,1075002,
 8929,true,Nate Wieland,,LB,Active,,,,,,16640,,d17ec8e0-1372-11ed-a24c-d7b1fdb34ad5,,1059224,
@@ -12106,7 +12106,7 @@ _key,active,full_name,team,position,status,espn_id,fantasy_data_id,gsis_id,kalsh
 9486,true,Dontayvion Wicks,PHI,WR,Inactive,,23253,,d9fe1c12-01bb-4569-bea7-31fb1180b168,A600F04E54A1,16658,,ea3d1393-8c3b-4e81-a519-f636d28d692e,,1172428,
 9487,true,Parker Washington,JAX,WR,Active,,24143,,6599a162-f520-46bf-8858-83777c92bd54,6C394246A6D8,16690,,c05863ec-3414-4ae6-a8d2-830aed99b6d3,,1229074,
 9488,true,Jaxon Smith-Njigba,SEA,WR,Active,,23157,,547cb36f-de35-4617-9be8-b7a6b6b9fa94,D06A7A2DE6DF,16654,,6215db71-1e13-4c62-8f14-2005d33dee47,,1214087,
-9489,true,Justin Shorter,PHI,WR,Active,,24221,,36082608-48e5-42e9-89cb-05df948989a3,6F58023ACD78,16656,,0e4f0529-f178-463e-8aa6-0b8cfa3e916f,,1121887,
+9489,true,Justin Shorter,,WR,Active,,24221,,36082608-48e5-42e9-89cb-05df948989a3,6F58023ACD78,16656,,0e4f0529-f178-463e-8aa6-0b8cfa3e916f,,1121887,
 949,false,Jacquizz Rodgers,,RB,Inactive,14193,13299,00-0028083,,,7253,6482,91a95850-9514-49d5-b2b0-f8e21156daa0,458097,,24932
 9490,true,Tyler Scott,LAR,WR,Active,,24220,,6b52f104-ea08-4135-86a3-9e71af2281d1,1E3736DE15E6,16713,,6833ad69-9f24-4780-989c-83bdb090ec5e,,1214112,
 9491,true,Ty Scott,,WR,Active,,,,,EF89AFADA1F6,17551,,9e468240-ec3b-11ed-aeaf-cb0dc6206dc5,,1123360,

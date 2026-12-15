@@ -13847,7 +13847,7 @@
       "LB,DE"
     ],
     "sportsdata_player_id": "48dca4c3-c6ac-4122-aee6-26f7cd259824",
-    "team_id": "LAC",
+    "team_id": "FA",
     "yahoo_id": "28410"
   },
   {
@@ -55184,7 +55184,7 @@
       "WR"
     ],
     "sportsdata_player_id": "39156891-0d05-470b-8b64-751602820bb1",
-    "team_id": "BAL",
+    "team_id": "FA",
     "yahoo_id": "33545"
   },
   {
@@ -83592,7 +83592,7 @@
       "DE,DT"
     ],
     "sportsdata_player_id": "39017237-0575-4984-b784-954a79c2bba2",
-    "team_id": "NE",
+    "team_id": "FA",
     "yahoo_id": "33426"
   },
   {
@@ -130741,7 +130741,7 @@
       "DE,LB"
     ],
     "sportsdata_player_id": "eaa99000-04fe-11ef-8bc5-45a7fe95a203",
-    "team_id": "MIA",
+    "team_id": "FA",
     "yahoo_id": "41160"
   },
   {
@@ -139592,7 +139592,7 @@
       "DT"
     ],
     "sportsdata_player_id": "428d1b1f-2ed9-44d3-a73d-fa531e5099a6",
-    "team_id": "TB",
+    "team_id": "FA",
     "yahoo_id": "42766"
   },
   {
@@ -143008,7 +143008,7 @@
   {
     "birthdate": "2005-07-23",
     "cbs_id": null,
-    "draft_class": 2027,
+    "draft_class": 2028,
     "espn_id": null,
     "filename": "https://www.fantasypros.com/nfl/players/julian-sayin.php",
     "first_name": "Julian",
@@ -143197,26 +143197,6 @@
     "nfl_id": null,
     "player_id": 27355,
     "player_name": "Caden Durham",
-    "position_id": "RB",
-    "positions": [
-      "RB"
-    ],
-    "sportsdata_player_id": "",
-    "team_id": "FA",
-    "yahoo_id": null
-  },
-  {
-    "birthdate": "",
-    "cbs_id": null,
-    "draft_class": 2027,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/taylor-tatum.php",
-    "first_name": "Taylor",
-    "last_name": "Tatum",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 27356,
-    "player_name": "Taylor Tatum",
     "position_id": "RB",
     "positions": [
       "RB"
@@ -145281,7 +145261,7 @@
       "TE"
     ],
     "sportsdata_player_id": "c9632a00-23d9-11f0-b8a8-a915ca67495b",
-    "team_id": "FA",
+    "team_id": "CHI",
     "yahoo_id": "42153"
   },
   {
@@ -146344,7 +146324,7 @@
       "DT"
     ],
     "sportsdata_player_id": "6d43a6f4-d210-40f7-a877-9169ae6a500d",
-    "team_id": "FA",
+    "team_id": "NE",
     "yahoo_id": "42024"
   },
   {
@@ -159450,7 +159430,7 @@
   {
     "birthdate": "",
     "cbs_id": null,
-    "draft_class": 2027,
+    "draft_class": 2028,
     "espn_id": null,
     "filename": "https://www.fantasypros.com/nfl/players/dierre-hill-jr.php",
     "first_name": "Dierre",
@@ -161049,7 +161029,7 @@
       "RB"
     ],
     "sportsdata_player_id": "03870440-41a7-11f1-8994-b37a3c233d26",
-    "team_id": "FA",
+    "team_id": "LAC",
     "yahoo_id": "42922"
   },
   {
@@ -167529,13 +167509,13 @@
     "cbs_id": null,
     "draft_class": 2028,
     "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/jamarian-morrow.php",
-    "first_name": "Jamarian",
+    "filename": "https://www.fantasypros.com/nfl/players/jamarion-morrow.php",
+    "first_name": "Jamarion",
     "last_name": "Morrow",
     "mfl_id": null,
     "nfl_id": null,
     "player_id": 29340,
-    "player_name": "Jamarian Morrow",
+    "player_name": "Jamarion Morrow",
     "position_id": "RB",
     "positions": [
       "RB"
@@ -170398,6 +170378,226 @@
     "position_id": "QB",
     "positions": [
       "QB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2027,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/anthony-woods.php",
+    "first_name": "Anthony",
+    "last_name": "Woods",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29487,
+    "player_name": "Anthony Woods",
+    "position_id": "RB",
+    "positions": [
+      "RB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2027,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/jaivian-thomas.php",
+    "first_name": "Jaivian",
+    "last_name": "Thomas",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29488,
+    "player_name": "Jaivian Thomas",
+    "position_id": "RB",
+    "positions": [
+      "RB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2029,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/javian-mallory.php",
+    "first_name": "Javian",
+    "last_name": "Mallory",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29489,
+    "player_name": "Javian Mallory",
+    "position_id": "RB",
+    "positions": [
+      "RB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2028,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/girard-pringle-jr.php",
+    "first_name": "Girard",
+    "last_name": "Pringle",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29490,
+    "player_name": "Girard Pringle Jr.",
+    "position_id": "RB",
+    "positions": [
+      "RB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2027,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/jamal-roberts.php",
+    "first_name": "Jamal",
+    "last_name": "Roberts",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29491,
+    "player_name": "Jamal Roberts",
+    "position_id": "RB",
+    "positions": [
+      "RB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2027,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/jaheim-white-rb.php",
+    "first_name": "Jaheim",
+    "last_name": "White",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29493,
+    "player_name": "Jaheim White",
+    "position_id": "RB",
+    "positions": [
+      "RB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2029,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/brandon-smith-rb.php",
+    "first_name": "Brandon",
+    "last_name": "Smith",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29494,
+    "player_name": "Brandon Smith",
+    "position_id": "RB",
+    "positions": [
+      "RB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2027,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/messiah-burch.php",
+    "first_name": "Messiah",
+    "last_name": "Burch",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29495,
+    "player_name": "Messiah Burch",
+    "position_id": "RB",
+    "positions": [
+      "RB"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2029,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/craig-dandridge-jr.php",
+    "first_name": "Craig",
+    "last_name": "Dandridge",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29496,
+    "player_name": "Craig Dandridge Jr.",
+    "position_id": "WR",
+    "positions": [
+      "WR"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2027,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/jackson-harris-wr.php",
+    "first_name": "Jackson",
+    "last_name": "Harris",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29497,
+    "player_name": "Jackson Harris",
+    "position_id": "WR",
+    "positions": [
+      "WR"
+    ],
+    "sportsdata_player_id": "",
+    "team_id": "FA",
+    "yahoo_id": null
+  },
+  {
+    "birthdate": "",
+    "cbs_id": null,
+    "draft_class": 2027,
+    "espn_id": null,
+    "filename": "https://www.fantasypros.com/nfl/players/braden-pegan.php",
+    "first_name": "Braden",
+    "last_name": "Pegan",
+    "mfl_id": null,
+    "nfl_id": null,
+    "player_id": 29498,
+    "player_name": "Braden Pegan",
+    "position_id": "WR",
+    "positions": [
+      "WR"
     ],
     "sportsdata_player_id": "",
     "team_id": "FA",

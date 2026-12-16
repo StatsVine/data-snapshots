@@ -2596,9 +2596,9 @@
     "nfl_id": "2563764",
     "player_id": 10266,
     "player_name": "Tony Brown",
-    "position_id": "DE",
+    "position_id": "S",
     "positions": [
-      "DE",
+      "S",
       "DB,WR"
     ],
     "sportsdata_player_id": "eb626cc4-10ec-4385-933e-eea81e2dbfbc",
@@ -2837,9 +2837,9 @@
     "nfl_id": null,
     "player_id": 10692,
     "player_name": "Michael Johnson",
-    "position_id": "S",
+    "position_id": "DE",
     "positions": [
-      "S",
+      "DE",
       "DE,EDR,WR"
     ],
     "sportsdata_player_id": "8239f35a-d825-431b-8e67-253c50de2290",
@@ -2878,9 +2878,8 @@
     "nfl_id": "2556371",
     "player_id": 10752,
     "player_name": "Brandon Williams",
-    "position_id": "LB",
+    "position_id": "CB",
     "positions": [
-      "LB",
       "CB"
     ],
     "sportsdata_player_id": "cdb10720-0d41-4cb6-9fb8-c00713754a1e",
@@ -6726,9 +6725,8 @@
     "nfl_id": "2539662",
     "player_id": 11902,
     "player_name": "Lerentee McCray",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "c9bbb2aa-f044-400b-9f09-5321604a3b79",
@@ -8857,7 +8855,8 @@
     "player_name": "Mike Edwards",
     "position_id": "CB",
     "positions": [
-      "CB"
+      "CB",
+      "OL"
     ],
     "sportsdata_player_id": "82228a95-17c2-4cdf-9f79-cbe3a0cc16a5",
     "team_id": "FA",
@@ -20296,9 +20295,8 @@
     "nfl_id": null,
     "player_id": 16268,
     "player_name": "Kameron Canaday",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "5d6266d9-b034-439d-9234-91c6c9696f8d",
@@ -20580,9 +20578,8 @@
     "nfl_id": "2557979",
     "player_id": 16375,
     "player_name": "Jamal Adams",
-    "position_id": "S",
+    "position_id": "LB",
     "positions": [
-      "S",
       "LB"
     ],
     "sportsdata_player_id": "1a92b0ad-3eb2-4df3-bf02-04c4d9ffe10c",
@@ -23134,9 +23131,8 @@
     "nfl_id": "2557880",
     "player_id": 16656,
     "player_name": "Josh Harvey-Clemons",
-    "position_id": "S",
+    "position_id": "LB",
     "positions": [
-      "S",
       "LB"
     ],
     "sportsdata_player_id": "bb4f4ea1-d62b-4a60-a597-6fbdf8f481f4",
@@ -23418,9 +23414,8 @@
     "nfl_id": "2558121",
     "player_id": 16697,
     "player_name": "Elijah Lee",
-    "position_id": "CB",
+    "position_id": "LB",
     "positions": [
-      "CB",
       "LB"
     ],
     "sportsdata_player_id": "c362b855-a313-4b46-ab26-a82082e1e8ee",
@@ -24351,7 +24346,7 @@
       "RB"
     ],
     "sportsdata_player_id": "42b57148-fc06-4aee-b40b-bb941271b5b7",
-    "team_id": "HOU",
+    "team_id": "FA",
     "yahoo_id": "30860"
   },
   {
@@ -24690,7 +24685,8 @@
     "player_name": "Justin Thomas",
     "position_id": "WR",
     "positions": [
-      "WR"
+      "WR",
+      "DB,WR"
     ],
     "sportsdata_player_id": "d5a7e6b5-7ac7-4432-9734-e3ec82539208",
     "team_id": "FA",
@@ -27012,9 +27008,9 @@
     "nfl_id": "2560799",
     "player_id": 17362,
     "player_name": "Hercules Mata'afa",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
+      "DE",
       "DE,DT"
     ],
     "sportsdata_player_id": "1146776b-e591-4f81-8a56-459c1845bead",
@@ -28150,7 +28146,8 @@
     "player_name": "Michael Hill",
     "position_id": "DT",
     "positions": [
-      "DT"
+      "DT",
+      "RB"
     ],
     "sportsdata_player_id": "11d7eb1c-9345-4226-9d3e-50b6aeb9f46d",
     "team_id": "FA",
@@ -29645,9 +29642,8 @@
     "nfl_id": "2561092",
     "player_id": 17629,
     "player_name": "Jacob Martin",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "b7337487-017c-42f4-b500-6802a35efbfc",
@@ -30030,9 +30026,8 @@
     "nfl_id": "2561301",
     "player_id": 17681,
     "player_name": "Chris Board",
-    "position_id": "S",
+    "position_id": "LB",
     "positions": [
-      "S",
       "LB"
     ],
     "sportsdata_player_id": "07247409-1cf8-4e67-a05b-15de83ca1bf9",
@@ -31371,9 +31366,8 @@
     "nfl_id": "2561283",
     "player_id": 17907,
     "player_name": "Ezekiel Turner",
-    "position_id": "S",
+    "position_id": "LB",
     "positions": [
-      "S",
       "LB"
     ],
     "sportsdata_player_id": "83849bc5-0b6c-4c76-b622-9c7042758e97",
@@ -35999,9 +35993,9 @@
     "nfl_id": "2562248",
     "player_id": 18518,
     "player_name": "L.J. Collier",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
+      "DE",
       "DE,DT"
     ],
     "sportsdata_player_id": "9d546e3b-0eb3-4926-a5ef-eb5e48b9330e",
@@ -38908,7 +38902,7 @@
     "position_id": "S",
     "positions": [
       "S",
-      "SAF"
+      "DB"
     ],
     "sportsdata_player_id": "9431e630-2485-4b49-8e1c-91f1c963ce02",
     "team_id": "FA",
@@ -39433,7 +39427,8 @@
     "player_name": "Gaje Ferguson",
     "position_id": "QB",
     "positions": [
-      "QB"
+      "QB",
+      "DB"
     ],
     "sportsdata_player_id": "d8c440f0-d888-40ba-8099-cb16d0cf255c",
     "team_id": "FA",
@@ -39573,7 +39568,8 @@
     "player_name": "Matt Nelson",
     "position_id": "DT",
     "positions": [
-      "DT"
+      "DT",
+      "DT,OT"
     ],
     "sportsdata_player_id": "b38b6c46-7b53-4c5b-864c-04e261c97ddc",
     "team_id": "FA",
@@ -45415,9 +45411,8 @@
     "nfl_id": "2564427",
     "player_id": 19424,
     "player_name": "Tanner Muse",
-    "position_id": "S",
+    "position_id": "LB",
     "positions": [
-      "S",
       "LB"
     ],
     "sportsdata_player_id": "b9f364a0-5553-4475-8388-6dfd1d7a2e62",
@@ -45839,9 +45834,9 @@
     "nfl_id": "2564898",
     "player_id": 19452,
     "player_name": "T.J. Carter",
-    "position_id": "CB",
+    "position_id": "DE",
     "positions": [
-      "CB",
+      "DE",
       "DE,DT"
     ],
     "sportsdata_player_id": "c57e6ac8-b427-4c99-9cd0-763651d53268",
@@ -46142,9 +46137,8 @@
     "nfl_id": "2564868",
     "player_id": 19472,
     "player_name": "Casey Toohill",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "8d617c67-6e6a-4afd-b5c8-f98dd744c36d",
@@ -47070,9 +47064,8 @@
     "nfl_id": null,
     "player_id": 19527,
     "player_name": "Kendall Futrell",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "eec103be-3166-486c-a89a-bddf0c4b1397",
@@ -50222,9 +50215,8 @@
     "nfl_id": "2563539",
     "player_id": 19742,
     "player_name": "Bryson Young",
-    "position_id": "DE",
+    "position_id": "LB",
     "positions": [
-      "DE",
       "LB"
     ],
     "sportsdata_player_id": "975de072-24f3-4345-bbb1-ccdf48f87d83",
@@ -52579,9 +52571,8 @@
     "nfl_id": "2565243",
     "player_id": 19938,
     "player_name": "Nasir Player",
-    "position_id": "DT",
+    "position_id": "LB",
     "positions": [
-      "DT",
       "LB"
     ],
     "sportsdata_player_id": "13ef89d6-2e3d-4b8d-9a67-d984394e38b7",
@@ -52841,9 +52832,8 @@
     "nfl_id": "2563638",
     "player_id": 19957,
     "player_name": "Sam Franklin Jr.",
-    "position_id": "LB",
+    "position_id": "S",
     "positions": [
-      "LB",
       "S"
     ],
     "sportsdata_player_id": "3b1bb0da-607a-4502-8855-8ab5095334da",
@@ -52904,7 +52894,7 @@
     "position_id": "S",
     "positions": [
       "S",
-      "SAF"
+      "DB,LB"
     ],
     "sportsdata_player_id": "3d85768d-d23c-4a33-895b-4bb1054b9a56",
     "team_id": "FA",
@@ -53184,9 +53174,8 @@
     "nfl_id": "2565171",
     "player_id": 19987,
     "player_name": "Eli Mencer",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "a48a150e-3e3b-4ef7-b67f-9edc0cb04a14",
@@ -53650,9 +53639,8 @@
     "nfl_id": "2563995",
     "player_id": 20022,
     "player_name": "Frankie Griffin",
-    "position_id": "LB",
+    "position_id": "S",
     "positions": [
-      "LB",
       "S"
     ],
     "sportsdata_player_id": "0103e24e-4131-46a7-9a01-1e71dc89824a",
@@ -56654,7 +56642,8 @@
     "player_name": "Leon Johnson",
     "position_id": "RB",
     "positions": [
-      "RB"
+      "RB",
+      "OL"
     ],
     "sportsdata_player_id": "e2240d79-0acc-4e04-a903-18915c2622a3",
     "team_id": "FA",
@@ -82883,9 +82872,9 @@
     "nfl_id": null,
     "player_id": 22608,
     "player_name": "Chris Smith",
-    "position_id": "CB",
+    "position_id": "DE",
     "positions": [
-      "CB",
+      "DE",
       "DL"
     ],
     "sportsdata_player_id": "fb0815fc-dee0-4e55-998f-b7bffd5dbf1c",
@@ -92761,25 +92750,6 @@
     "yahoo_id": "33828"
   },
   {
-    "birthdate": "1996-12-18",
-    "cbs_id": null,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/jack-batho-iv.php",
-    "first_name": "Jack",
-    "last_name": "Batho",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 23256,
-    "player_name": "Jack Batho",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "319009fc-aece-4236-8545-0134ce5d0d8f",
-    "team_id": "FA",
-    "yahoo_id": null
-  },
-  {
     "birthdate": "1998-05-10",
     "cbs_id": "2248635",
     "draft_class": 2021,
@@ -92811,9 +92781,8 @@
     "nfl_id": null,
     "player_id": 23258,
     "player_name": "Alani Pututau",
-    "position_id": "DE",
+    "position_id": "LB",
     "positions": [
-      "DE",
       "LB"
     ],
     "sportsdata_player_id": "a1c170a1-f0ff-43cd-ac41-19a1e36bd72e",
@@ -95046,26 +95015,6 @@
     "yahoo_id": "33794"
   },
   {
-    "birthdate": "",
-    "cbs_id": null,
-    "draft_class": 2020,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/syrus-tuitele.php",
-    "first_name": "Syrus",
-    "last_name": "Tuitele",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 23414,
-    "player_name": "Syrus Tuitele",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "ae250261-fdac-4d0e-b480-72529864cce4",
-    "team_id": "FA",
-    "yahoo_id": null
-  },
-  {
     "birthdate": "1997-10-09",
     "cbs_id": null,
     "espn_id": null,
@@ -95898,9 +95847,9 @@
     "nfl_id": null,
     "player_id": 23466,
     "player_name": "Brendon White",
-    "position_id": "LB",
+    "position_id": "S",
     "positions": [
-      "LB",
+      "S",
       "DB"
     ],
     "sportsdata_player_id": "b665d9b6-3079-4588-b7dd-5088a1e91c3b",
@@ -101034,9 +100983,8 @@
     "nfl_id": "2570041",
     "player_id": 23968,
     "player_name": "Amari Burney",
-    "position_id": "S",
+    "position_id": "LB",
     "positions": [
-      "S",
       "LB"
     ],
     "sportsdata_player_id": "c310e54b-06b0-4940-b75b-d06a7dfe351e",
@@ -101197,9 +101145,8 @@
     "nfl_id": "2568939",
     "player_id": 23977,
     "player_name": "Sterling Weatherford",
-    "position_id": "S",
+    "position_id": "LB",
     "positions": [
-      "S",
       "LB"
     ],
     "sportsdata_player_id": "552def50-d39e-11ec-96a0-c3471a31202c",
@@ -103128,26 +103075,6 @@
       "RB"
     ],
     "sportsdata_player_id": "",
-    "team_id": "FA",
-    "yahoo_id": null
-  },
-  {
-    "birthdate": "1997-05-17",
-    "cbs_id": null,
-    "draft_class": 2020,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/jordan-murray.php",
-    "first_name": "Jordan",
-    "last_name": "Murray",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 24139,
-    "player_name": "Jordan Murray",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "eac50030-7a34-11ec-b2e6-312b7e6900be",
     "team_id": "FA",
     "yahoo_id": null
   },
@@ -105340,7 +105267,7 @@
       "RB"
     ],
     "sportsdata_player_id": "f5e6eb8e-2c76-4bf9-b47f-57c62659341d",
-    "team_id": "FA",
+    "team_id": "NO",
     "yahoo_id": "41935"
   },
   {
@@ -105977,7 +105904,8 @@
     "player_name": "Brandon Thomas",
     "position_id": "RB",
     "positions": [
-      "RB"
+      "RB",
+      "OL"
     ],
     "sportsdata_player_id": "",
     "team_id": "FA",
@@ -107257,25 +107185,6 @@
   },
   {
     "birthdate": "",
-    "cbs_id": null,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/jake-dixon.php",
-    "first_name": "Jake",
-    "last_name": "Dixon",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 24612,
-    "player_name": "Jake Dixon",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "0dcb0dc0-ca23-11ec-9f1c-b7114d38a85b",
-    "team_id": "FA",
-    "yahoo_id": null
-  },
-  {
-    "birthdate": "",
     "cbs_id": "2869957",
     "espn_id": null,
     "filename": "https://www.fantasypros.com/nfl/players/bryce-watts.php",
@@ -107451,26 +107360,6 @@
     "sportsdata_player_id": "a49160a0-ca2e-11ec-be96-e90abdfa0fef",
     "team_id": "FA",
     "yahoo_id": "34638"
-  },
-  {
-    "birthdate": "1997-12-18",
-    "cbs_id": null,
-    "draft_class": 2022,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/andrew-trainer.php",
-    "first_name": "Andrew",
-    "last_name": "Trainer",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 24625,
-    "player_name": "Andrew Trainer",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "c90ab030-ca2e-11ec-be96-e90abdfa0fef",
-    "team_id": "FA",
-    "yahoo_id": null
   },
   {
     "birthdate": "1997-06-07",
@@ -107684,25 +107573,6 @@
     "sportsdata_player_id": "16194f50-ca73-11ec-a83a-8732d3d5a7e3",
     "team_id": "FA",
     "yahoo_id": "34264"
-  },
-  {
-    "birthdate": "1997-12-26",
-    "cbs_id": null,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/jahmir-johnson.php",
-    "first_name": "Jahmir",
-    "last_name": "Johnson",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 24639,
-    "player_name": "Jahmir Johnson",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "62de48a0-ca72-11ec-a83a-8732d3d5a7e3",
-    "team_id": "FA",
-    "yahoo_id": null
   },
   {
     "birthdate": "1996-02-24",
@@ -108241,9 +108111,8 @@
     "nfl_id": null,
     "player_id": 24684,
     "player_name": "Isaiah Pryor",
-    "position_id": "LB",
+    "position_id": "CB",
     "positions": [
-      "LB",
       "CB"
     ],
     "sportsdata_player_id": "f98b4060-cc9c-11ec-952e-a10f2c98fc4d",
@@ -108868,9 +108737,8 @@
     "nfl_id": null,
     "player_id": 24726,
     "player_name": "Richard Jibunor",
-    "position_id": "DE",
+    "position_id": "LB",
     "positions": [
-      "DE",
       "LB"
     ],
     "sportsdata_player_id": "84edfd90-0c93-11ef-8b47-67660eeeac74",
@@ -110108,26 +109976,6 @@
     "yahoo_id": "34568"
   },
   {
-    "birthdate": "1998-07-06",
-    "cbs_id": null,
-    "draft_class": 2022,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/sebastian-gutierrez.php",
-    "first_name": "Sebastian",
-    "last_name": "Gutierrez",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 24814,
-    "player_name": "Sebastian Gutierrez",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "9a7a5d90-d250-11ec-b16e-cf7159baf83d",
-    "team_id": "FA",
-    "yahoo_id": null
-  },
-  {
     "birthdate": "1998-09-25",
     "cbs_id": "28868815",
     "draft_class": 2022,
@@ -110749,9 +110597,8 @@
     "nfl_id": null,
     "player_id": 24861,
     "player_name": "Amon Simon",
-    "position_id": "DT",
+    "position_id": "LB",
     "positions": [
-      "DT",
       "LB"
     ],
     "sportsdata_player_id": "c0ba7210-d30e-11ec-8b77-45b1765fd110",
@@ -111260,9 +111107,8 @@
     "nfl_id": "2569011",
     "player_id": 24894,
     "player_name": "Owen Carney Jr.",
-    "position_id": "DT",
+    "position_id": "LB",
     "positions": [
-      "DT",
       "LB"
     ],
     "sportsdata_player_id": "472abd00-d3b4-11ec-96a0-c3471a31202c",
@@ -111407,26 +111253,6 @@
     ],
     "sportsdata_player_id": "b62b6bc0-d3d0-11ec-8afa-57d9afd0ecba",
     "team_id": "FA",
-    "yahoo_id": null
-  },
-  {
-    "birthdate": "1998-01-11",
-    "cbs_id": null,
-    "draft_class": 2022,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/dylan-cook.php",
-    "first_name": "Dylan",
-    "last_name": "Cook",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 24907,
-    "player_name": "Dylan Cook",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "57adb660-d3e0-11ec-8afa-57d9afd0ecba",
-    "team_id": "PIT",
     "yahoo_id": null
   },
   {
@@ -111836,25 +111662,6 @@
     "sportsdata_player_id": "0af89610-d556-11ec-addb-6dd6dcd40f21",
     "team_id": "FA",
     "yahoo_id": "34686"
-  },
-  {
-    "birthdate": "1997-12-30",
-    "cbs_id": null,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/will-ulmer.php",
-    "first_name": "Will",
-    "last_name": "Ulmer",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 24939,
-    "player_name": "Will Ulmer",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "b844dd20-d555-11ec-addb-6dd6dcd40f21",
-    "team_id": "FA",
-    "yahoo_id": null
   },
   {
     "birthdate": "1997-09-02",
@@ -113004,26 +112811,6 @@
     "sportsdata_player_id": "bb6a7db0-133b-11ed-9919-531ded80fd4f",
     "team_id": "FA",
     "yahoo_id": "34449"
-  },
-  {
-    "birthdate": "1999-07-10",
-    "cbs_id": null,
-    "draft_class": 2022,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/jalen-mckenzie.php",
-    "first_name": "Jalen",
-    "last_name": "McKenzie",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 25209,
-    "player_name": "Jalen McKenzie",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "c3fbd4a0-133c-11ed-803c-3d5f502ff36f",
-    "team_id": "FA",
-    "yahoo_id": null
   },
   {
     "birthdate": "1999-11-24",
@@ -116535,9 +116322,9 @@
     "nfl_id": "2570317",
     "player_id": 25454,
     "player_name": "Mike Morris",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
+      "DE",
       "DE,DT"
     ],
     "sportsdata_player_id": "2697a8a5-c22d-4290-a266-5b153bf384e3",
@@ -117163,9 +116950,8 @@
     "nfl_id": "2569873",
     "player_id": 25499,
     "player_name": "Titus Leo",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "8acaa329-206b-4d5a-9a4f-c4b1ecef54a7",
@@ -118083,26 +117869,6 @@
     "yahoo_id": "40353"
   },
   {
-    "birthdate": "1998-01-16",
-    "cbs_id": null,
-    "draft_class": 2023,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/nicolas-melsop.php",
-    "first_name": "Nic",
-    "last_name": "Melsop",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 25571,
-    "player_name": "Nic Melsop",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "d4195ea0-e791-11ed-8742-2d9675daf521",
-    "team_id": "FA",
-    "yahoo_id": null
-  },
-  {
     "birthdate": "1999-08-12",
     "cbs_id": null,
     "draft_class": 2023,
@@ -118174,9 +117940,8 @@
     "nfl_id": "2570311",
     "player_id": 25577,
     "player_name": "Jalen Graham",
-    "position_id": "S",
+    "position_id": "LB",
     "positions": [
-      "S",
       "LB"
     ],
     "sportsdata_player_id": "88f0ff15-15d5-42e7-be1c-f6c254d945e6",
@@ -118561,9 +118326,8 @@
     "nfl_id": "2571047",
     "player_id": 25602,
     "player_name": "D.J. Coleman",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "75204200-e841-11ed-bcac-594c18a16eba",
@@ -119289,7 +119053,7 @@
       "WR"
     ],
     "sportsdata_player_id": "c0fccfb0-e907-11ed-8194-c7505aa5766b",
-    "team_id": "FA",
+    "team_id": "WAS",
     "yahoo_id": "40445"
   },
   {
@@ -119312,26 +119076,6 @@
     "sportsdata_player_id": "c7dd5440-e906-11ed-a42e-29305ff7e69f",
     "team_id": "MIN",
     "yahoo_id": "40446"
-  },
-  {
-    "birthdate": "1998-11-10",
-    "cbs_id": null,
-    "draft_class": 2023,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/kadeem-telfort.php",
-    "first_name": "Kadeem",
-    "last_name": "Telfort",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 25670,
-    "player_name": "Kadeem Telfort",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "d6639a70-e90a-11ed-bc18-5b104fe8cdda",
-    "team_id": "FA",
-    "yahoo_id": null
   },
   {
     "birthdate": "2001-01-15",
@@ -121671,9 +121415,9 @@
     "nfl_id": null,
     "player_id": 25863,
     "player_name": "Nelson Mbanasor",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
+      "DE",
       "DL"
     ],
     "sportsdata_player_id": "09265120-f1c9-11ed-a984-a58c04943ad8",
@@ -121964,26 +121708,6 @@
     "yahoo_id": "40699"
   },
   {
-    "birthdate": "1998-11-22",
-    "cbs_id": null,
-    "draft_class": 2023,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/demontrey-jacobs.php",
-    "first_name": "Demontrey",
-    "last_name": "Jacobs",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 25880,
-    "player_name": "Demontrey Jacobs",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "afbd3870-f320-11ed-9f27-81ce873f309f",
-    "team_id": "ARI",
-    "yahoo_id": null
-  },
-  {
     "birthdate": "1999-07-09",
     "cbs_id": "2977285",
     "draft_class": 2023,
@@ -122061,26 +121785,6 @@
     "sportsdata_player_id": "2bc33c10-f328-11ed-a97e-839e2e845bee",
     "team_id": "FA",
     "yahoo_id": "40708"
-  },
-  {
-    "birthdate": "1999-08-03",
-    "cbs_id": null,
-    "draft_class": 2023,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/alex-palczewski.php",
-    "first_name": "Alex",
-    "last_name": "Palczewski",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 25887,
-    "player_name": "Alex Palczewski",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "9e48c440-f322-11ed-9708-f584d834f6a3",
-    "team_id": "DEN",
-    "yahoo_id": null
   },
   {
     "birthdate": "1999-12-17",
@@ -122241,46 +121945,6 @@
     "sportsdata_player_id": "5f091f10-f32b-11ed-9d12-bd505e814068",
     "team_id": "FA",
     "yahoo_id": "40719"
-  },
-  {
-    "birthdate": "1998-02-24",
-    "cbs_id": null,
-    "draft_class": 2023,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/kilian-zierer.php",
-    "first_name": "Kilian",
-    "last_name": "Zierer",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 25898,
-    "player_name": "Kilian Zierer",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "b2f6a5a0-f32d-11ed-af69-7df16e87cbc5",
-    "team_id": "JAC",
-    "yahoo_id": null
-  },
-  {
-    "birthdate": "1999-01-16",
-    "cbs_id": null,
-    "draft_class": 2023,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/dylan-deatherage.php",
-    "first_name": "Dylan",
-    "last_name": "Deatherage",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 25899,
-    "player_name": "Dylan Deatherage",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "b5e01150-f32a-11ed-97d1-5b2d1ba2ed31",
-    "team_id": "FA",
-    "yahoo_id": null
   },
   {
     "birthdate": "2000-02-25",
@@ -126363,9 +126027,8 @@
     "nfl_id": "2571931",
     "player_id": 26174,
     "player_name": "Cedric Johnson",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "606de6c7-99a3-4d0e-b6c3-a5c570d402bc",
@@ -126426,9 +126089,8 @@
     "nfl_id": "2574647",
     "player_id": 26177,
     "player_name": "R.J. Moten",
-    "position_id": "S",
+    "position_id": "LB",
     "positions": [
-      "S",
       "LB"
     ],
     "sportsdata_player_id": "34aa53a0-6cba-11f0-974d-117122c4361b",
@@ -127332,9 +126994,8 @@
     "nfl_id": "2572078",
     "player_id": 26308,
     "player_name": "James Williams Sr.",
-    "position_id": "S",
+    "position_id": "LB",
     "positions": [
-      "S",
       "LB"
     ],
     "sportsdata_player_id": "3c58378b-d327-4d25-b2b9-1aead2975bcb",
@@ -127435,9 +127096,8 @@
     "nfl_id": "2571904",
     "player_id": 26313,
     "player_name": "Austin Booker",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "e062739b-9948-47aa-aa50-604483c45b8b",
@@ -127779,9 +127439,8 @@
     "nfl_id": "2572705",
     "player_id": 26339,
     "player_name": "Braiden McGregor",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "8eae21b0-071c-11ef-a3c0-935b79634141",
@@ -128141,9 +127800,8 @@
     "nfl_id": "2572726",
     "player_id": 26361,
     "player_name": "Eric Watts",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "5fce55c0-097b-11ef-82af-530a0ea88666",
@@ -130574,9 +130232,8 @@
     "nfl_id": "2572453",
     "player_id": 26513,
     "player_name": "Julius Welschof",
-    "position_id": "DT",
+    "position_id": "LB",
     "positions": [
-      "DT",
       "LB"
     ],
     "sportsdata_player_id": "7437d320-04fc-11ef-a6a9-d95fe6d28f6d",
@@ -130878,9 +130535,8 @@
     "nfl_id": "2573433",
     "player_id": 26534,
     "player_name": "Tre'Mon Morris-Brash",
-    "position_id": "DE",
+    "position_id": "LB",
     "positions": [
-      "DE",
       "LB"
     ],
     "sportsdata_player_id": "e2ad2c70-0505-11ef-99a7-c9979cd26af8",
@@ -131571,26 +131227,6 @@
     "yahoo_id": null
   },
   {
-    "birthdate": "1999-12-18",
-    "cbs_id": null,
-    "draft_class": 2024,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/brian-dooley.php",
-    "first_name": "Brian",
-    "last_name": "Dooley",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 26584,
-    "player_name": "Brian Dooley",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "278118d0-06f9-11ef-8aaf-4773a2d219de",
-    "team_id": "FA",
-    "yahoo_id": null
-  },
-  {
     "birthdate": "2000-07-26",
     "cbs_id": "3122341",
     "draft_class": 2024,
@@ -132270,9 +131906,8 @@
     "nfl_id": "2573665",
     "player_id": 26624,
     "player_name": "Derrick McLendon II",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "37a81f40-0714-11ef-8c84-476b38ff4eba",
@@ -132594,9 +132229,8 @@
     "nfl_id": "2572959",
     "player_id": 26643,
     "player_name": "Carl Jones Jr.",
-    "position_id": "DT",
+    "position_id": "LB",
     "positions": [
-      "DT",
       "LB"
     ],
     "sportsdata_player_id": "e81a9670-071c-11ef-8ced-698c301ae08b",
@@ -132925,26 +132559,6 @@
     "yahoo_id": "41363"
   },
   {
-    "birthdate": "2000-04-10",
-    "cbs_id": null,
-    "draft_class": 2024,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/gottlieb-ayedze.php",
-    "first_name": "Gottlieb",
-    "last_name": "Ayedze",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 26663,
-    "player_name": "Gottlieb Ayedze",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "2c430580-072c-11ef-9d94-ad0be07b87fb",
-    "team_id": "MIA",
-    "yahoo_id": null
-  },
-  {
     "birthdate": "2001-05-14",
     "cbs_id": "3122946",
     "draft_class": 2024,
@@ -133157,9 +132771,8 @@
     "nfl_id": "2572693",
     "player_id": 26675,
     "player_name": "Tre Jenkins",
-    "position_id": "S",
+    "position_id": "LB",
     "positions": [
-      "S",
       "LB"
     ],
     "sportsdata_player_id": "c698db00-0727-11ef-ad4b-a70571cdaa5c",
@@ -133185,26 +132798,6 @@
     "sportsdata_player_id": "d06ada30-0726-11ef-8b03-1f0512cbc261",
     "team_id": "FA",
     "yahoo_id": "41361"
-  },
-  {
-    "birthdate": "2000-10-19",
-    "cbs_id": null,
-    "draft_class": 2024,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/anim-dankwah.php",
-    "first_name": "Anim",
-    "last_name": "Dankwah",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 26677,
-    "player_name": "Anim Dankwah",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "dec008d0-072b-11ef-8481-7fbe2a70d5e5",
-    "team_id": "FA",
-    "yahoo_id": null
   },
   {
     "birthdate": "1999-08-03",
@@ -133606,26 +133199,6 @@
     "sportsdata_player_id": "b8365a60-072c-11ef-ae3d-d548a254986e",
     "team_id": "FA",
     "yahoo_id": "41370"
-  },
-  {
-    "birthdate": "",
-    "cbs_id": null,
-    "draft_class": 2024,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/william-barnes.php",
-    "first_name": "William",
-    "last_name": "Barnes",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 26701,
-    "player_name": "William Barnes",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "b941bda0-0731-11ef-af16-8b4ec458d2d0",
-    "team_id": "FA",
-    "yahoo_id": null
   },
   {
     "birthdate": "2000-06-16",
@@ -135330,26 +134903,6 @@
     "yahoo_id": "41550"
   },
   {
-    "birthdate": "2003-01-28",
-    "cbs_id": null,
-    "draft_class": 2024,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/laekin-vakalahi.php",
-    "first_name": "Laekin",
-    "last_name": "Vakalahi",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 26815,
-    "player_name": "Laekin Vakalahi",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "5c3b05f0-09b4-11ef-93d3-a14a9d0aadbf",
-    "team_id": "LAC",
-    "yahoo_id": null
-  },
-  {
     "birthdate": "1999-12-11",
     "cbs_id": "3081324",
     "draft_class": 2024,
@@ -136208,9 +135761,8 @@
     "nfl_id": "2573773",
     "player_id": 26875,
     "player_name": "Jay Person",
-    "position_id": "DE",
+    "position_id": "LB",
     "positions": [
-      "DE",
       "LB"
     ],
     "sportsdata_player_id": "c682b650-0c8a-11ef-afec-b99fb09598ca",
@@ -138332,26 +137884,6 @@
     "sportsdata_player_id": "6f236b60-6168-11ef-bad8-c79f38f4cc64",
     "team_id": "FA",
     "yahoo_id": "41768"
-  },
-  {
-    "birthdate": "1999-10-22",
-    "cbs_id": null,
-    "draft_class": 2024,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/jack-wilson.php",
-    "first_name": "Jack",
-    "last_name": "Wilson",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 27000,
-    "player_name": "Jack Wilson",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "8451d680-8656-11ef-83c9-6d5ca970f5b7",
-    "team_id": "FA",
-    "yahoo_id": null
   },
   {
     "birthdate": "2003-03-29",
@@ -140862,9 +140394,8 @@
     "nfl_id": null,
     "player_id": 27208,
     "player_name": "Trey Moore",
-    "position_id": "DT",
+    "position_id": "LB",
     "positions": [
-      "DT",
       "LB"
     ],
     "sportsdata_player_id": "222cd3e5-65ac-46de-972e-66508f923bd8",
@@ -143599,7 +143130,8 @@
     "player_name": "Mike Matthews",
     "position_id": "WR",
     "positions": [
-      "WR"
+      "WR",
+      "OL"
     ],
     "sportsdata_player_id": "",
     "team_id": "FA",
@@ -146619,9 +146151,8 @@
     "nfl_id": null,
     "player_id": 27568,
     "player_name": "JB Brown",
-    "position_id": "CB",
+    "position_id": "LB",
     "positions": [
-      "CB",
       "LB"
     ],
     "sportsdata_player_id": "0fbae920-230d-11f0-a4d0-0d23ee218254",
@@ -150198,9 +149729,8 @@
     "nfl_id": "2574006",
     "player_id": 27814,
     "player_name": "Xavier Carlton",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "9276f490-25f5-11f0-a499-4bb8a251d91e",
@@ -150640,9 +150170,8 @@
     "nfl_id": "2574557",
     "player_id": 27854,
     "player_name": "Seth Coleman-Lyles",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "36fd0120-2638-11f0-b6de-31a7928c3f41",
@@ -151682,7 +151211,7 @@
     "filename": "https://www.fantasypros.com/nfl/players/kaimon-rucker.php",
     "first_name": "Kaimon",
     "last_name": "Rucker",
-    "mfl_id": null,
+    "mfl_id": "17844",
     "nfl_id": "2573950",
     "player_id": 27926,
     "player_name": "Kaimon Rucker",
@@ -151875,26 +151404,6 @@
     "sportsdata_player_id": "3e838e40-4637-11f0-8b96-73caf6d6c117",
     "team_id": "FA",
     "yahoo_id": "42549"
-  },
-  {
-    "birthdate": "2002-02-02",
-    "cbs_id": null,
-    "draft_class": 2025,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/luke-felix-fualalo.php",
-    "first_name": "Luke",
-    "last_name": "Felix-Fualalo",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 27945,
-    "player_name": "Luke Felix-Fualalo",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "94631710-4aea-11f0-8cfc-57d70477f514",
-    "team_id": "FA",
-    "yahoo_id": null
   },
   {
     "birthdate": "2004-09-19",
@@ -152655,26 +152164,6 @@
     "yahoo_id": null
   },
   {
-    "birthdate": "1999-08-06",
-    "cbs_id": null,
-    "draft_class": 2021,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/ryan-nelson.php",
-    "first_name": "Ryan",
-    "last_name": "Nelson",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 28001,
-    "player_name": "Ryan Nelson",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "dc9c14e0-632d-11f0-b9d0-0147a64b2529",
-    "team_id": "FA",
-    "yahoo_id": null
-  },
-  {
     "birthdate": "2002-07-16",
     "cbs_id": "26695124",
     "draft_class": 2025,
@@ -153032,26 +152521,6 @@
     "sportsdata_player_id": "a9d26300-6c7b-11f0-b51a-557814ea472c",
     "team_id": "FA",
     "yahoo_id": "42563"
-  },
-  {
-    "birthdate": "",
-    "cbs_id": null,
-    "draft_class": 2025,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/jonathan-mendoza.php",
-    "first_name": "Jonathan",
-    "last_name": "Mendoza",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 28023,
-    "player_name": "Jonathan Mendoza",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "f3ec87f0-6d88-11f0-b20f-adce7eff5e88",
-    "team_id": "FA",
-    "yahoo_id": null
   },
   {
     "birthdate": "2001-12-13",
@@ -156004,9 +155473,8 @@
     "nfl_id": null,
     "player_id": 28187,
     "player_name": "Caden Curry",
-    "position_id": "LB",
+    "position_id": "DE",
     "positions": [
-      "LB",
       "DE"
     ],
     "sportsdata_player_id": "6982e70a-287a-4443-8221-182198a60404",
@@ -157140,7 +156608,7 @@
       "TE"
     ],
     "sportsdata_player_id": "a263d680-4268-11f1-ada3-a5290cf26ed3",
-    "team_id": "FA",
+    "team_id": "NE",
     "yahoo_id": "43012"
   },
   {
@@ -161023,7 +160491,7 @@
     "mfl_id": "17821",
     "nfl_id": null,
     "player_id": 28510,
-    "player_name": "Gregory Desrosiers Jr.",
+    "player_name": "Gregory Desrosiers",
     "position_id": "RB",
     "positions": [
       "RB"
@@ -162224,9 +161692,8 @@
     "nfl_id": null,
     "player_id": 28584,
     "player_name": "Daylan Carnell",
-    "position_id": "S",
+    "position_id": "LB",
     "positions": [
-      "S",
       "LB"
     ],
     "sportsdata_player_id": "2f9b9bd0-4275-11f1-a232-99028fefbd9a",
@@ -162330,7 +161797,7 @@
       "TE"
     ],
     "sportsdata_player_id": "46d27300-4275-11f1-a087-69dc47bc9fc1",
-    "team_id": "FA",
+    "team_id": "MIN",
     "yahoo_id": "43058"
   },
   {
@@ -162419,7 +161886,7 @@
     "filename": "https://www.fantasypros.com/nfl/players/jayden-loving.php",
     "first_name": "Jayden",
     "last_name": "Loving",
-    "mfl_id": null,
+    "mfl_id": "17843",
     "nfl_id": null,
     "player_id": 28594,
     "player_name": "Jayden Loving",
@@ -165002,26 +164469,6 @@
     "yahoo_id": "43264"
   },
   {
-    "birthdate": "2003-05-12",
-    "cbs_id": null,
-    "draft_class": 2026,
-    "espn_id": null,
-    "filename": "https://www.fantasypros.com/nfl/players/niklas-henning.php",
-    "first_name": "Niklas",
-    "last_name": "Henning",
-    "mfl_id": null,
-    "nfl_id": null,
-    "player_id": 28763,
-    "player_name": "Niklas Henning",
-    "position_id": "DT",
-    "positions": [
-      "DT"
-    ],
-    "sportsdata_player_id": "9fae5a10-46b3-11f1-bf4c-775d555375e8",
-    "team_id": "LV",
-    "yahoo_id": null
-  },
-  {
     "birthdate": "2002-02-18",
     "cbs_id": "3169599",
     "draft_class": 2026,
@@ -165198,7 +164645,7 @@
       "RB"
     ],
     "sportsdata_player_id": "beff3f00-4a1a-11f1-8863-0f0f5f97b205",
-    "team_id": "FA",
+    "team_id": "HOU",
     "yahoo_id": null
   },
   {

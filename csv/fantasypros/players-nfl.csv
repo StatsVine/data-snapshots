@@ -1510,7 +1510,7 @@ player_id,player_name,first_name,last_name,position_id,positions,team_id,birthda
 17688,Chris Cooper,Chris,Cooper,S,"[""S""]",FA,1994-03-17,2018,18911a2e-1c57-49cc-b7a1-c2cbc599264f,,31367,2925151,2561429,14447,https://www.fantasypros.com/nfl/players/chris-cooper.php
 17691,Robert Jackson,Robert,Jackson,CB,"[""CB""]",FA,1993-12-08,2018,d962a98d-cbba-47e0-ad20-dedc094a1822,4036898,31370,2925154,2561434,14713,https://www.fantasypros.com/nfl/players/robert-jackson.php
 17692,George Odum,George,Odum,S,"[""S""]",HOU,1993-11-03,2018,b736f05a-38a5-47b4-aaab-734667967ac2,3050199,31373,2925156,2561131,13939,https://www.fantasypros.com/nfl/players/george-odum.php
-17693,Michael Badgley,Michael,Badgley,K,"[""K""]",FA,1995-07-28,2018,375b0d7f-8d03-4111-8c1b-62907f0326a1,3123052,31366,2925140,2560965,13980,https://www.fantasypros.com/nfl/players/michael-badgley.php
+17693,Michael Badgley,Michael,Badgley,K,"[""K""]",PIT,1995-07-28,2018,375b0d7f-8d03-4111-8c1b-62907f0326a1,3123052,31366,2925140,2560965,13980,https://www.fantasypros.com/nfl/players/michael-badgley.php
 17695,Bryan Jones,Bryan,Jones,LB,"[""LB""]",FA,1993-06-09,,b2b67521-4248-497b-acc6-5f16588e204b,,,,,,https://www.fantasypros.com/nfl/players/bryan-jones.php
 17704,Tre Herndon,Tre,Herndon,CB,"[""CB""]",FA,1996-03-05,2018,3db8b3b4-d3f5-4b35-bc19-ee56ec6d29da,3122160,31262,2139750,2561340,13914,https://www.fantasypros.com/nfl/players/tre-herndon.php
 17707,Drew Van Maanen,Drew,Van Maanen,LB,"[""LB"",""LS""]",FA,,,861178ae-fb5d-4fbb-97e7-3c35a5f8af08,,,,,,https://www.fantasypros.com/nfl/players/drew-van-maanen.php
@@ -4421,7 +4421,7 @@ player_id,player_name,first_name,last_name,position_id,positions,team_id,birthda
 22922,Evan Prater,Evan,Prater,QB,"[""QB""]",FA,,2023,,,,,,,https://www.fantasypros.com/nfl/players/evan-prater.php
 22923,Josh Whyle,Josh,Whyle,TE,"[""TE""]",GB,1999-09-08,2023,601467c7-b593-472d-a147-b8e7bfdbe990,4360086,40182,2962513,2569810,16312,https://www.fantasypros.com/nfl/players/josh-whyle.php
 22924,Jake Briningstool,Jake,Briningstool,TE,"[""TE""]",KC,2002-12-09,2025,46190530-23ab-11f0-a8c1-91b88a8cabac,4431196,42117,26697836,2574240,17268,https://www.fantasypros.com/nfl/players/jake-briningstool.php
-22925,Beaux Collins,Beaux,Collins,WR,"[""WR""]",ATL,2002-12-16,2025,24597d60-247a-11f0-8324-3170fad3f2ab,4431210,42194,26694592,2574418,17303,https://www.fantasypros.com/nfl/players/beaux-collins.php
+22925,Beaux Collins,Beaux,Collins,WR,"[""WR""]",FA,2002-12-16,2025,24597d60-247a-11f0-8324-3170fad3f2ab,4431210,42194,26694592,2574418,17303,https://www.fantasypros.com/nfl/players/beaux-collins.php
 22926,Lyn-J Dixon,Lyn-J,Dixon,RB,"[""RB""]",FA,,2022,,,,,,,https://www.fantasypros.com/nfl/players/lyn-j-dixon.php
 22927,Frank Ladson Jr.,Frank,Ladson,WR,"[""WR""]",FA,,2022,,,,,,,https://www.fantasypros.com/nfl/players/frank-ladson-jr.php
 22928,Phil Mafah,Phil,Mafah,RB,"[""RB""]",NYG,2002-10-24,2025,54b97d06-1639-46a3-9dcc-67320687281d,4431562,42018,26695049,2574079,17063,https://www.fantasypros.com/nfl/players/phil-mafah.php
@@ -5989,7 +5989,7 @@ player_id,player_name,first_name,last_name,position_id,positions,team_id,birthda
 25609,Sam James,Sam,James,WR,"[""WR""]",FA,1999-10-31,2023,2dccd620-e850-11ed-8bd1-7178c3765c5d,,40388,2965746,2569951,,https://www.fantasypros.com/nfl/players/sam-james.php
 25613,Collin Duncan,Collin,Duncan,S,"[""S""]",FA,2001-06-25,2023,6fdeed80-e84d-11ed-b2f9-7352ca097d3b,,40387,3126279,,,https://www.fantasypros.com/nfl/players/collin-duncan.php
 25614,Tanner Ingle,Tanner,Ingle,S,"[""S""]",LAR,1999-10-29,2023,99d4bd70-e84f-11ed-bf28-3f40de530c54,4361651,40389,2965588,2570011,17423,https://www.fantasypros.com/nfl/players/tanner-ingle.php
-25616,Tanner Brown,Tanner,Brown,K,"[""K""]",FA,1999-12-28,2023,c0323320-e84b-11ed-91d9-49980de29a21,4696736,40376,3167644,2569984,16410,https://www.fantasypros.com/nfl/players/tanner-brown.php
+25616,Tanner Brown,Tanner,Brown,K,"[""K""]",NO,1999-12-28,2023,c0323320-e84b-11ed-91d9-49980de29a21,4696736,40376,3167644,2569984,16410,https://www.fantasypros.com/nfl/players/tanner-brown.php
 25618,Christopher Dunn,Christopher,Dunn,K,"[""K""]",FA,1998-02-19,2023,db046ea0-e84d-11ed-b0f9-4913ed85ec87,4361665,40380,2963497,2571521,16381,https://www.fantasypros.com/nfl/players/christopher-dunn.php
 25620,Matthew Jester,Matthew,Jester,LB,"[""LB""]",FA,,,f9f38ff0-e850-11ed-a3c9-95619af20d66,,,2967642,2569993,,https://www.fantasypros.com/nfl/players/matthew-jester.php
 25622,Cameron McCutcheon,Cameron,McCutcheon,CB,"[""CB""]",FA,2000-04-03,2023,f5bbf200-e856-11ed-813f-dd2e52d611f2,,40392,2966246,2571512,,https://www.fantasypros.com/nfl/players/cameron-mccutcheon.php
@@ -7883,7 +7883,7 @@ player_id,player_name,first_name,last_name,position_id,positions,team_id,birthda
 28259,Brent Austin,Brent,Austin,CB,"[""CB""]",DEN,2003-12-19,2026,05c3e190-427b-11f1-88cd-eb7d24f091ca,,43064,28875164,,,https://www.fantasypros.com/nfl/players/brent-austin.php
 28260,Landon Robinson,Landon,Robinson,DT,"[""DT""]",CIN,2003-01-03,2026,2368b428-fff5-4256-bb5e-0f24373585fc,5081542,42848,28910527,,17682,https://www.fantasypros.com/nfl/players/landon-robinson.php
 28263,Jameson Geers,Jameson,Geers,TE,"[""TE""]",MIA,2002-12-05,2026,72669520-4331-11f1-badb-d10de616beeb,,43212,26694253,,,https://www.fantasypros.com/nfl/players/jameson-geers.php
-28265,Bishop Fitzgerald,Bishop,Fitzgerald,S,"[""S""]",PIT,2003-07-14,2026,256b7c40-4264-11f1-9ea4-439253eb4fca,,42994,29129387,,,https://www.fantasypros.com/nfl/players/bishop-fitzgerald.php
+28265,Bishop Fitzgerald,Bishop,Fitzgerald,S,"[""S""]",FA,2003-07-14,2026,256b7c40-4264-11f1-9ea4-439253eb4fca,,42994,29129387,,,https://www.fantasypros.com/nfl/players/bishop-fitzgerald.php
 28269,Dominic Bailey,Dominic,Bailey,DT,"[""DT""]",FA,,2026,c5df9520-4a1c-11f1-a77b-69ccb20d5ee5,,43296,3161972,,,https://www.fantasypros.com/nfl/players/dominic-bailey.php
 28272,Princewill Umanmielen,Princewill,Umanmielen,EDGE,"[""EDGE""]",FA,,2026,,,,,,,https://www.fantasypros.com/nfl/players/princewill-umanmielen.php
 28275,DJ Harvey,DJ,Harvey,CB,"[""CB""]",FA,,2026,,,,,,,https://www.fantasypros.com/nfl/players/dj-harvey.php
@@ -8127,7 +8127,7 @@ player_id,player_name,first_name,last_name,position_id,positions,team_id,birthda
 28560,Brady Boyd,Brady,Boyd,WR,"[""WR""]",MIA,2002-06-06,2026,7b3911e0-41c0-11f1-8d41-c7cc7f18a4c0,,42959,26696036,,,https://www.fantasypros.com/nfl/players/brady-boyd.php
 28562,Wesley Grimes,Wesley,Grimes,WR,"[""WR""]",SF,2004-03-09,2026,96cc0120-41c9-11f1-b33d-21e37bffa509,,42970,28883053,,,https://www.fantasypros.com/nfl/players/wesley-grimes.php
 28563,T.J. Bollers,T.J.,Bollers,DT,"[""DT""]",JAC,2002-11-19,2026,b9e7ab90-41c0-11f1-9652-c746c549270b,,42962,26697262,,,https://www.fantasypros.com/nfl/players/tj-bollers.php
-28564,Jalen Hunt,Jalen,Hunt,DT,"[""DT""]",NO,2001-08-23,2026,d19fa100-41bd-11f1-9687-175aca129f5c,,42963,3124150,,,https://www.fantasypros.com/nfl/players/jalen-hunt.php
+28564,Jalen Hunt,Jalen,Hunt,DT,"[""DT""]",FA,2001-08-23,2026,d19fa100-41bd-11f1-9687-175aca129f5c,,42963,3124150,,,https://www.fantasypros.com/nfl/players/jalen-hunt.php
 28565,Preston Hodge,Preston,Hodge,CB,"[""CB""]",FA,,2026,d96395d0-41be-11f1-bb2c-dda4fb0ffa37,,42964,28903286,,,https://www.fantasypros.com/nfl/players/preston-hodge.php
 28567,Damonic Williams,Damonic,Williams,DT,"[""DT""]",ARI,2004-09-04,2026,80261ce0-4259-11f1-8889-95bac8ee7b3f,,42980,28876501,,,https://www.fantasypros.com/nfl/players/damonic-williams.php
 28568,Marcus Burke,Marcus,Burke,WR,"[""WR""]",FA,,,a983fe20-4251-11f1-aa98-f1b0881f6086,,42975,,,,https://www.fantasypros.com/nfl/players/marcus-burke.php

@@ -18133,7 +18133,7 @@
       "DT"
     ],
     "sportsdata_player_id": "0df44cfb-8dab-4fc1-8556-108505a4b428",
-    "team_id": "NYG",
+    "team_id": "PIT",
     "yahoo_id": "29371"
   },
   {
@@ -21807,7 +21807,7 @@
       "QB"
     ],
     "sportsdata_player_id": "4595c8ea-9d85-4504-8a34-2c8a02349105",
-    "team_id": "FA",
+    "team_id": "PIT",
     "yahoo_id": "30788"
   },
   {
@@ -94391,7 +94391,7 @@
       "LB"
     ],
     "sportsdata_player_id": "c75717d2-be1d-4305-9bae-5a18d9cedca6",
-    "team_id": "FA",
+    "team_id": "SF",
     "yahoo_id": "33696"
   },
   {
@@ -103412,7 +103412,7 @@
       "TE"
     ],
     "sportsdata_player_id": "b221f4da-3c7c-4f51-b3f0-d2c68d5d9369",
-    "team_id": "FA",
+    "team_id": "KC",
     "yahoo_id": "34169"
   },
   {
@@ -106304,7 +106304,7 @@
       "DT"
     ],
     "sportsdata_player_id": "9282c55b-7075-4ad1-b6a6-50b45f787382",
-    "team_id": "FA",
+    "team_id": "ATL",
     "yahoo_id": "34115"
   },
   {
@@ -119779,7 +119779,7 @@
       "LB"
     ],
     "sportsdata_player_id": "7921bb10-eb78-11ed-bdbc-7f2763e63be6",
-    "team_id": "FA",
+    "team_id": "MIA",
     "yahoo_id": "40522"
   },
   {
@@ -129210,7 +129210,7 @@
       "RB,TE"
     ],
     "sportsdata_player_id": "22926aa0-0725-11ef-bcfc-752f39cb55fa",
-    "team_id": "WAS",
+    "team_id": "NE",
     "yahoo_id": "41352"
   },
   {
@@ -142453,7 +142453,7 @@
       "TE"
     ],
     "sportsdata_player_id": "ee887ce0-4282-11f1-b4e9-874e09b60b90",
-    "team_id": "FA",
+    "team_id": "PIT",
     "yahoo_id": "43087"
   },
   {
@@ -146008,7 +146008,7 @@
     "filename": "https://www.fantasypros.com/nfl/players/major-burns.php",
     "first_name": "Major",
     "last_name": "Burns",
-    "mfl_id": null,
+    "mfl_id": "17852",
     "nfl_id": "2574005",
     "player_id": 27559,
     "player_name": "Major Burns",
@@ -148006,7 +148006,7 @@
       "DE,LB"
     ],
     "sportsdata_player_id": "4c20ddb0-2502-11f0-b516-a98458eeb2a7",
-    "team_id": "FA",
+    "team_id": "CAR",
     "yahoo_id": "42232"
   },
   {
@@ -149052,7 +149052,7 @@
       "CB"
     ],
     "sportsdata_player_id": "e2d06080-254a-11f0-bf93-999a1fb5633c",
-    "team_id": "FA",
+    "team_id": "BAL",
     "yahoo_id": "42309"
   },
   {
@@ -149385,7 +149385,7 @@
     "filename": "https://www.fantasypros.com/nfl/players/junior-tafuna.php",
     "first_name": "Junior",
     "last_name": "Tafuna",
-    "mfl_id": null,
+    "mfl_id": "17853",
     "nfl_id": "2574180",
     "player_id": 27791,
     "player_name": "Junior Tafuna",
@@ -155037,7 +155037,7 @@
       "TE"
     ],
     "sportsdata_player_id": "63a6e3f0-4273-11f1-a232-99028fefbd9a",
-    "team_id": "PIT",
+    "team_id": "ARI",
     "yahoo_id": "43036"
   },
   {
@@ -162721,7 +162721,7 @@
     "filename": "https://www.fantasypros.com/nfl/players/west-weeks.php",
     "first_name": "West",
     "last_name": "Weeks",
-    "mfl_id": null,
+    "mfl_id": "17851",
     "nfl_id": null,
     "player_id": 28651,
     "player_name": "West Weeks",
@@ -166509,7 +166509,7 @@
       "RB"
     ],
     "sportsdata_player_id": "7b5965c0-52c4-11f1-b0be-253ffbc750f4",
-    "team_id": "FA",
+    "team_id": "TB",
     "yahoo_id": "43443"
   },
   {

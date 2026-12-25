@@ -1565,7 +1565,7 @@ player_id,player_name,first_name,last_name,position_id,positions,team_id,birthda
 17890,Malcolm Washington,Malcolm,Washington,CB,"[""CB""]",FA,,,fd764c90-a64e-45dd-bc17-1fb43f6898d2,,,,,,https://www.fantasypros.com/nfl/players/malcolm-washington.php
 17893,Matt McCrane,Matt,McCrane,K,"[""K""]",FA,1994-09-08,2018,bd49c4a4-1314-45e1-bff5-fc67ba41d1dd,3052413,31310,2926505,2561238,13901,https://www.fantasypros.com/nfl/players/matt-mccrane.php
 17897,Frank Ginda,Frank,Ginda,LB,"[""LB""]",FA,1997-05-26,2018,4385e287-c7c3-4a5d-ba11-642d9e7a99af,,31300,2926502,2561202,13855,https://www.fantasypros.com/nfl/players/frank-ginda.php
-17898,Tavierre Thomas,Tavierre,Thomas,CB,"[""CB"",""CB,S""]",FA,1996-03-11,2018,0a63f97d-9cc2-44d0-b65a-ac2e78db73f9,4334405,31321,2926511,2561278,13953,https://www.fantasypros.com/nfl/players/tavierre-thomas.php
+17898,Tavierre Thomas,Tavierre,Thomas,CB,"[""CB"",""CB,S""]",NYG,1996-03-11,2018,0a63f97d-9cc2-44d0-b65a-ac2e78db73f9,4334405,31321,2926511,2561278,13953,https://www.fantasypros.com/nfl/players/tavierre-thomas.php
 17902,Haston Adams,Haston,Adams,DT,"[""DT""]",FA,1996-07-10,,18fba22a-4d23-4906-b3ee-298592b17206,,,,,,https://www.fantasypros.com/nfl/players/haston-adams.php
 17903,Jonathan Owens,Jonathan,Owens,S,"[""S""]",IND,1995-07-22,2018,411c2af8-64c9-4982-8d72-3ba4c683c0db,4331768,31318,2926509,2561255,14414,https://www.fantasypros.com/nfl/players/jonathan-owens.php
 17904,Andy Smigiera,Andy,Smigiera,S,"[""S""]",FA,,,22301f7c-57e5-4bcd-b60d-e9276180b123,,,,,,https://www.fantasypros.com/nfl/players/andy-smigiera.php
@@ -1643,7 +1643,7 @@ player_id,player_name,first_name,last_name,position_id,positions,team_id,birthda
 18212,Dre'Mont Jones,Dre'Mont,Jones,DT,"[""DT"",""DE,LB""]",NE,1997-01-05,2019,92c8bc67-756d-4e3c-981c-3df010e15e2d,3915525,31903,2179816,2562412,14164,https://www.fantasypros.com/nfl/players/dremont-jones.php
 18213,Montez Sweat,Montez,Sweat,DE,"[""DE""]",CHI,1996-09-04,2019,e3601423-c3ac-4013-bbe9-3478e2b7e1dd,3134690,31858,2141772,2562749,14148,https://www.fantasypros.com/nfl/players/montez-sweat.php
 18215,Deionte Thompson,Deionte,Thompson,S,"[""S""]",FA,1997-02-11,2019,db3a0416-6758-485d-89e1-806af99e0991,3859100,31971,2180575,2562760,14183,https://www.fantasypros.com/nfl/players/deionte-thompson.php
-18217,Jerry Tillery,Jerry,Tillery,DT,"[""DT"",""DT,DE""]",IND,1996-10-08,2019,9da6119d-b135-4b90-9f9d-7d08ab00b15d,3863182,31860,2181242,2562763,14161,https://www.fantasypros.com/nfl/players/jerry-tillery.php
+18217,Jerry Tillery,Jerry,Tillery,DT,"[""DT"",""DT,DE""]",FA,1996-10-08,2019,9da6119d-b135-4b90-9f9d-7d08ab00b15d,3863182,31860,2181242,2562763,14161,https://www.fantasypros.com/nfl/players/jerry-tillery.php
 18218,A.J. Brown,A.J.,Brown,WR,"[""WR""]",NE,1997-06-30,2019,a9e580f2-1fbe-46fb-887c-c84089b507e4,4047646,31883,2258303,2562238,14104,https://www.fantasypros.com/nfl/players/aj-brown.php
 18219,DK Metcalf,DK,Metcalf,WR,"[""WR""]",PIT,1997-12-14,2019,754faf0f-40f7-45f0-b23b-6ce990ecaf26,4047650,31896,2260185,2562685,14102,https://www.fantasypros.com/nfl/players/dk-metcalf.php
 18220,Byron Murphy Jr.,Byron,Murphy,CB,"[""CB""]",MIN,1998-01-18,2019,c025b513-9431-4097-bc25-9777bf08f846,4038999,31865,2251384,2562318,14180,https://www.fantasypros.com/nfl/players/byron-murphy.php
@@ -5153,7 +5153,7 @@ player_id,player_name,first_name,last_name,position_id,positions,team_id,birthda
 24025,Chris Bergin,Chris,Bergin,LB,"[""LB""]",FA,,2022,,,,,,,https://www.fantasypros.com/nfl/players/chris-bergin.php
 24027,Bailey Zappe,Bailey,Zappe,QB,"[""QB""]",FA,1999-04-26,2022,14926860-abef-45a9-b8f6-e66103ca6029,4250360,34093,2866483,2567961,15696,https://www.fantasypros.com/nfl/players/bailey-zappe.php
 24029,Tay Martin,Tay,Martin,WR,"[""WR""]",DET,1997-12-14,2022,8d74f600-ca80-11ec-97ae-e1573849d1a6,4245144,34319,2865709,2569254,15771,https://www.fantasypros.com/nfl/players/tay-martin.php
-24030,Jonathan Ford,Jonathan,Ford,DT,"[""DT""]",GB,1998-09-29,2022,fcb29e07-4978-4271-8ce0-53f4fcbd9517,4259762,34190,2875744,2567592,15942,https://www.fantasypros.com/nfl/players/jonathan-ford.php
+24030,Jonathan Ford,Jonathan,Ford,DT,"[""DT""]",FA,1998-09-29,2022,fcb29e07-4978-4271-8ce0-53f4fcbd9517,4259762,34190,2875744,2567592,15942,https://www.fantasypros.com/nfl/players/jonathan-ford.php
 24032,Cam Taylor-Britt,Cam,Taylor-Britt,CB,"[""CB""]",IND,1999-10-15,2022,91239ce4-36fc-4d69-9b9d-3ceec94caaa9,4361196,34016,2963443,2567454,15859,https://www.fantasypros.com/nfl/players/cam-taylor-britt.php
 24034,Kyle Harmon,Kyle,Harmon,LB,"[""LB""]",FA,,2022,,,,,,,https://www.fantasypros.com/nfl/players/kyle-harmon.php
 24035,Julius Turner,Julius,Turner,DT,"[""DT""]",FA,,2022,,,,,,,https://www.fantasypros.com/nfl/players/julius-turner.php

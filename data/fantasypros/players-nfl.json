@@ -13846,7 +13846,7 @@
       "LB,DE"
     ],
     "sportsdata_player_id": "48dca4c3-c6ac-4122-aee6-26f7cd259824",
-    "team_id": "FA",
+    "team_id": "CIN",
     "yahoo_id": "28410"
   },
   {
@@ -48037,7 +48037,7 @@
       "WR"
     ],
     "sportsdata_player_id": "3ae9f0fa-c711-4663-80cf-4707856c07aa",
-    "team_id": "FA",
+    "team_id": "WAS",
     "yahoo_id": "32887"
   },
   {
@@ -140549,7 +140549,7 @@
     "birthdate": "2001-04-02",
     "cbs_id": "3161901",
     "draft_class": 2025,
-    "espn_id": null,
+    "espn_id": "4696062",
     "filename": "https://www.fantasypros.com/nfl/players/antwane-wells-jr.php",
     "first_name": "Antwane",
     "last_name": "Wells",
@@ -146264,7 +146264,7 @@
     "birthdate": "2001-12-12",
     "cbs_id": "3163831",
     "draft_class": 2025,
-    "espn_id": null,
+    "espn_id": "4430973",
     "filename": "https://www.fantasypros.com/nfl/players/johnny-walker-jr.php",
     "first_name": "Johnny",
     "last_name": "Walker",
@@ -153354,7 +153354,7 @@
       "TE"
     ],
     "sportsdata_player_id": "014c6825-61ca-486d-9c4d-ca0968b58888",
-    "team_id": "MIA",
+    "team_id": "FA",
     "yahoo_id": "42764"
   },
   {
@@ -159119,7 +159119,7 @@
     "birthdate": "2001-07-03",
     "cbs_id": "28935910",
     "draft_class": 2026,
-    "espn_id": null,
+    "espn_id": "5103197",
     "filename": "https://www.fantasypros.com/nfl/players/tyren-montgomery.php",
     "first_name": "Tyren",
     "last_name": "Montgomery",
@@ -161902,7 +161902,7 @@
     "birthdate": "2003-08-24",
     "cbs_id": "26727040",
     "draft_class": 2026,
-    "espn_id": null,
+    "espn_id": "4683129",
     "filename": "https://www.fantasypros.com/nfl/players/khordae-sydnor.php",
     "first_name": "Khordae",
     "last_name": "Sydnor",
@@ -161913,7 +161913,7 @@
     "position_id": "DT",
     "positions": [
       "DT",
-      "DE"
+      "DE,DT"
     ],
     "sportsdata_player_id": "5bc8e860-427b-11f1-bae6-01775212bc7f",
     "team_id": "CLE",
@@ -162186,7 +162186,7 @@
     "filename": "https://www.fantasypros.com/nfl/players/tommy-dunn-jr.php",
     "first_name": "Tommy",
     "last_name": "Dunn",
-    "mfl_id": null,
+    "mfl_id": "17859",
     "nfl_id": null,
     "player_id": 28617,
     "player_name": "Tommy Dunn Jr.",
@@ -164456,7 +164456,7 @@
     "filename": "https://www.fantasypros.com/nfl/players/darco-perkins-mcallister.php",
     "first_name": "D'Arco",
     "last_name": "Perkins-McAllister",
-    "mfl_id": null,
+    "mfl_id": "17858",
     "nfl_id": null,
     "player_id": 28761,
     "player_name": "D'Arco Perkins-McAllister",
@@ -166735,7 +166735,7 @@
     "birthdate": "2003-05-14",
     "cbs_id": null,
     "draft_class": 2026,
-    "espn_id": null,
+    "espn_id": "4872850",
     "filename": "https://www.fantasypros.com/nfl/players/zion-wilson.php",
     "first_name": "Zion",
     "last_name": "Wilson",

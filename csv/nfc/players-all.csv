@@ -3903,7 +3903,7 @@ id,sport,value,team
 2132,basketball,Greg Smith,DAL
 2145,basketball,Julyan Stone,CHI
 2152,basketball,D.J. Kennedy,DEN
-2153,basketball,Anthony Davis,WAS
+2153,basketball,Anthony Davis,GS
 2154,basketball,Michael Kidd-Gilchrist,NY
 2155,basketball,Bradley Beal,LAC
 2156,basketball,Dion Waiters,LAL
@@ -3931,7 +3931,7 @@ id,sport,value,team
 2183,basketball,Jeffery Taylor,CHA
 2184,basketball,Tomas Satoransky,WAS
 2186,basketball,Jae Crowder,SAC
-2187,basketball,Draymond Green,GS
+2187,basketball,Draymond Green,WAS
 2189,basketball,Quincy Acy,PHO
 2191,basketball,Khris Middleton,WAS
 2192,basketball,Will Barton,TOR
@@ -4098,7 +4098,7 @@ id,sport,value,team
 2513,basketball,Karl-Anthony Towns,NY
 2514,basketball,D'Angelo Russell,MEM
 2515,basketball,Jahlil Okafor,IND
-2516,basketball,Kristaps Porzingis,GS
+2516,basketball,Kristaps Porzingis,WAS
 2517,basketball,Mario Hezonja,CLE
 2518,basketball,Willie Cauley-Stein,HOU
 2519,basketball,Emmanuel Mudiay,SAC
@@ -4907,7 +4907,7 @@ id,sport,value,team
 3467,basketball,Evan Mobley,CLE
 3468,basketball,Isaiah Jackson,LAC
 3469,basketball,Chris Duarte,CHI
-3470,basketball,Moses Moody,GS
+3470,basketball,Moses Moody,WAS
 3472,basketball,Jaden Springer,NO
 3473,basketball,Charles Bassey,GS
 3474,basketball,Corey Kispert,ATL
@@ -8127,7 +8127,7 @@ id,sport,value,team
 20614,football,Josh Whyle,GB
 20615,football,Colton Dowell,PIT
 20620,football,Robert Burns,ATL
-20623,football,Adrian Martinez,SEA
+20623,football,Adrian Martinez,PHI
 20628,football,Malik Cunningham,DET
 20629,football,Blake Grupe,LA
 20630,football,Thayer Thomas,DEN
@@ -8741,7 +8741,7 @@ id,sport,value,team
 22540,football,Seth Henigan,IND
 22543,football,Patrick Herbert,LAC
 22546,football,Dalen Cambre,NYG
-22547,football,Beaux Collins,ATL
+22547,football,Beaux Collins,PHI
 22549,football,Jordan Bly,NYG
 22550,football,Da'Quan Felton,NYJ
 22551,football,Nate McCollum,ARZ
@@ -8775,7 +8775,7 @@ id,sport,value,team
 22625,football,Ke'Shawn Williams,ARZ
 22626,football,Roc Taylor,CAR
 22627,football,DJ Thomas-Jones,PIT
-22629,football,JJ Galbreath,IND
+22629,football,JJ Galbreath,PIT
 22634,football,Sone Ntoh,BAL
 22639,football,Jahmal Banks,BAL
 22640,football,Xavier Guillory,CLE
@@ -8942,7 +8942,7 @@ id,sport,value,team
 23136,football,Joe Royer,CLE
 23137,football,Carsen Ryan,CLE
 23140,football,Anthony Smith,DAL
-23141,football,Justin Joly,MIA
+23141,football,Justin Joly,TEN
 23142,football,Dallen Bentley,DEN
 23147,football,Kendrick Law,DET
 23151,football,Trey Smack,GB
